@@ -1,0 +1,165 @@
+{
+ "run": {
+  "run_op": "2026-11-29T13:25:54+00:00",
+  "bronnen_totaal": 90,
+  "bronnen_gelukt": 81,
+  "bronnen_mislukt": [
+   "Europees Parlement nieuws"
+  ],
+  "bronnen_zoekcontrole": [
+   "Open Overheid (Woo-publicaties)",
+   "Unie van Waterschappen",
+   "EUR-Lex",
+   "Provincie Fryslân",
+   "Gemeente Rotterdam",
+   "Natuur & Milieu",
+   "ICLEI Europe",
+   "Mobilisation for the Environment (MOB)"
+  ],
+  "documenten_gelezen": 0,
+  "documenten_mislukt": [],
+  "achterstand_documenten": 0,
+  "vervallen_uit_oude_rij": 0,
+  "doorgelaten": 8
+ },
+ "items": [
+  {
+   "id": "90d4d65fceb048e5",
+   "bron": "Tweede Kamer (documenten, moties, Kamerbrieven, vragen)",
+   "cat": "Parlement",
+   "soort": "Convocatie inbreng",
+   "titel": "Convocatie inbreng feitelijke vragen Wijziging van de begrotingsstaten van het Ministerie van Sociale Zaken en Werkgelegenheid (XV) voor het jaar 2026 (wijziging samenhangende met de Najaarsnota) op 1 december 2026",
+   "datum": "2026-11-29",
+   "status": "nieuw",
+   "themas": [],
+   "themas_tekst": [],
+   "bouw": false,
+   "doc_fout": false,
+   "volledige_tekst": false,
+   "url": "https://www.tweedekamer.nl/downloads/document?id=ac83c258-276a-4fdf-96ba-0b815f92ec43",
+   "rubriek": "bericht"
+  },
+  {
+   "id": "16061112dd0292ec",
+   "bron": "Wetenschappelijke publicaties (OpenAlex)",
+   "cat": "Onderzoek",
+   "soort": "Wetenschappelijke publicatie (article)",
+   "titel": "Harvesting effects on forest condition indicators across Iberian forests: Implications for the EU Nature Restoration Regulation",
+   "datum": "2026-11-28",
+   "status": "nieuw",
+   "themas": [
+    "Natuurherstel en gebiedsbescherming"
+   ],
+   "themas_tekst": [],
+   "bouw": false,
+   "doc_fout": false,
+   "volledige_tekst": false,
+   "url": "https://doi.org/10.1111/1365-2664.70672",
+   "rubriek": "onderzoek"
+  },
+  {
+   "id": "d78a761e3820a3e8",
+   "bron": "Wetenschappelijke publicaties (OpenAlex)",
+   "cat": "Onderzoek",
+   "soort": "Wetenschappelijke publicatie (article)",
+   "titel": "Environmental DNA as a scalable tool for monitoring bumblebees in the Himalaya",
+   "datum": "2026-11-28",
+   "status": "nieuw",
+   "themas": [
+    "eDNA en monitoring"
+   ],
+   "themas_tekst": [],
+   "bouw": false,
+   "doc_fout": false,
+   "volledige_tekst": false,
+   "url": "https://doi.org/10.1007/s44338-026-00263-2",
+   "rubriek": "onderzoek"
+  },
+  {
+   "id": "7baf7898e0fe676a",
+   "bron": "Wetenschappelijke publicaties (OpenAlex)",
+   "cat": "Onderzoek",
+   "soort": "Wetenschappelijke publicatie (article)",
+   "titel": "Where nature works: spatial distribution of natural capital and regulating services in a European mesotidal estuary 1973–2055",
+   "datum": "2026-11-26",
+   "status": "nieuw",
+   "themas": [
+    "Soortenbescherming",
+    "Stikstof",
+    "Waterkwaliteit"
+   ],
+   "themas_tekst": [],
+   "bouw": false,
+   "doc_fout": false,
+   "volledige_tekst": false,
+   "url": "https://doi.org/10.1016/j.ecss.2026.110424",
+   "rubriek": "onderzoek"
+  },
+  {
+   "id": "d8f7b19e8cb7c342",
+   "bron": "Wetenschappelijke publicaties (OpenAlex)",
+   "cat": "Onderzoek",
+   "soort": "Wetenschappelijke publicatie (article)",
+   "titel": "Chemical characterization of transthyretin-binding activity in drinking water sources using effect-directed analysis",
+   "datum": "2026-11-26",
+   "status": "nieuw",
+   "themas": [
+    "Waterkwaliteit"
+   ],
+   "themas_tekst": [],
+   "bouw": false,
+   "doc_fout": false,
+   "volledige_tekst": false,
+   "url": "https://doi.org/10.1016/j.watres.2026.127419",
+   "rubriek": "onderzoek"
+  },
+  {
+   "id": "f49cc8cd88e91b67",
+   "bron": "Wetenschappelijke publicaties (OpenAlex)",
+   "cat": "Onderzoek",
+   "soort": "Wetenschappelijke publicatie (article)",
+   "titel": "Functional performance of native ivies in occupation of an indirect green facade: slow vertical gardening at the fastest pace",
+   "datum": "2026-11-28",
+   "status": "nieuw",
+   "themas": [],
+   "themas_tekst": [],
+   "bouw": false,
+   "doc_fout": false,
+   "volledige_tekst": false,
+   "url": "https://doi.org/10.1007/s11252-026-02189-9",
+   "rubriek": "onderzoek"
+  },
+  {
+   "id": "8715bad441f0d02c",
+   "bron": "Sovon Vogelonderzoek",
+   "cat": "Natuurorganisaties",
+   "soort": "",
+   "titel": "Sjoerd IJzerman en Menno den Uijl winnen Stimulansprijs",
+   "datum": null,
+   "status": "nieuw",
+   "themas": [],
+   "themas_tekst": [],
+   "bouw": false,
+   "doc_fout": false,
+   "volledige_tekst": false,
+   "url": "https://www.sovon.nl/actueel/nieuwsberichten/sjoerd-ijzerman-en-menno-den-uijl-winnen-stimulansprijs",
+   "rubriek": "bericht"
+  },
+  {
+   "id": "0cc3151c3fa04c90",
+   "bron": "Cobouw",
+   "cat": "Bouwmedia",
+   "soort": "",
+   "titel": "bouwbericht 27 nov 26 Eén aannemer voor nieuwbouw zwembaden Almen en Gorssel Zowel Almen als Gorssel, twee dorpen in de gemeente Lochem, krijgen nieuwe zwembaden. De gemeente en het bestuur van de Stichting Gorsselse Zwe",
+   "datum": null,
+   "status": "gewijzigd",
+   "themas": [],
+   "themas_tekst": [],
+   "bouw": true,
+   "doc_fout": false,
+   "volledige_tekst": false,
+   "url": "https://www.cobouw.nl/341030/een-aannemer-voor-nieuwbouw-zwembaden-almen-en-gorssel",
+   "rubriek": "bericht"
+  }
+ ]
+}
