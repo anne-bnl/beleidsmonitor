@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-29T13:25:54+00:00",
+ "bijgewerkt": "2026-11-30T15:30:46+00:00",
  "items": [
   {
    "id": "f498889832c35427",
@@ -448,6 +448,20 @@
    "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A02827",
    "themas": [],
    "kerncommissie": true
+  },
+  {
+   "id": "43a7fe3a2c63da79",
+   "bron": "Tweede Kamer",
+   "soort": "Gesprek",
+   "wat": "Gesprek met de vertegenwoordiger Servische studentenbeweging",
+   "datum": "2026-12-03",
+   "tijd": "13:00",
+   "status": "Gepland",
+   "commissie": "vaste commissie voor Europese Zaken",
+   "commissie_afk": "EU",
+   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A08951",
+   "themas": [],
+   "kerncommissie": false
   },
   {
    "id": "2c7450b458842bb4",
@@ -1186,6 +1200,18 @@
    "bouw": false
   },
   {
+   "id": "e4221515c1498388",
+   "bron": "Internetconsultatie",
+   "soort": "Consultatie",
+   "wat": "Wet verwerking persoonsgegevens COA",
+   "datum": "2027-01-10",
+   "start": "2026-11-30",
+   "url": "https://www.internetconsultatie.nl/verwerkingpersoonsgegevenscoa",
+   "commissie": "JenV",
+   "themas": [],
+   "bouw": false
+  },
+  {
    "id": "ac8650269359c8a1",
    "bron": "Internetconsultatie",
    "soort": "Consultatie",
@@ -1194,6 +1220,30 @@
    "start": "2026-11-06",
    "url": "https://www.internetconsultatie.nl/naamkeuze",
    "commissie": "JenV",
+   "themas": [],
+   "bouw": false
+  },
+  {
+   "id": "4c2d2908c0e1c55b",
+   "bron": "Internetconsultatie",
+   "soort": "Consultatie",
+   "wat": "Paramotortrike toevoegen aan de vrijstellingsregeling",
+   "datum": "2027-01-11",
+   "start": "2026-11-30",
+   "url": "https://www.internetconsultatie.nl/paramotortrike_vrijstellingsregeling",
+   "commissie": "IenW",
+   "themas": [],
+   "bouw": false
+  },
+  {
+   "id": "f78b5993a5eabb72",
+   "bron": "Internetconsultatie",
+   "soort": "Consultatie",
+   "wat": "Aanpassingsbesluit voorzieningen verzorgingsplaatsen",
+   "datum": "2027-01-11",
+   "start": "2026-11-30",
+   "url": "https://www.internetconsultatie.nl/aanpassingsbesluit_voorzieningen_verzorgingsplaatsen",
+   "commissie": "IenW",
    "themas": [],
    "bouw": false
   },
@@ -1314,6 +1364,20 @@
    "commissie": "vaste commissie voor Klimaat en Groene Groei",
    "commissie_afk": "K&GG",
    "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A07906",
+   "themas": [],
+   "kerncommissie": true
+  },
+  {
+   "id": "7511f7dc29139bf4",
+   "bron": "Tweede Kamer",
+   "soort": "Rondetafelgesprek",
+   "wat": "EU-pakket Klimaatweerbaarheid",
+   "datum": "2027-01-21",
+   "tijd": "14:00",
+   "status": "Gepland",
+   "commissie": "vaste commissie voor Infrastructuur en Waterstaat",
+   "commissie_afk": "I&W",
+   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A07731",
    "themas": [],
    "kerncommissie": true
   },
