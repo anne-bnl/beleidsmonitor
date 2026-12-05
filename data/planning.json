@@ -1,30 +1,6 @@
 {
- "bijgewerkt": "2026-12-04T05:15:27+00:00",
+ "bijgewerkt": "2026-12-05T13:22:53+00:00",
  "items": [
-  {
-   "id": "bb6030e600be7513",
-   "bron": "Internetconsultatie",
-   "soort": "Consultatie",
-   "wat": "Verduidelijken juridisch kader onrechtmatige detachering",
-   "datum": "2026-12-04",
-   "start": "2026-11-06",
-   "url": "https://www.internetconsultatie.nl/juridischkaderonrechtmatigedetachering",
-   "commissie": "SZW",
-   "themas": [],
-   "bouw": false
-  },
-  {
-   "id": "75cfa239230f2888",
-   "bron": "Internetconsultatie",
-   "soort": "Consultatie",
-   "wat": "Wijzigingsregeling vrijstelling digitale koopzegels",
-   "datum": "2026-12-04",
-   "start": "2026-10-16",
-   "url": "https://www.internetconsultatie.nl/vrijstellingdigitalekoopzegels",
-   "commissie": "Fin",
-   "themas": [],
-   "bouw": false
-  },
   {
    "id": "483339ff1a9179fa",
    "bron": "Internetconsultatie",
@@ -151,7 +127,7 @@
    "soort": "Technische briefing",
    "wat": "ERTMS ",
    "datum": "2026-12-08",
-   "tijd": "16:30",
+   "tijd": "17:00",
    "status": "Gepland",
    "commissie": "vaste commissie voor Infrastructuur en Waterstaat",
    "commissie_afk": "I&W",
@@ -282,18 +258,32 @@
    "bouw": true
   },
   {
-   "id": "b1902e37469e2951",
+   "id": "9cb5912941dc4648",
    "bron": "Tweede Kamer",
    "soort": "Commissiedebat",
-   "wat": "Midden- en kleinbedrijf ",
+   "wat": "Midden- en kleinbedrijf (VERPLAATST naar 10 februari 2027 i.v.m. buitenlands staatsbezoek)",
    "datum": "2026-12-10",
    "tijd": "10:00",
-   "status": "Gepland",
+   "status": "Verplaatst",
    "commissie": "vaste commissie voor Economische Zaken",
    "commissie_afk": "EZ",
    "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A05092",
    "themas": [],
    "kerncommissie": false
+  },
+  {
+   "id": "38605a0e429a171a",
+   "bron": "Tweede Kamer",
+   "soort": "Technische briefing",
+   "wat": "Convenant onbedwelmd slachten volgens religieuze riten",
+   "datum": "2026-12-10",
+   "tijd": "11:00",
+   "status": "Gepland",
+   "commissie": "vaste commissie voor Landbouw, Visserij, Voedselzekerheid en Natuur",
+   "commissie_afk": "LVVN",
+   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A08258",
+   "themas": [],
+   "kerncommissie": true
   },
   {
    "id": "8e2a811c19a9e696",
@@ -932,6 +922,20 @@
    "kerncommissie": false
   },
   {
+   "id": "88edbc17b0ce17ba",
+   "bron": "Tweede Kamer",
+   "soort": "Technische briefing",
+   "wat": "Rapport Innovatie onder de loep; Aanjagen private bijdragen aan publiek-privaat onderzoek niet doelmatig namens de Algemene Rekenkamer",
+   "datum": "2027-01-13",
+   "tijd": "14:30",
+   "status": "Gepland",
+   "commissie": "vaste commissie voor Economische Zaken",
+   "commissie_afk": "EZ",
+   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09053",
+   "themas": [],
+   "kerncommissie": false
+  },
+  {
    "id": "a682a43b832e5198",
    "bron": "Internetconsultatie",
    "soort": "Consultatie",
@@ -1306,6 +1310,20 @@
    "kerncommissie": true
   },
   {
+   "id": "b1902e37469e2951",
+   "bron": "Tweede Kamer",
+   "soort": "Commissiedebat",
+   "wat": "Midden- en kleinbedrijf ",
+   "datum": "2027-02-10",
+   "tijd": "14:00",
+   "status": "Gepland",
+   "commissie": "vaste commissie voor Economische Zaken",
+   "commissie_afk": "EZ",
+   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09268",
+   "themas": [],
+   "kerncommissie": false
+  },
+  {
    "id": "04f7dc2204f8fe77",
    "bron": "Tweede Kamer",
    "soort": "Commissiedebat",
@@ -1386,6 +1404,20 @@
    "commissie": "vaste commissie voor Europese Zaken",
    "commissie_afk": "EU",
    "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A07675",
+   "themas": [],
+   "kerncommissie": false
+  },
+  {
+   "id": "2c05e9cdff9aba3b",
+   "bron": "Tweede Kamer",
+   "soort": "Strategische procedurevergadering",
+   "wat": "Strategische procedurevergadering ",
+   "datum": "2027-02-18",
+   "tijd": "15:00",
+   "status": "Gepland",
+   "commissie": "vaste commissie voor Economische Zaken",
+   "commissie_afk": "EZ",
+   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09081",
    "themas": [],
    "kerncommissie": false
   },
