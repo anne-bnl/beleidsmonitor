@@ -1,0 +1,32 @@
+{
+ "run": {
+  "run_op": "2026-12-06T13:32:15+00:00",
+  "bronnen_totaal": 90,
+  "bronnen_gelukt": 75,
+  "bronnen_mislukt": [
+   "Europees Parlement nieuws",
+   "Universiteiten van Nederland",
+   "Zoogdiervereniging",
+   "Koninklijke VHG",
+   "Dutch Green Building Council",
+   "LTO Nederland",
+   "NU.nl Algemeen"
+  ],
+  "bronnen_zoekcontrole": [
+   "Open Overheid (Woo-publicaties)",
+   "Unie van Waterschappen",
+   "EUR-Lex",
+   "Provincie Fryslân",
+   "Gemeente Rotterdam",
+   "Natuur & Milieu",
+   "ICLEI Europe",
+   "Mobilisation for the Environment (MOB)"
+  ],
+  "documenten_gelezen": 0,
+  "documenten_mislukt": [],
+  "achterstand_documenten": 0,
+  "vervallen_uit_oude_rij": 0,
+  "doorgelaten": 0
+ },
+ "items": []
+}

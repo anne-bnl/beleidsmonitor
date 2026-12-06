@@ -1,18 +1,6 @@
 {
- "bijgewerkt": "2026-12-05T13:22:53+00:00",
+ "bijgewerkt": "2026-12-06T13:32:15+00:00",
  "items": [
-  {
-   "id": "483339ff1a9179fa",
-   "bron": "Internetconsultatie",
-   "soort": "Consultatie",
-   "wat": "Aanpassingsbesluit modernisering regels beroepsonderwijs, educatie en vsv-beleid Caribisch Nederland",
-   "datum": "2026-12-05",
-   "start": "2026-10-29",
-   "url": "https://www.internetconsultatie.nl/mbocaribischnederland",
-   "commissie": "OCW",
-   "themas": [],
-   "bouw": false
-  },
   {
    "id": "2494beba61eba4ac",
    "bron": "Internetconsultatie",
@@ -712,6 +700,18 @@
    "bouw": false
   },
   {
+   "id": "fb93314a4c7df3b9",
+   "bron": "Internetconsultatie",
+   "soort": "Consultatie",
+   "wat": "verwijderen SETU Standard for Vacancies 1.1",
+   "datum": "2026-12-21",
+   "start": "2026-11-23",
+   "url": "https://www.internetconsultatie.nl/verwijderen_setu_vacancies",
+   "commissie": "BZK",
+   "themas": [],
+   "bouw": false
+  },
+  {
    "id": "47d557d61bee4681",
    "bron": "Internetconsultatie",
    "soort": "Consultatie",
@@ -731,18 +731,6 @@
    "datum": "2026-12-21",
    "start": "2026-11-23",
    "url": "https://www.internetconsultatie.nl/versiewijzigingen_setu",
-   "commissie": "BZK",
-   "themas": [],
-   "bouw": false
-  },
-  {
-   "id": "fb93314a4c7df3b9",
-   "bron": "Internetconsultatie",
-   "soort": "Consultatie",
-   "wat": "verwijderen SETU Standard for Vacancies 1.1",
-   "datum": "2026-12-21",
-   "start": "2026-11-23",
-   "url": "https://www.internetconsultatie.nl/verwijderen_setu_vacancies",
    "commissie": "BZK",
    "themas": [],
    "bouw": false
