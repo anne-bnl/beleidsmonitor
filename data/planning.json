@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-06T13:32:15+00:00",
+ "bijgewerkt": "2026-12-07T15:25:27+00:00",
  "items": [
   {
    "id": "2494beba61eba4ac",
@@ -60,7 +60,7 @@
    "wat": "Landbouw- en Visserijraad (december)",
    "datum": "2026-12-07",
    "tijd": "12:00",
-   "status": "Gepland",
+   "status": "Uitgevoerd",
    "commissie": "vaste commissie voor Landbouw, Visserij, Voedselzekerheid en Natuur",
    "commissie_afk": "LVVN",
    "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09055",
@@ -74,7 +74,7 @@
    "wat": "Raad Algemene Zaken d.d. 15 december 2026",
    "datum": "2026-12-07",
    "tijd": "14:00",
-   "status": "Gepland",
+   "status": "Uitgevoerd",
    "commissie": "vaste commissie voor Europese Zaken",
    "commissie_afk": "EU",
    "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A07537",
@@ -192,6 +192,20 @@
    "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A07634",
    "themas": [],
    "kerncommissie": true
+  },
+  {
+   "id": "323d17020418e393",
+   "bron": "Tweede Kamer",
+   "soort": "Technische briefing",
+   "wat": "Meerjarig Financieel Kader",
+   "datum": "2026-12-09",
+   "tijd": "13:30",
+   "status": "Gepland",
+   "commissie": "vaste commissie voor Europese Zaken",
+   "commissie_afk": "EU",
+   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A08911",
+   "themas": [],
+   "kerncommissie": false
   },
   {
    "id": "2b8f53209b5efbce",
@@ -700,18 +714,6 @@
    "bouw": false
   },
   {
-   "id": "fb93314a4c7df3b9",
-   "bron": "Internetconsultatie",
-   "soort": "Consultatie",
-   "wat": "verwijderen SETU Standard for Vacancies 1.1",
-   "datum": "2026-12-21",
-   "start": "2026-11-23",
-   "url": "https://www.internetconsultatie.nl/verwijderen_setu_vacancies",
-   "commissie": "BZK",
-   "themas": [],
-   "bouw": false
-  },
-  {
    "id": "47d557d61bee4681",
    "bron": "Internetconsultatie",
    "soort": "Consultatie",
@@ -731,6 +733,18 @@
    "datum": "2026-12-21",
    "start": "2026-11-23",
    "url": "https://www.internetconsultatie.nl/versiewijzigingen_setu",
+   "commissie": "BZK",
+   "themas": [],
+   "bouw": false
+  },
+  {
+   "id": "fb93314a4c7df3b9",
+   "bron": "Internetconsultatie",
+   "soort": "Consultatie",
+   "wat": "verwijderen SETU Standard for Vacancies 1.1",
+   "datum": "2026-12-21",
+   "start": "2026-11-23",
+   "url": "https://www.internetconsultatie.nl/verwijderen_setu_vacancies",
    "commissie": "BZK",
    "themas": [],
    "bouw": false
@@ -756,6 +770,18 @@
    "start": "2026-12-01",
    "url": "https://www.internetconsultatie.nl/wijzigingsregelingeindtermenentoetstermenwft2027",
    "commissie": "Fin",
+   "themas": [],
+   "bouw": false
+  },
+  {
+   "id": "2c353bc50a81abed",
+   "bron": "Internetconsultatie",
+   "soort": "Consultatie",
+   "wat": "Aanschafsubsidieregeling zero-emissie trucks AanZET II",
+   "datum": "2027-01-06",
+   "start": "2026-12-07",
+   "url": "https://www.internetconsultatie.nl/subsidieregeling_aanzet_ii",
+   "commissie": "IenW",
    "themas": [],
    "bouw": false
   },
@@ -1012,6 +1038,18 @@
    "bouw": false
   },
   {
+   "id": "a105458381c541e9",
+   "bron": "Internetconsultatie",
+   "soort": "Consultatie",
+   "wat": "Besluit herijking bekwaamheidseisen onderwijspersoneel",
+   "datum": "2027-01-18",
+   "start": "2026-12-07",
+   "url": "https://www.internetconsultatie.nl/bekwaamheidseisenonderwijspersoneel",
+   "commissie": "OCW",
+   "themas": [],
+   "bouw": false
+  },
+  {
    "id": "7befd621641072d5",
    "bron": "Tweede Kamer",
    "soort": "Notaoverleg",
@@ -1076,6 +1114,20 @@
    "commissie": "VWS",
    "themas": [],
    "bouw": false
+  },
+  {
+   "id": "542f15254a6dbb08",
+   "bron": "Internetconsultatie",
+   "soort": "Consultatie",
+   "wat": "Wetsvoorstel testen ADS en Besluit ontheffing- en vergunningverlening ADS",
+   "datum": "2027-01-24",
+   "start": "2026-12-07",
+   "url": "https://www.internetconsultatie.nl/ads_testen",
+   "commissie": "IenW",
+   "themas": [
+    "Soortenbescherming"
+   ],
+   "bouw": true
   },
   {
    "id": "a205231e32e762c1",
@@ -1202,6 +1254,20 @@
    "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A08455",
    "themas": [],
    "kerncommissie": true
+  },
+  {
+   "id": "bd9288f7d1e6c024",
+   "bron": "Internetconsultatie",
+   "soort": "Consultatie",
+   "wat": "Wijzigingsregeling Regeling bodemkwaliteit 2022 - voorjaar 2027",
+   "datum": "2027-01-31",
+   "start": "2026-12-07",
+   "url": "https://www.internetconsultatie.nl/rbk2022_voorjaar2027",
+   "commissie": "IenW",
+   "themas": [
+    "Waterkwaliteit"
+   ],
+   "bouw": false
   },
   {
    "id": "d8a252a1731f55ec",
