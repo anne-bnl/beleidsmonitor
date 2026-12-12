@@ -1,70 +1,6 @@
 {
- "bijgewerkt": "2026-12-11T20:57:01+00:00",
+ "bijgewerkt": "2026-12-12T19:42:06+00:00",
  "items": [
-  {
-   "id": "5a97fa7bfc6e683e",
-   "bron": "Internetconsultatie",
-   "soort": "Consultatie",
-   "wat": "Wet terbeschikkingstelling van vreemdelingen",
-   "datum": "2026-12-11",
-   "start": "2026-11-16",
-   "url": "https://www.internetconsultatie.nl/wetsvoorstelterbeschikkingstellingvreemdelingen",
-   "commissie": "SZW",
-   "themas": [],
-   "bouw": false
-  },
-  {
-   "id": "50760b2882215c88",
-   "bron": "Internetconsultatie",
-   "soort": "Consultatie",
-   "wat": "Wijzigingsbesluit terbeschikkingstelling van vreemdelingen",
-   "datum": "2026-12-11",
-   "start": "2026-11-16",
-   "url": "https://www.internetconsultatie.nl/ontwerpbesluitterbeschikkingstellingvreemdelingen",
-   "commissie": "SZW",
-   "themas": [],
-   "bouw": false
-  },
-  {
-   "id": "aeb9feb4afe08b9e",
-   "bron": "Internetconsultatie",
-   "soort": "Consultatie",
-   "wat": "Wijziging van het Tuchtrechtbesluit BIG in verband met het stellen van regels omtrent het verkeer langs elektronische weg met de tuchtcolleges voor de gezondheidszorg",
-   "datum": "2026-12-11",
-   "start": "2026-11-13",
-   "url": "https://www.internetconsultatie.nl/tuchtrechtbesluit",
-   "commissie": "VWS",
-   "themas": [],
-   "bouw": false
-  },
-  {
-   "id": "77f0b60c627a4bad",
-   "bron": "Tweede Kamer",
-   "soort": "E-mailprocedure",
-   "wat": " Voorstel van de leden Grinwis (ChristenUnie) en Flach (SGP) om het notaoverleg Nota Ruimte van 16 december a.s. te verplaatsen naar 18 januari 2027 van 13.00 tot 18.00 uur ",
-   "datum": "2026-12-11",
-   "tijd": "12:00",
-   "status": "Uitgevoerd",
-   "commissie": "vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening",
-   "commissie_afk": "VRO",
-   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09487",
-   "themas": [],
-   "kerncommissie": true
-  },
-  {
-   "id": "7ba4e81bdfc3c5d9",
-   "bron": "Tweede Kamer",
-   "soort": "Inbreng schriftelijk overleg",
-   "wat": "Schriftelijk overleg over drie brieven van de minister van LVVN",
-   "datum": "2026-12-11",
-   "tijd": "12:00",
-   "status": "Uitgevoerd",
-   "commissie": "vaste commissie voor Landbouw, Visserij, Voedselzekerheid en Natuur",
-   "commissie_afk": "LVVN",
-   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09069",
-   "themas": [],
-   "kerncommissie": true
-  },
   {
    "id": "cec1d5cdd40e4f19",
    "bron": "Internetconsultatie",
@@ -416,18 +352,6 @@
    "bouw": false
   },
   {
-   "id": "fb93314a4c7df3b9",
-   "bron": "Internetconsultatie",
-   "soort": "Consultatie",
-   "wat": "verwijderen SETU Standard for Vacancies 1.1",
-   "datum": "2026-12-21",
-   "start": "2026-11-23",
-   "url": "https://www.internetconsultatie.nl/verwijderen_setu_vacancies",
-   "commissie": "BZK",
-   "themas": [],
-   "bouw": false
-  },
-  {
    "id": "47d557d61bee4681",
    "bron": "Internetconsultatie",
    "soort": "Consultatie",
@@ -447,6 +371,18 @@
    "datum": "2026-12-21",
    "start": "2026-11-23",
    "url": "https://www.internetconsultatie.nl/versiewijzigingen_setu",
+   "commissie": "BZK",
+   "themas": [],
+   "bouw": false
+  },
+  {
+   "id": "fb93314a4c7df3b9",
+   "bron": "Internetconsultatie",
+   "soort": "Consultatie",
+   "wat": "verwijderen SETU Standard for Vacancies 1.1",
+   "datum": "2026-12-21",
+   "start": "2026-11-23",
+   "url": "https://www.internetconsultatie.nl/verwijderen_setu_vacancies",
    "commissie": "BZK",
    "themas": [],
    "bouw": false
