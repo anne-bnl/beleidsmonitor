@@ -1,193 +1,6 @@
 {
- "bijgewerkt": "2026-12-12T19:42:06+00:00",
+ "bijgewerkt": "2026-12-13T19:07:53+00:00",
  "items": [
-  {
-   "id": "16061112dd0292ec",
-   "bron": "Wetenschappelijke publicaties (OpenAlex)",
-   "categorie": "Onderzoek",
-   "methode": "api_openalex",
-   "soort": "Wetenschappelijke publicatie (article)",
-   "titel": "Harvesting effects on forest condition indicators across Iberian forests: Implications for the EU Nature Restoration Regulation",
-   "samenvatting_bron": "Forest degradation is posing a growing threat to biodiversity conservation, climate regulation and nature contributions to people worldwide. Although forest management practices can have both positive and negative effects on forest functioning, their large‐scale impacts remain poorly understood. Against this backdrop, the EU Nature Restoration Regulation (NRR) requires the monitoring of forest condition indicators over time, which are likely to be strongly influenced by management. Here, we assessed temporal trends in carbon stocks, structural diversity, species diversity, dominance of native species and standing deadwood (hereafter forest condition indicators) across Iberian forests since the 1980s and evaluated how harvesting occurrence and intensity modulated their short‐term trends. Using 46,354 plots from the Spanish Forest Inventory, we analysed trends in indicators depending on stand diversity (monospecific or mixed), protection status (protected or unprotected), origin of the stand (natural or planted) and biogeographical region (Mediterranean or temperate). Overall, forest condition indicators increased over time. Harvesting occurrence was associated with reductions in above‐ground carbon stocks, structural diversity and standing deadwood, as well as smaller increases in tree species diversity; however, it contributed to increasing the proportion of native species in specific forest types. High harvesting intensity negatively impacted above‐ground carbon stocks and s",
-   "url": "https://doi.org/10.1111/1365-2664.70672",
-   "datum": "2026-11-28",
-   "versie": "6c8c3fa724ae3674",
-   "extra": {
-    "tijdschrift": "Journal of Applied Ecology",
-    "instellingen": [
-     "Lund University",
-     "Natural Resources Institute Finland",
-     "Universidad Complutense de Madrid",
-     "Universidad de Alcalá"
-    ],
-    "zoekvraag": "\"Nature Restoration Law\" OR \"Nature Restoration Regulation\" OR \"Habitats Directive\"",
-    "thema_hint": "Natuurherstel",
-    "open_access": true
-   },
-   "status": "nieuw",
-   "thema_treffers": {
-    "Natuurherstel en gebiedsbescherming": [
-     "nature restoration",
-     "biodiversity"
-    ]
-   },
-   "verzameld_op": "2026-11-29T13:25:54+00:00"
-  },
-  {
-   "id": "d78a761e3820a3e8",
-   "bron": "Wetenschappelijke publicaties (OpenAlex)",
-   "categorie": "Onderzoek",
-   "methode": "api_openalex",
-   "soort": "Wetenschappelijke publicatie (article)",
-   "titel": "Environmental DNA as a scalable tool for monitoring bumblebees in the Himalaya",
-   "samenvatting_bron": "Bumblebees (genus Bombus Latreille, 1802) are the ecologically dominant wild pollinator guild across the Himalayan arc, sustaining high-altitude floral reproduction and supporting regional agro-pastoral economies. The region holds approximately 62 recognised Bombus species, yet their distributions and population trajectories remain poorly documented because conventional entomological surveillance is difficult to sustain across alpine terrain. Environmental DNA (eDNA) analysis offers a non-invasive alternative whose detection sensitivity for flower-derived pollinator DNA now approaches that of conventional netting. This review asks whether eDNA can be integrated into operational monitoring of Himalayan bumblebees and what would be required to achieve it. We conducted a structured search of four bibliographic sources covering 2019 to 2026 and screened the retrieved records against predefined criteria, identifying 14 empirical studies of bumblebee eDNA detection and 11 eDNA studies conducted within the Himalayan biome. We evaluate substrate efficacy, marker choice, amplicon length, and occupancy-based analytical frameworks, and we identify the methodological and bioinformatic constraints specific to the Hindu Kush Himalaya. The most severe of these is the incomplete state of regional reference sequence databases. We propose a four-phase implementation framework calibrated to the logistical realities of high-altitude field research and specify the laboratory, bioinformatic, and d",
-   "url": "https://doi.org/10.1007/s44338-026-00263-2",
-   "datum": "2026-11-28",
-   "versie": "1cc3a722cb7b3110",
-   "extra": {
-    "tijdschrift": "Discover Animals",
-    "instellingen": [
-     "Zoological Survey of India"
-    ],
-    "zoekvraag": "(\"environmental DNA\" OR eDNA) AND (monitoring OR survey OR detection)",
-    "thema_hint": "eDNA en monitoring",
-    "open_access": true
-   },
-   "status": "nieuw",
-   "thema_treffers": {
-    "eDNA en monitoring": [
-     "eDNA",
-     "environmental DNA"
-    ]
-   },
-   "verzameld_op": "2026-11-29T13:25:54+00:00"
-  },
-  {
-   "id": "7baf7898e0fe676a",
-   "bron": "Wetenschappelijke publicaties (OpenAlex)",
-   "categorie": "Onderzoek",
-   "methode": "api_openalex",
-   "soort": "Wetenschappelijke publicatie (article)",
-   "titel": "Where nature works: spatial distribution of natural capital and regulating services in a European mesotidal estuary 1973–2055",
-   "samenvatting_bron": "Estuarine natural capital supports climate regulation, water quality, and coastal protection. We quantified carbon sequestration and storage, nitrogen removal via denitrification, and salt marsh wave attenuation across the Blackwater–Colne Estuary complex (BCE; Essex, UK). An asset–service matrix was mapped to Water Framework Directive (WFD) waterbodies and Shoreline Management Plan (SMP) policy units. In 2025, habitats (12,836 ha) were estimated to store 78,131 t organic carbon and sequester 62,651 t C yr -1 (∼229,000 t CO 2 e yr -1 ) in the top 10 cm; valued at ∼£13.75M yr -1 ), while removing 723 t N yr -1 through denitrification (∼£3.61M yr -1 ). Salt marshes reduced wave height by 78% (63–84% across SMP units). Connectivity analyses showed that, larger and less isolated marsh networks were associated with higher carbon sequestration and wave attenuation. We developed salt marsh-focused scenarios to examine temporal change. In 1973, salt marsh extent was 1,616 ha, with sequestration of 6,517 t CO 2 e yr -1 and denitrification of 151 t N yr -1 . Under a salt marsh-only business-as-usual (BAU) 2055 scenario, extent declines to ∼1,430 ha, with carbon sequestration falling to 5,769 t CO 2 e yr -1 and wave attenuation to 73.6%. In contrast, a nature-restored 2055 scenario expands salt marsh to 5,590 ha, and restores 885 ha of native oyster ( Ostrea edulis ) and 211 ha of Pacific oyster ( Magallana gigas ) habitat. This increases carbon sequestration to ∼23,765 t CO 2 e yr -1 ,",
-   "url": "https://doi.org/10.1016/j.ecss.2026.110424",
-   "datum": "2026-11-26",
-   "versie": "73662437c57044dc",
-   "extra": {
-    "tijdschrift": "Estuarine Coastal and Shelf Science",
-    "instellingen": [
-     "National Oceanography Centre",
-     "Plymouth Marine Laboratory",
-     "University of Essex"
-    ],
-    "zoekvraag": "\"Water Framework Directive\"",
-    "thema_hint": "Waterkwaliteit",
-    "open_access": true
-   },
-   "status": "nieuw",
-   "thema_treffers": {
-    "Soortenbescherming": [
-     "SMP"
-    ],
-    "Stikstof": [
-     "nitrogen"
-    ],
-    "Waterkwaliteit": [
-     "water framework directive"
-    ]
-   },
-   "verzameld_op": "2026-11-29T13:25:54+00:00"
-  },
-  {
-   "id": "d8f7b19e8cb7c342",
-   "bron": "Wetenschappelijke publicaties (OpenAlex)",
-   "categorie": "Onderzoek",
-   "methode": "api_openalex",
-   "soort": "Wetenschappelijke publicatie (article)",
-   "titel": "Chemical characterization of transthyretin-binding activity in drinking water sources using effect-directed analysis",
-   "samenvatting_bron": "Chemical pollution of surface water is a subject of global concern, and mixture assessment of the compounds for effects such as endocrine disruption remains challenging. Many compounds have been found to inhibit binding of the thyroid hormone thyroxine (T 4 ) to its distributor protein transthyretin (TTR). This study uses the FITC-T 4 bioassay to assess in vitro TTR-binding activity of compounds present in surface water used for the production of drinking water, and in drinking water itself for a period of 1.5 years. TTR-binding activity was detected in 20 out of 22 surface water extracts and posed a potential environmental risk based on the use of a suggested effect-based trigger value. TTR-binding activity in drinking waters was less frequently detected than in the corresponding source waters, in 6 out of 22 drinking water extracts. The contribution of 18 known PFAS to the detected TTR-binding activity was minor (≤1.26%), confirming that these PFAS were not the main effect drivers. Effect-directed analysis was applied to identify TTR-binding compounds and resulted in 66 candidate compounds. Twenty-five compounds were selected for confirmatory testing in the FITC-T 4 bioassay, from which 15 compounds were found to have TTR-binding potency. These comprised pesticides, a transformation product thereof, and a pharmaceutical. Azoxystrobin was identified as the most potent TTR-binding compound in this study with an RPF of 1.86. To our knowledge, this is the first study combining",
-   "url": "https://doi.org/10.1016/j.watres.2026.127419",
-   "datum": "2026-11-26",
-   "versie": "325af167db6ace2f",
-   "extra": {
-    "tijdschrift": "Water Research",
-    "instellingen": [
-     "Vrije Universiteit Amsterdam"
-    ],
-    "zoekvraag": "PFAS AND (soil OR groundwater OR sediment OR \"surface water\")",
-    "thema_hint": "Waterkwaliteit",
-    "open_access": true
-   },
-   "status": "nieuw",
-   "thema_treffers": {
-    "Waterkwaliteit": [
-     "PFAS"
-    ]
-   },
-   "verzameld_op": "2026-11-29T13:25:54+00:00"
-  },
-  {
-   "id": "f49cc8cd88e91b67",
-   "bron": "Wetenschappelijke publicaties (OpenAlex)",
-   "categorie": "Onderzoek",
-   "methode": "api_openalex",
-   "soort": "Wetenschappelijke publicatie (article)",
-   "titel": "Functional performance of native ivies in occupation of an indirect green facade: slow vertical gardening at the fastest pace",
-   "samenvatting_bron": "",
-   "url": "https://doi.org/10.1007/s11252-026-02189-9",
-   "datum": "2026-11-28",
-   "versie": "e526de833926a697",
-   "extra": {
-    "tijdschrift": "Urban Ecosystems",
-    "instellingen": [
-     "Laboratório Associado TERRA",
-     "University of Lisbon"
-    ],
-    "zoekvraag": "\"nature-based solutions\" AND (urban OR city OR building OR \"built environment\" OR flood OR heat)",
-    "thema_hint": "Klimaatadaptatie",
-    "open_access": false
-   },
-   "status": "nieuw",
-   "thema_treffers": {},
-   "verzameld_op": "2026-11-29T13:25:54+00:00"
-  },
-  {
-   "id": "8715bad441f0d02c",
-   "bron": "Sovon Vogelonderzoek",
-   "categorie": "Natuurorganisaties",
-   "methode": "web",
-   "soort": "",
-   "titel": "Sjoerd IJzerman en Menno den Uijl winnen Stimulansprijs",
-   "samenvatting_bron": "",
-   "url": "https://www.sovon.nl/actueel/nieuwsberichten/sjoerd-ijzerman-en-menno-den-uijl-winnen-stimulansprijs",
-   "datum": null,
-   "versie": "3ff64f46423f65c4",
-   "extra": {},
-   "status": "nieuw",
-   "thema_treffers": {},
-   "verzameld_op": "2026-11-29T13:25:54+00:00"
-  },
-  {
-   "id": "0cc3151c3fa04c90",
-   "bron": "Cobouw",
-   "categorie": "Bouwmedia",
-   "methode": "web",
-   "soort": "",
-   "titel": "bouwbericht 27 nov 26 Eén aannemer voor nieuwbouw zwembaden Almen en Gorssel Zowel Almen als Gorssel, twee dorpen in de gemeente Lochem, krijgen nieuwe zwembaden. De gemeente en het bestuur van de Stichting Gorsselse Zwembaden werken samen aan de nieuwbouw.",
-   "samenvatting_bron": "",
-   "url": "https://www.cobouw.nl/341030/een-aannemer-voor-nieuwbouw-zwembaden-almen-en-gorssel",
-   "datum": null,
-   "versie": "51cc9c4c1c36eb3c",
-   "extra": {},
-   "status": "gewijzigd",
-   "thema_treffers": {
-    "Bouwcontext": [
-     "nieuwbouw",
-     "aannemer"
-    ]
-   },
-   "verzameld_op": "2026-11-29T13:25:54+00:00"
-  },
   {
    "id": "214a8054834d9780",
    "bron": "Tweede Kamer (documenten, moties, Kamerbrieven, vragen)",
@@ -213971,6 +213784,450 @@
     ]
    },
    "verzameld_op": "2026-12-12T19:42:06+00:00"
+  },
+  {
+   "id": "310ec8eebc28c4b4",
+   "bron": "Rijksoverheid nieuws over natuur",
+   "categorie": "Rijk",
+   "methode": "feed",
+   "soort": "",
+   "titel": "Vogelgriep vastgesteld in Beuningen",
+   "samenvatting_bron": "In Beuningen (provincie Gelderland) is vogelgriep vastgesteld op een dierenweide. Om verspreiding van het virus te voorkomen, heeft het ministerie van Landbouw, Visserij, Voedselzekerheid en Natuur (LVVN) besloten de circa 75 vogels op de locatie...",
+   "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/13/vogelgriep-vastgesteld-in-beuningen",
+   "datum": "2026-12-13",
+   "versie": "05fd2a3d00fba757",
+   "extra": {},
+   "status": "nieuw",
+   "thema_treffers": {},
+   "verzameld_op": "2026-12-13T19:07:53+00:00"
+  },
+  {
+   "id": "5737b00d6a0ca61d",
+   "bron": "Provincie Drenthe",
+   "categorie": "Provincies",
+   "methode": "web",
+   "soort": "",
+   "titel": "Rijk geeft groen licht voor gezamenlijke Drentse woningbouwplannen",
+   "samenvatting_bron": "",
+   "url": "https://www.provincie.drenthe.nl/actueel/nieuwsberichten/2026/december/rijk-geeft-groen-licht-gezamenlijke/",
+   "datum": null,
+   "versie": "ef9774074f7bde64",
+   "extra": {},
+   "status": "nieuw",
+   "thema_treffers": {
+    "Bouwcontext": [
+     "woningbouw"
+    ]
+   },
+   "verzameld_op": "2026-12-13T19:07:53+00:00"
+  },
+  {
+   "id": "15b4818f78205422",
+   "bron": "Wetenschappelijke publicaties (OpenAlex)",
+   "categorie": "Onderzoek",
+   "methode": "api_openalex",
+   "soort": "Wetenschappelijke publicatie (article)",
+   "titel": "Mapping EU Habitats Directive Annex I habitat types in Northern Finland by remote sensing",
+   "samenvatting_bron": "",
+   "url": "https://doi.org/10.1016/j.jenvman.2026.131519",
+   "datum": "2026-12-12",
+   "versie": "2c06fc0c98158adb",
+   "extra": {
+    "tijdschrift": "Journal of Environmental Management",
+    "instellingen": [],
+    "zoekvraag": "\"Nature Restoration Law\" OR \"Nature Restoration Regulation\" OR \"Habitats Directive\"",
+    "thema_hint": "Natuurherstel",
+    "open_access": true
+   },
+   "status": "nieuw",
+   "thema_treffers": {
+    "Natuurherstel en gebiedsbescherming": [
+     "habitats directive"
+    ]
+   },
+   "verzameld_op": "2026-12-13T19:07:53+00:00"
+  },
+  {
+   "id": "0c042c83df0d4f42",
+   "bron": "Wetenschappelijke publicaties (OpenAlex)",
+   "categorie": "Onderzoek",
+   "methode": "api_openalex",
+   "soort": "Wetenschappelijke publicatie (article)",
+   "titel": "Urban Heat Islands and Climate Change in Philadelphia: Environmental Impacts, Climate Modeling, and Adaptation Strategies",
+   "samenvatting_bron": "Urban heat islands are an increasingly important environmental challenge as cities experience population growth, infrastructure expansion, and changing climatic conditions. The urban heat island effect occurs when built-up areas become warmer than surrounding rural locations due to heat-absorbing materials, limited vegetation, human activities, and reduced natural cooling. Climate change may intensify these conditions by increasing average temperatures and the frequency of extreme heat events. This paper examines the relationship between urban heat islands and climate change in Philadelphia, Pennsylvania, with particular attention to environmental impacts, climate modeling approaches, and sustainable adaptation strategies. Using a conceptual review of scientific literature and established climate research, the paper discusses the influence of urban surfaces, vegetation, building density, and land-use patterns on urban temperatures. It also considers the potential value of urban climate models, satellite observations, green infrastructure, reflective materials, and heat-risk planning. The discussion highlights the importance of integrating climate information into urban development and public environmental policy. The paper argues that effective heat adaptation requires cooperation among local authorities, environmental researchers, urban planners, public health institutions, and communities. It concludes that combining scientific monitoring, nature-based solutions, and climat",
+   "url": "https://doi.org/10.5281/zenodo.25121429",
+   "datum": "2026-12-12",
+   "versie": "08c7d85903555268",
+   "extra": {
+    "tijdschrift": "Zenodo (CERN European Organization for Nuclear Research)",
+    "instellingen": [],
+    "zoekvraag": "(\"urban biodiversity\" OR \"urban green space\" OR \"green infrastructure\") AND (housing OR \"urban development\" OR \"urban planning\" OR building)",
+    "thema_hint": "Natuurherstel",
+    "open_access": true
+   },
+   "status": "nieuw",
+   "thema_treffers": {},
+   "verzameld_op": "2026-12-13T19:07:53+00:00"
+  },
+  {
+   "id": "7049e121edc87629",
+   "bron": "Wetenschappelijke publicaties (OpenAlex)",
+   "categorie": "Onderzoek",
+   "methode": "api_openalex",
+   "soort": "Wetenschappelijke publicatie (article)",
+   "titel": "FROM GREEN SPACES TO SOCIAL-ECOLOGICAL COMMONS: REIMAGINING URBAN GOVERNANCE THROUGH INDIAN KNOWLEDGE SYSTEM AND LOCAL ECOLOGICAL PRACTICES IN MADHYA PRADESH",
+   "samenvatting_bron": "Rapid urbanisation across Indian cities has placed increasing pressure on the ecological functions of urban green spaces, while governance of these spaces continues to rely largely on technical and administrative planning models. This paper examines whether such governance can be strengthened by engaging locally grounded ecological knowledge alongside scientific and administrative expertise. Drawing on secondary literature, documented case studies, and existing ethno-ecological research, the paper distinguishes Indian Knowledge Systems from the ecological knowledge of tribal communities of Madhya Pradesh -the Gond, Korku, Bhil, Bhilala and Baiga - and examines documented practices concerning vegetation use, sacred-grove conservation, and community water management. Building on commons theory (Ostrom, 1990; Colding & Barthel, 2013) and the multiple evidence base approach to knowledge integration (Tengö et al., 2014), the paper develops a Knowledge-Plural Urban Green Governance framework and argues that urban green spaces in Madhya Pradesh can be reconceptualised as social-ecological commons under specific institutional conditions. The paper concludes that meaningful integration of diverse knowledge traditions requires deliberate governance mechanisms rather than incidental consultation. Keywords: Indian Knowledge Systems, Urban Green Spaces, Traditional Ecological Knowledge, Social-Ecological Commons, Madhya Pradesh, Urban Governance",
+   "url": "https://ajeee.co.in/index.php/ajeee/article/view/6892",
+   "datum": "2026-12-11",
+   "versie": "a56e927a861f57d0",
+   "extra": {
+    "tijdschrift": "ACCENT JOURNAL OF  ECONOMICS ECOLOGY  & ENGINEERING",
+    "instellingen": [],
+    "zoekvraag": "(\"urban biodiversity\" OR \"urban green space\" OR \"green infrastructure\") AND (housing OR \"urban development\" OR \"urban planning\" OR building)",
+    "thema_hint": "Natuurherstel",
+    "open_access": true
+   },
+   "status": "nieuw",
+   "thema_treffers": {},
+   "verzameld_op": "2026-12-13T19:07:53+00:00"
+  },
+  {
+   "id": "9f47b7fcbc3470e8",
+   "bron": "Wetenschappelijke publicaties (OpenAlex)",
+   "categorie": "Onderzoek",
+   "methode": "api_openalex",
+   "soort": "Wetenschappelijke publicatie (article)",
+   "titel": "Climate-resilient buildings: a multi-scale framework for adaptive urban cooling that integrates passive design, urban morphology, and smart energy management",
+   "samenvatting_bron": "",
+   "url": "https://doi.org/10.1016/j.enbuild.2026.118679",
+   "datum": "2026-12-10",
+   "versie": "7a23d9a9c664a5a0",
+   "extra": {
+    "tijdschrift": "Energy and Buildings",
+    "instellingen": [
+     "North China Electric Power University",
+     "Purdue University West Lafayette",
+     "Xi'an University of Architecture and Technology"
+    ],
+    "zoekvraag": "(\"urban biodiversity\" OR \"urban green space\" OR \"green infrastructure\") AND (housing OR \"urban development\" OR \"urban planning\" OR building)",
+    "thema_hint": "Natuurherstel",
+    "open_access": false
+   },
+   "status": "nieuw",
+   "thema_treffers": {},
+   "verzameld_op": "2026-12-13T19:07:53+00:00"
+  },
+  {
+   "id": "1f984613f08ce9de",
+   "bron": "Wetenschappelijke publicaties (OpenAlex)",
+   "categorie": "Onderzoek",
+   "methode": "api_openalex",
+   "soort": "Wetenschappelijke publicatie (article)",
+   "titel": "Negative impacts of roads on freshwater biodiversity: a global emergency",
+   "samenvatting_bron": "The accelerating global expansion of road networks, including in many remote areas and pristine landscapes, poses escalating threats to ecosystems and biodiversity. Here, we provide a broad overview complemented by specific examples of the negative impacts of roads on freshwater biodiversity, including effects of deforestation, erosion and siltation, habitat fragmentation, pollution, wildlife roadkill, introduction and spread of invasive species, and increased fishing activities. To address these issues, we conclude with 10 recommendations to guide scientists, managers, local communities, and decision-makers. Our guidelines include preventive and corrective actions to decrease the negative impacts from roads on freshwater biodiversity and, consequently, on its ecosystem services. Our framework may be applied from national to international scales, especially in relation to targets and goals of the Kunming-Montreal Global Biodiversity Framework. The disruptive effects of roads on freshwater biodiversity constitute a global emergency that must be addressed worldwide with vigor, ingenuity, commitment, and agility.",
+   "url": "https://doi.org/10.1093/biosci/biag152",
+   "datum": "2026-12-12",
+   "versie": "882b3611b2ed520f",
+   "extra": {
+    "tijdschrift": "BioScience",
+    "instellingen": [
+     "Australian Rivers Institute",
+     "Centre for Tropical Environmental and Sustainability Science",
+     "Griffith University",
+     "Instituto Nacional de Pesquisas da Amazônia",
+     "James Cook University"
+    ],
+    "zoekvraag": "(\"wildlife crossing\" OR \"wildlife crossings\" OR \"road ecology\" OR \"roadkill\" OR \"habitat fragmentation\") AND (road OR roads OR railway OR infrastructure)",
+    "thema_hint": "Soortenbescherming",
+    "open_access": false
+   },
+   "status": "nieuw",
+   "thema_treffers": {
+    "Natuurherstel en gebiedsbescherming": [
+     "biodiversity"
+    ]
+   },
+   "verzameld_op": "2026-12-13T19:07:53+00:00"
+  },
+  {
+   "id": "56a81e4ccef67aca",
+   "bron": "Wetenschappelijke publicaties (OpenAlex)",
+   "categorie": "Onderzoek",
+   "methode": "api_openalex",
+   "soort": "Wetenschappelijke publicatie (preprint)",
+   "titel": "Seasonal variation outweighs substrate effects on metazoan communities in and around a young offshore wind farm: two years of eDNA monitoring",
+   "samenvatting_bron": "Offshore wind farms (OWFs) are essential for the global renewable energy transition, leading to significant expansions of OWFs in Europe, including the Dutch North Sea. While OWFs pose risks for marine underwater life during construction, opportunities arise once the turbines and associated scour protection are installed. This study uses environmental DNA (eDNA) combined with a multi-marker approach to assess how metazoan communities in and around a recently installed Dutch OWF differ between substrates and develop over time. The primary (hard substrate) effects and secondary (bottom-rest) effects are assessed by monitoring two substrates (scour protection and sandy seabed) distributed over six locations, at four-month intervals, for two years. Inferred food webs are constructed using the detected invertebrate and vertebrate species composition. Species richness of both substrates was similar, however, over thirty species were uniquely detected on the scour protection. Species composition was primarily affected by sampling moment, followed by substrate. Food web parameters were comparable between substrates and across sampling moments. With the planned expansion of OWFs in the North Sea, continued and frequent (eDNA) monitoring is essential to gain insight in the long-term development of species composition on the scour protection of those turbines.",
+   "url": "https://doi.org/10.64898/2026.12.10.772289",
+   "datum": "2026-12-12",
+   "versie": "143c5b0b8a84e9b6",
+   "extra": {
+    "tijdschrift": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "instellingen": [
+     "Wageningen University & Research"
+    ],
+    "zoekvraag": "(\"environmental DNA\" OR eDNA) AND (monitoring OR survey OR detection)",
+    "thema_hint": "eDNA en monitoring",
+    "open_access": true
+   },
+   "status": "nieuw",
+   "thema_treffers": {
+    "eDNA en monitoring": [
+     "eDNA",
+     "environmental DNA"
+    ]
+   },
+   "verzameld_op": "2026-12-13T19:07:53+00:00"
+  },
+  {
+   "id": "722034becd15abe1",
+   "bron": "Wetenschappelijke publicaties (OpenAlex)",
+   "categorie": "Onderzoek",
+   "methode": "api_openalex",
+   "soort": "Wetenschappelijke publicatie (article)",
+   "titel": "Reconstructing historical shark eDNA signals from sedimentary archives to inform conservation assessment",
+   "samenvatting_bron": "Long‐term evaluation of marine conservation are often constrained by the scarcity of ecological records predating major exploitation and management. This limitation is particularly relevant for marine megafauna such as sharks, for which historical monitoring is sparse despite substantial changes in fishing pressure over the past century. To address this lack of data, we developed an integrated molecular framework combining metabarcoding with high‐sensitivity, species‐specific digital PCR (dPCR) assays to reconstruct historical shark molecular signals from sedimentary environmental DNA (eDNA) across decadal‐to‐centennial timescales. We applied this approach to dated seagrass sediment cores spanning approximately 1900–2019 from the Great Bahama Bank, within the Bahamas Shark Sanctuary, where shark protection has been progressively strengthened over the past three decades. Metabarcoding revealed a shark assemblage signal dominated by Carcharhinidae and tiger shark (Galeocerdo cuvier), with no marked shifts in overall community composition among the early historical baseline (1900–1953), industrial fishery expansion (1954–1992), and postban protection (1993–2019) periods. Contrasting temporal patterns nevertheless emerged at the species level, with nurse shark (Ginglymostoma cirratum) detected less frequently in recent sediments and blue shark (Prionace glauca) showing a significant positive temporal trend, with renewed detections from the late 20th century onward. Species‐specif",
+   "url": "https://doi.org/10.1111/cobi.70437",
+   "datum": "2026-12-12",
+   "versie": "f7fa96b3f591941d",
+   "extra": {
+    "tijdschrift": "Conservation Biology",
+    "instellingen": [
+     "Edith Cowan University",
+     "King Abdullah University of Science and Technology"
+    ],
+    "zoekvraag": "(\"environmental DNA\" OR eDNA) AND (monitoring OR survey OR detection)",
+    "thema_hint": "eDNA en monitoring",
+    "open_access": true
+   },
+   "status": "nieuw",
+   "thema_treffers": {
+    "eDNA en monitoring": [
+     "eDNA",
+     "environmental DNA"
+    ]
+   },
+   "verzameld_op": "2026-12-13T19:07:53+00:00"
+  },
+  {
+   "id": "eda9f1c607d9b853",
+   "bron": "Wetenschappelijke publicaties (OpenAlex)",
+   "categorie": "Onderzoek",
+   "methode": "api_openalex",
+   "soort": "Wetenschappelijke publicatie (article)",
+   "titel": "Multimodal intelligence for fungal biodiversity discovery and ecological forecasting",
+   "samenvatting_bron": "Fungal biodiversity remains underexplored despite its contributions to ecosystem functioning, nutrient cycling, and plant–soil interactions. Global estimates suggest 2.2–3.8 million fungal species, of which fewer than 150,000 have been described. Conventional approaches, including field observation, morphological identification, and culture-dependent isolation, remain essential but often overlook cryptic, ephemeral, and unculturable taxa. Emerging technologies, including environmental DNA (eDNA) metabarcoding, artificial intelligence (AI), hyperspectral sensing, geospatial modelling, and digital twins, could transform mycology into a predictive, data-driven discipline. This review evaluates their potential for detection, identification, biodiversity assessment, and ecological forecasting. Approximately 73% of terrestrial ecoregions lack public arbuscular mycorrhizal fungal sequencing data, revealing geographical bias. AI-based identification systems report accuracies of 95–98.9%, with one CNN–Transformer hybrid achieving a macro-F1 score of 0.94. Hyperspectral approaches exceed 90% accuracy in agricultural pathogen-detection studies, although species-level biodiversity application remains unvalidated. We introduce the Fungal Digital Intelligence Framework (FDIF), a seven-layer architecture integrating detection, identification, data integration, prediction, simulation, validation, and continuous learning. It unifies molecular, spectral, environmental, and geospatial informati",
+   "url": "https://doi.org/10.47264/idea.nasij/7.1.15",
+   "datum": "2026-12-11",
+   "versie": "00c35399e8c7bc7e",
+   "extra": {
+    "tijdschrift": "Natural and Applied Sciences International Journal (NASIJ)",
+    "instellingen": [
+     "University of Swat"
+    ],
+    "zoekvraag": "(\"environmental DNA\" OR eDNA) AND (monitoring OR survey OR detection)",
+    "thema_hint": "eDNA en monitoring",
+    "open_access": true
+   },
+   "status": "nieuw",
+   "thema_treffers": {
+    "Natuurherstel en gebiedsbescherming": [
+     "biodiversity"
+    ],
+    "eDNA en monitoring": [
+     "eDNA",
+     "environmental DNA"
+    ]
+   },
+   "verzameld_op": "2026-12-13T19:07:53+00:00"
+  },
+  {
+   "id": "9ac2779927e73cd3",
+   "bron": "Wetenschappelijke publicaties (OpenAlex)",
+   "categorie": "Onderzoek",
+   "methode": "api_openalex",
+   "soort": "Wetenschappelijke publicatie (article)",
+   "titel": "Lessons on success in nature-based solutions from the largest river restoration project in the Netherlands",
+   "samenvatting_bron": "Climate change is heightening flood risks worldwide, increasing interest in nature-based solutions (NbSs) such as river widening and floodplain lowering. Academic and policy discourse offers many definitions of a successful NbS. Drawing on this literature and on the largest river restoration project in the Netherlands, we derive four lessons for practitioners: NbS goals should be designed to evolve with changing contexts while reconciling ecological and socio-economic objectives; multiple actors observing the system can mitigate evaluation pitfalls when a coordinated monitoring framework is absent; cross-sector coalitions can advance procedural justice but consultative participation and short-term compensation may leave distributive concerns unaddressed; strong narratives of success are crucial for scaling NbSs, yet warrant scrutiny as they can obscure trade-offs and silence dissenting voices. Building on these lessons, we propose a conceptual framework that distinguishes between success in process and success in outcomes as a basis for more rigorous and inclusive NbS evaluation.",
+   "url": "https://doi.org/10.1016/j.isci.2026.118452",
+   "datum": "2026-12-12",
+   "versie": "ecccda99d61b7713",
+   "extra": {
+    "tijdschrift": "iScience",
+    "instellingen": [
+     "Delft University of Technology",
+     "Hanze University of Applied Sciences",
+     "International Institute for Applied Systems Analysis",
+     "Maastricht University",
+     "University of Göttingen"
+    ],
+    "zoekvraag": "\"nature-based solutions\" AND (urban OR city OR building OR \"built environment\" OR flood OR heat)",
+    "thema_hint": "Klimaatadaptatie",
+    "open_access": true
+   },
+   "status": "nieuw",
+   "thema_treffers": {},
+   "verzameld_op": "2026-12-13T19:07:53+00:00"
+  },
+  {
+   "id": "ead5733b0956c0f4",
+   "bron": "Wetenschappelijke publicaties (OpenAlex)",
+   "categorie": "Onderzoek",
+   "methode": "api_openalex",
+   "soort": "Wetenschappelijke publicatie (article)",
+   "titel": "Land readjustment for flood risk reduction: Lessons from Taiwan for climate adaptation debates",
+   "samenvatting_bron": "In the face of climate change, cities need innovative land use and redevelopment strategies to help expand infrastructure, nature-based solutions, and resilient, affordable housing while minimizing displacement and managing costs. Land readjustment is a land assembly and redevelopment strategy used worldwide for disaster recovery, infrastructure development, and settlement upgrading, but few studies have examined its application to pre-disaster flood risk reduction. This study examines two cases from Taiwan, which has used land readjustment extensively in developing its urban levees, floodwalls, drainage systems, and stormwater detention infrastructure. We examine whether these tools helped Taiwan overcome common barriers that dominant property rights systems pose for transformative climate adaptation elsewhere. Building on the conceptual framework of Shi et al. (2025), we use these cases to show how property-related barriers to transformative climate adaptation exist as a spectrum of voluntary / coercive collective action, (de)commodification, and ecological dynamism or control. We find that land readjustment can leverage land resources in the absence of public funding to enable on-site resettlement and flood control infrastructure. However, it can intensify the levee effect, densifying development just behind new infrastructure; displace the most vulnerable residents, such as tenants and smallholders; and harden shoreline edges, thereby decreasing ecological habitat and ada",
+   "url": "https://doi.org/10.1016/j.landusepol.2026.108447",
+   "datum": "2026-12-12",
+   "versie": "962ac11dfee748f3",
+   "extra": {
+    "tijdschrift": "Land Use Policy",
+    "instellingen": [
+     "Cornell University",
+     "National Cheng Kung University"
+    ],
+    "zoekvraag": "\"nature-based solutions\" AND (urban OR city OR building OR \"built environment\" OR flood OR heat)",
+    "thema_hint": "Klimaatadaptatie",
+    "open_access": true
+   },
+   "status": "nieuw",
+   "thema_treffers": {
+    "Klimaatadaptatie": [
+     "climate adaptation"
+    ]
+   },
+   "verzameld_op": "2026-12-13T19:07:53+00:00"
+  },
+  {
+   "id": "8aa6e36896d2739e",
+   "bron": "Wetenschappelijke publicaties (OpenAlex)",
+   "categorie": "Onderzoek",
+   "methode": "api_openalex",
+   "soort": "Wetenschappelijke publicatie (book-chapter)",
+   "titel": "Introduction to Coastal Engineering",
+   "samenvatting_bron": "Coastal engineering occupies a unique position within civil engineering, applying scientific and engineering principles at the dynamic interface where land meets water. This opening chapter introduces the discipline by examining its definition, historical evolution, and the modern challenges it must confront. Coastal engineers are responsible for planning, designing, constructing, and maintaining works in the coastal zone – including open ocean coasts, semi-enclosed seas, estuaries, and large lakes – to manage shoreline erosion, protect communities from flooding and storm surge, support navigation in harbors and inlets, and enable safe deployment of marine infrastructure. Because the coastal zone is shaped by waves, tides, currents, sediments, and corrosive marine environments, the field is inherently interdisciplinary, drawing on oceanography, meteorology, geology, geomorphology, and environmental science. This chapter then traces the historical development of coastal engineering from ancient harbor works in the Mediterranean, Red Sea, and Persian Gulf – where engineers observed tides, currents, and longshore drift millennia before formal theory existed – through medieval and Renaissance advances in land reclamation and lagoon protection, particularly in the Netherlands and Venice. The decisive turning point arrived in the 19 th and 20 th centuries when fluid mechanics, soil mechanics, and statistical wave analysis matured into the formal discipline we recognize today. The t",
+   "url": "https://doi.org/10.1002/9781394288601.ch1",
+   "datum": "2026-12-11",
+   "versie": "dcb052bfca27e715",
+   "extra": {
+    "tijdschrift": "Wiley eBooks",
+    "instellingen": [
+     "Obuda University",
+     "Sultan Qaboos University",
+     "University of Technology Sydney"
+    ],
+    "zoekvraag": "\"nature-based solutions\" AND (urban OR city OR building OR \"built environment\" OR flood OR heat)",
+    "thema_hint": "Klimaatadaptatie",
+    "open_access": false
+   },
+   "status": "nieuw",
+   "thema_treffers": {},
+   "verzameld_op": "2026-12-13T19:07:53+00:00"
+  },
+  {
+   "id": "81c8878897fcc63d",
+   "bron": "Wetenschappelijke publicaties (OpenAlex)",
+   "categorie": "Onderzoek",
+   "methode": "api_openalex",
+   "soort": "Wetenschappelijke publicatie (book-chapter)",
+   "titel": "Coastal Wave‐Induced Response",
+   "samenvatting_bron": "Building on the wave physics established in Chapter 2, this chapter examines how the coastal system responds – physically, morphologically, and structurally – to wave forcing. It opens with coastal sediment transport, the master process that shapes beaches and continually rearranges the seabed. Sediment mobilization by waves, currents, and tides is presented through energy-based transport theories, equilibrium beach profile (EBP) concepts, and modern measurement techniques, including video, LIDAR, and satellite remote sensing. The chapter then turns to hydrodynamic scour, the localized erosion that develops around piers, monopiles, seawalls, and breakwaters and is a primary cause of failure for both coastal and offshore renewable infrastructure. Seven controlling factors – flow velocity and intensity, wave parameters, sediment characteristics, structural geometry, approach flow depth, the presence of live-bed transport, and scour protection or armoring – are analyzed in turn, with attention to clearwater versus live-bed regimes and the dimensionless parameters used to compare scenarios. Subsequent sections treat shore protection strategies, contrasting hard engineering (rock, concrete, and steel structures) with soft engineering (beach nourishment, dune restoration, and nature-based solutions [NBS]) and emphasizing site-specific selection driven by wave climate, sediment supply, and stakeholder objectives. Coastal morphology is presented as the integrative discipline that lin",
+   "url": "https://doi.org/10.1002/9781394288601.ch3",
+   "datum": "2026-12-11",
+   "versie": "bbd688f478c8d3d8",
+   "extra": {
+    "tijdschrift": "Wiley eBooks",
+    "instellingen": [
+     "Obuda University",
+     "Sultan Qaboos University",
+     "University of Technology Sydney"
+    ],
+    "zoekvraag": "\"nature-based solutions\" AND (urban OR city OR building OR \"built environment\" OR flood OR heat)",
+    "thema_hint": "Klimaatadaptatie",
+    "open_access": false
+   },
+   "status": "nieuw",
+   "thema_treffers": {},
+   "verzameld_op": "2026-12-13T19:07:53+00:00"
+  },
+  {
+   "id": "7da5630625306363",
+   "bron": "STOWA",
+   "categorie": "Onderzoek",
+   "methode": "web",
+   "soort": "",
+   "titel": "Regio Noorderkwartier voorloper in samenwerking indirecte lozingen",
+   "samenvatting_bron": "",
+   "url": "https://www.stowa.nl/nieuws/regio-noorderkwartier-voorloper-samenwerking-indirecte-lozingen",
+   "datum": null,
+   "versie": "56e94cb353de2621",
+   "extra": {},
+   "status": "nieuw",
+   "thema_treffers": {
+    "Waterkwaliteit": [
+     "lozing"
+    ]
+   },
+   "verzameld_op": "2026-12-13T19:07:53+00:00"
+  },
+  {
+   "id": "d0e5d8cfa0d09be5",
+   "bron": "NOS Binnenland",
+   "categorie": "Media",
+   "methode": "feed",
+   "soort": "",
+   "titel": "Sleepboten trekken vastgelopen containerschip op Westerschelde los",
+   "samenvatting_bron": "Het grote containerschip dat zondagochtend op de Westerschelde vastliep, is weer losgetrokken, meldt Rijkswaterstaat. Het schip, de Ambition, was onderweg naar Antwerpen. Ter hoogte van het dorp Hoofdplaat voer het op een zandbank. Mogelijk had het schip te maken met motorproblemen waardoor het buiten de vaargeul was geraakt, schrijft Omroep Zeeland . Zo werd het schip losgetrokken: Eerdere pogingen om het schip los te trekken, mislukten. Rond 14.30 uur begon een nieuwe reddingspoging, die volgens Rijkswaterstaat meer kans van slagen had, omdat het waterpeil rond 16.30 uur op zijn hoogst kwam te staan. 13.000 containers Met behulp van zeventien sleepboten werd het containerschip weer in gang getrokken. Het schip wordt nu naar een ankerplaats op de Westerschelde gebracht, waar duikers inspecteren of het beschadigd is geraakt. Het vastgelopen schip vormde geen bedreiging voor de omgeving: ander scheepvaartverkeer richting Antwerpen kon er met gepaste snelheid langs varen. Ook zijn er geen vloeistoffen in de Westerschelde gelekt. De Ambition is gebouwd in Zuid-Korea en vaart onder Liberiaanse vlag. Het vrachtschip wordt ingezet door rederij Maersk en kan ruim 13.000 containers vervoeren.",
+   "url": "https://nos.nl/l/2643681",
+   "datum": "2026-12-13",
+   "versie": "39fb336505634b0f",
+   "extra": {},
+   "status": "nieuw",
+   "thema_treffers": {
+    "Bouwcontext": [
+     "rijkswaterstaat"
+    ]
+   },
+   "verzameld_op": "2026-12-13T19:07:53+00:00"
+  },
+  {
+   "id": "2cd47c394b12da97",
+   "bron": "NOS Binnenland",
+   "categorie": "Media",
+   "methode": "feed",
+   "soort": "",
+   "titel": "Vrachtschip vastgelopen op Westerschelde, poging tot vlottrekken mislukt",
+   "samenvatting_bron": "Op de Westerschelde is ter hoogte van het dorp Hoofdplaat een groot containerschip vastgelopen. Het gaat om het schip Ambition dat onderweg is naar Antwerpen. Het volgeladen vrachtschip van ruim 350 meter lang is vanochtend vroeg net buiten de vaargeul vastgelopen. Hoe dit kon gebeuren is niet bekend. Rond 08.45 uur is met meerdere sleepboten een poging gedaan het schip vlot te trekken, maar omdat het waterpeil toen al was gedaald, mislukte die poging. De volgende poging staat gepland voor 14.30 uur. 13.000 containers Omdat het schip net buiten de vaargeul is vastgelopen, kan het andere scheepvaartverkeer richting Antwerpen met gepaste snelheid langs het schip varen, schrijft Omroep Zeeland . Volgens Rijkswaterstaat lijkt het schip niet beschadigd en vormt het geen gevaar voor de omgeving. Ook lekken er geen vloeistoffen de Westerschelde in. De Ambition is gebouwd in Zuid-Korea en vaart onder Liberiaanse vlag. Het wordt ingezet door rederij Maersk en kan meer dan 13.000 containers vervoeren.",
+   "url": "https://nos.nl/l/2643614",
+   "datum": "2026-12-13",
+   "versie": "af53440bc12c93a0",
+   "extra": {},
+   "status": "nieuw",
+   "thema_treffers": {
+    "Bouwcontext": [
+     "rijkswaterstaat"
+    ]
+   },
+   "verzameld_op": "2026-12-13T19:07:53+00:00"
+  },
+  {
+   "id": "2bb45c4146d0a00b",
+   "bron": "NU.nl Algemeen",
+   "categorie": "Media",
+   "methode": "feed",
+   "soort": "",
+   "titel": "Vastgelopen containerschip losgetrokken van ondiep gedeelte Westerschelde",
+   "samenvatting_bron": "Het in Zeeland vastgelopen containerschip Ambition is zondag rond 17.00 uur losgetrokken, meldt Rijkswaterstaat. Zondagochtend liep het containerschip vast in een ondiep gedeelte van de Westerschelde.",
+   "url": "https://www.nu.nl/binnenland/6419745/vastgelopen-containerschip-losgetrokken-van-ondiep-gedeelte-westerschelde.html",
+   "datum": "2026-12-13",
+   "versie": "aff5fda77bb5043d",
+   "extra": {},
+   "status": "nieuw",
+   "thema_treffers": {
+    "Bouwcontext": [
+     "rijkswaterstaat"
+    ]
+   },
+   "verzameld_op": "2026-12-13T19:07:53+00:00"
   }
  ]
 }
