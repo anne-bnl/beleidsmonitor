@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-13T19:07:53+00:00",
+ "bijgewerkt": "2026-12-14T20:56:19+00:00",
  "items": [
   {
    "id": "cec1d5cdd40e4f19",
@@ -32,7 +32,7 @@
    "wat": "Regels betreffende de financiering van politieke partijen en transparantieregels met betrekking tot hun interne organisatie en financiën, evenals regels met betrekking tot het toezicht en het verbieden van politieke partijen (Wet op de politieke partijen) (36742) (antwoord 1e termijn + 2e termijn)",
    "datum": "2026-12-14",
    "tijd": "10:00",
-   "status": "Gepland",
+   "status": "Uitgevoerd",
    "commissie": "vaste commissie voor Binnenlandse Zaken",
    "commissie_afk": "BiZa",
    "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A05819",
@@ -60,7 +60,7 @@
    "wat": "EU-informatievoorziening",
    "datum": "2026-12-14",
    "tijd": "14:00",
-   "status": "Gepland",
+   "status": "Uitgevoerd",
    "commissie": "vaste commissie voor Europese Zaken",
    "commissie_afk": "EU",
    "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09488",
@@ -638,6 +638,20 @@
    "bouw": false
   },
   {
+   "id": "c3b0579bf3ab55bb",
+   "bron": "Tweede Kamer",
+   "soort": "Gesprek",
+   "wat": "Nepalese delegatie",
+   "datum": "2027-01-14",
+   "tijd": "11:30",
+   "status": "Gepland",
+   "commissie": "vaste commissie voor Klimaat en Groene Groei",
+   "commissie_afk": "K&GG",
+   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09405",
+   "themas": [],
+   "kerncommissie": true
+  },
+  {
    "id": "317171bc9c4bc31c",
    "bron": "Tweede Kamer",
    "soort": "Commissiedebat",
@@ -686,6 +700,18 @@
    "start": "2026-11-18",
    "url": "https://www.internetconsultatie.nl/wetdirectaanpassenob",
    "commissie": "Fin",
+   "themas": [],
+   "bouw": false
+  },
+  {
+   "id": "a8f57feea70daf10",
+   "bron": "Internetconsultatie",
+   "soort": "Consultatie",
+   "wat": "Regeling Kwaliteitsborging opleidingsinstellingen stralingsbescherming",
+   "datum": "2027-01-18",
+   "start": "2026-12-14",
+   "url": "https://www.internetconsultatie.nl/kwaliteitsborging_opleidingen_stralingsbescherming",
+   "commissie": "IenW",
    "themas": [],
    "bouw": false
   },
@@ -754,6 +780,20 @@
    "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09215",
    "themas": [],
    "kerncommissie": true
+  },
+  {
+   "id": "014b2b3282125b98",
+   "bron": "Tweede Kamer",
+   "soort": "Rondetafelgesprek",
+   "wat": "Burgerberaden",
+   "datum": "2027-01-20",
+   "tijd": "15:00",
+   "status": "Gepland",
+   "commissie": "vaste commissie voor Binnenlandse Zaken",
+   "commissie_afk": "BiZa",
+   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A08661",
+   "themas": [],
+   "kerncommissie": false
   },
   {
    "id": "d1846ee93e7134fc",
@@ -832,6 +872,18 @@
    "bouw": false
   },
   {
+   "id": "1b2fa90065f9919f",
+   "bron": "Internetconsultatie",
+   "soort": "Consultatie",
+   "wat": "Tijdelijke subsidieregeling varen op waterstof",
+   "datum": "2027-01-24",
+   "start": "2026-12-14",
+   "url": "https://www.internetconsultatie.nl/varen_op_waterstof_werkschepen",
+   "commissie": "IenW",
+   "themas": [],
+   "bouw": false
+  },
+  {
    "id": "542f15254a6dbb08",
    "bron": "Internetconsultatie",
    "soort": "Consultatie",
@@ -872,6 +924,18 @@
    "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A06533",
    "themas": [],
    "kerncommissie": true
+  },
+  {
+   "id": "14a5c023ad928c2a",
+   "bron": "Internetconsultatie",
+   "soort": "Consultatie",
+   "wat": "Wijziging Omgevingsregeling EPBD IV tweede tranche",
+   "datum": "2027-01-26",
+   "start": "2026-12-14",
+   "url": "https://www.internetconsultatie.nl/omgevingsregeling_epbdiv_tranche2",
+   "commissie": "BZK",
+   "themas": [],
+   "bouw": false
   },
   {
    "id": "ed665aee500981fd",
@@ -1066,6 +1130,18 @@
    "kerncommissie": true
   },
   {
+   "id": "f6a8c7de1730114d",
+   "bron": "Internetconsultatie",
+   "soort": "Consultatie",
+   "wat": "Wetsvoorstel suikerbelastingen",
+   "datum": "2027-02-04",
+   "start": "2026-12-14",
+   "url": "https://www.internetconsultatie.nl/wetsvoorstel_suikerbelastingen",
+   "commissie": "VWS",
+   "themas": [],
+   "bouw": false
+  },
+  {
    "id": "c74ee863e8de63dc",
    "bron": "Tweede Kamer",
    "soort": "Commissiedebat",
@@ -1220,6 +1296,20 @@
    "kerncommissie": true
   },
   {
+   "id": "a4bce26b4395e4fa",
+   "bron": "Tweede Kamer",
+   "soort": "Commissiedebat",
+   "wat": "Slagvaardige overheid en regeldruk ",
+   "datum": "2027-02-18",
+   "tijd": "14:00",
+   "status": "Gepland",
+   "commissie": "vaste commissie voor Binnenlandse Zaken",
+   "commissie_afk": "BiZa",
+   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09531",
+   "themas": [],
+   "kerncommissie": false
+  },
+  {
    "id": "3b4ef6decb35863d",
    "bron": "Tweede Kamer",
    "soort": "Commissiedebat",
@@ -1246,6 +1336,18 @@
    "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09081",
    "themas": [],
    "kerncommissie": false
+  },
+  {
+   "id": "137a2cdc69c05795",
+   "bron": "Internetconsultatie",
+   "soort": "Consultatie",
+   "wat": "Wetsvoorstel marktremediebevoegdheid ACM",
+   "datum": "2027-02-22",
+   "start": "2026-12-14",
+   "url": "https://www.internetconsultatie.nl/marktremediebevoegdheid",
+   "commissie": "EZK",
+   "themas": [],
+   "bouw": false
   },
   {
    "id": "8f478c0e97f43d02",
