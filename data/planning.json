@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-16T00:24:43+00:00",
+ "bijgewerkt": "2026-12-16T15:25:10+00:00",
  "items": [
   {
    "id": "4c7f0a962a747112",
@@ -40,6 +40,22 @@
    "kerncommissie": false
   },
   {
+   "id": "e59d1da373573281",
+   "bron": "Tweede Kamer",
+   "soort": "Gesprek",
+   "wat": "UITGESTELD TOT NADER ORDER - Ambtelijk vertrouwelijk gesprek over de 'Aanvullende reactie in de inbreukprocedure inzake de bescherming van de grutto onder de Vogelrichtlijn'",
+   "datum": "2026-12-16",
+   "tijd": "13:00",
+   "status": "Verplaatst",
+   "commissie": "vaste commissie voor Landbouw, Visserij, Voedselzekerheid en Natuur",
+   "commissie_afk": "LVVN",
+   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A08449",
+   "themas": [
+    "Natuurherstel en gebiedsbescherming"
+   ],
+   "kerncommissie": true
+  },
+  {
    "id": "fbad404b6f88d9d0",
    "bron": "Tweede Kamer",
    "soort": "Commissiedebat",
@@ -54,28 +70,12 @@
    "kerncommissie": true
   },
   {
-   "id": "df5e102b346f8924",
-   "bron": "Tweede Kamer",
-   "soort": "Gesprek",
-   "wat": "Ambtelijk vertrouwelijk gesprek over de 'Aanvullende reactie in de inbreukprocedure inzake de bescherming van de grutto onder de Vogelrichtlijn'",
-   "datum": "2026-12-16",
-   "tijd": "13:00",
-   "status": "Gepland",
-   "commissie": "vaste commissie voor Landbouw, Visserij, Voedselzekerheid en Natuur",
-   "commissie_afk": "LVVN",
-   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A08449",
-   "themas": [
-    "Natuurherstel en gebiedsbescherming"
-   ],
-   "kerncommissie": true
-  },
-  {
    "id": "590aa76c51167589",
    "bron": "Tweede Kamer",
    "soort": "Plenair debat (wetgeving)",
    "wat": "Wijziging van de Omgevingswet (spoedwet vervangen omgevingswaarden stikstofdepositie door omgevingswaarden stikstofemissie) (37052)",
    "datum": "2026-12-16",
-   "tijd": "14:00",
+   "tijd": "14:01",
    "status": "Gepland",
    "commissie": "TK",
    "commissie_afk": "TK",
@@ -103,7 +103,7 @@
    "id": "0948ae0c4e0ce0e4",
    "bron": "Tweede Kamer",
    "soort": "Notaoverleg",
-   "wat": "Nota Ruimte (tot nader order uitgesteld)",
+   "wat": "Nota Ruimte (verplaatst naar 27 januari 2027)",
    "datum": "2026-12-16",
    "tijd": "16:00",
    "status": "Verplaatst",
@@ -262,18 +262,6 @@
    "bouw": false
   },
   {
-   "id": "fb93314a4c7df3b9",
-   "bron": "Internetconsultatie",
-   "soort": "Consultatie",
-   "wat": "verwijderen SETU Standard for Vacancies 1.1",
-   "datum": "2026-12-21",
-   "start": "2026-11-23",
-   "url": "https://www.internetconsultatie.nl/verwijderen_setu_vacancies",
-   "commissie": "BZK",
-   "themas": [],
-   "bouw": false
-  },
-  {
    "id": "47d557d61bee4681",
    "bron": "Internetconsultatie",
    "soort": "Consultatie",
@@ -293,6 +281,18 @@
    "datum": "2026-12-21",
    "start": "2026-11-23",
    "url": "https://www.internetconsultatie.nl/versiewijzigingen_setu",
+   "commissie": "BZK",
+   "themas": [],
+   "bouw": false
+  },
+  {
+   "id": "fb93314a4c7df3b9",
+   "bron": "Internetconsultatie",
+   "soort": "Consultatie",
+   "wat": "verwijderen SETU Standard for Vacancies 1.1",
+   "datum": "2026-12-21",
+   "start": "2026-11-23",
+   "url": "https://www.internetconsultatie.nl/verwijderen_setu_vacancies",
    "commissie": "BZK",
    "themas": [],
    "bouw": false
@@ -442,6 +442,20 @@
    "commissie": "BZK",
    "themas": [],
    "bouw": false
+  },
+  {
+   "id": "05d745ab91d95490",
+   "bron": "Tweede Kamer",
+   "soort": "Inbreng schriftelijk overleg",
+   "wat": "Visie 2040 Visserij en Aquacultuur",
+   "datum": "2027-01-11",
+   "tijd": "12:00",
+   "status": "Gepland",
+   "commissie": "vaste commissie voor Landbouw, Visserij, Voedselzekerheid en Natuur",
+   "commissie_afk": "LVVN",
+   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09146",
+   "themas": [],
+   "kerncommissie": true
   },
   {
    "id": "58851bf61ef1f20a",
@@ -796,6 +810,18 @@
    "bouw": false
   },
   {
+   "id": "09795ef49e1faffa",
+   "bron": "Internetconsultatie",
+   "soort": "Consultatie",
+   "wat": "structurele toegang tot het brievennetwerk (tweede nota van wijziging)",
+   "datum": "2027-01-24",
+   "start": "2026-12-16",
+   "url": "https://www.internetconsultatie.nl/postwettoegang",
+   "commissie": "EZK",
+   "themas": [],
+   "bouw": false
+  },
+  {
    "id": "1b2fa90065f9919f",
    "bron": "Internetconsultatie",
    "soort": "Consultatie",
@@ -850,6 +876,18 @@
    "kerncommissie": true
   },
   {
+   "id": "4337adcb037f207a",
+   "bron": "Internetconsultatie",
+   "soort": "Consultatie",
+   "wat": "Wijziging Uitvoeringswet verdrag chemische wapens",
+   "datum": "2027-01-26",
+   "start": "2026-12-16",
+   "url": "https://www.internetconsultatie.nl/wijziginguvcw",
+   "commissie": "BuZa",
+   "themas": [],
+   "bouw": false
+  },
+  {
    "id": "53aabe9c237001af",
    "bron": "Internetconsultatie",
    "soort": "Consultatie",
@@ -870,6 +908,18 @@
    "start": "2026-12-14",
    "url": "https://www.internetconsultatie.nl/omgevingsregeling_epbdiv_tranche2",
    "commissie": "BZK",
+   "themas": [],
+   "bouw": false
+  },
+  {
+   "id": "6566eb016c67d629",
+   "bron": "Internetconsultatie",
+   "soort": "Consultatie",
+   "wat": "Wijziging IAB BES - Afvalinrichtingen",
+   "datum": "2027-01-27",
+   "start": "2026-12-16",
+   "url": "https://www.internetconsultatie.nl/iab_bes_afvalinrichtingen",
+   "commissie": "IenW",
    "themas": [],
    "bouw": false
   },
@@ -940,6 +990,20 @@
    "commissie": "vaste commissie voor Klimaat en Groene Groei",
    "commissie_afk": "K&GG",
    "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A06444",
+   "themas": [],
+   "kerncommissie": true
+  },
+  {
+   "id": "31ce2d1aa7b925bb",
+   "bron": "Tweede Kamer",
+   "soort": "Notaoverleg",
+   "wat": "Nota Ruimte ",
+   "datum": "2027-01-27",
+   "tijd": "15:00",
+   "status": "Gepland",
+   "commissie": "vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening",
+   "commissie_afk": "VRO",
+   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09494",
    "themas": [],
    "kerncommissie": true
   },
@@ -1260,6 +1324,20 @@
    "kerncommissie": true
   },
   {
+   "id": "57b95a5ddc2ef7a6",
+   "bron": "Tweede Kamer",
+   "soort": "Commissiedebat",
+   "wat": "(formele) Raad voor Concurrentievermogen (interne markt en industrie en onderzoek) (25-26 februari 2027) ",
+   "datum": "2027-02-18",
+   "tijd": "10:00",
+   "status": "Gepland",
+   "commissie": "vaste commissie voor Economische Zaken",
+   "commissie_afk": "EZ",
+   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09492",
+   "themas": [],
+   "kerncommissie": false
+  },
+  {
    "id": "965ae5c977f3e792",
    "bron": "Tweede Kamer",
    "soort": "Strategische procedurevergadering",
@@ -1366,6 +1444,20 @@
    "commissie": "vaste commissie voor Binnenlandse Zaken",
    "commissie_afk": "BiZa",
    "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A08170",
+   "themas": [],
+   "kerncommissie": false
+  },
+  {
+   "id": "cd96ec5ff5e550e8",
+   "bron": "Tweede Kamer",
+   "soort": "Inbreng schriftelijk overleg",
+   "wat": "(informele) Raad voor Concurrentievermogen Onderzoek (16-17 maart 2027)",
+   "datum": "2027-03-05",
+   "tijd": "12:00",
+   "status": "Gepland",
+   "commissie": "vaste commissie voor Economische Zaken",
+   "commissie_afk": "EZ",
+   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09497",
    "themas": [],
    "kerncommissie": false
   },
@@ -1496,6 +1588,20 @@
    "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A08171",
    "themas": [],
    "kerncommissie": false
+  },
+  {
+   "id": "bc727df46909d06e",
+   "bron": "Tweede Kamer",
+   "soort": "Commissiedebat",
+   "wat": "Gewasbeschermingsmiddelen",
+   "datum": "2027-04-15",
+   "tijd": "10:00",
+   "status": "Gepland",
+   "commissie": "vaste commissie voor Landbouw, Visserij, Voedselzekerheid en Natuur",
+   "commissie_afk": "LVVN",
+   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A08543",
+   "themas": [],
+   "kerncommissie": true
   },
   {
    "id": "e88dcfa5fda960f6",
