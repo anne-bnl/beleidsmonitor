@@ -1,96 +1,6 @@
 {
- "bijgewerkt": "2026-12-14T20:56:19+00:00",
+ "bijgewerkt": "2026-12-16T00:24:43+00:00",
  "items": [
-  {
-   "id": "cec1d5cdd40e4f19",
-   "bron": "Internetconsultatie",
-   "soort": "Consultatie",
-   "wat": "Wet tegen manipulatief ontwerp",
-   "datum": "2026-12-14",
-   "start": "2026-11-02",
-   "url": "https://www.internetconsultatie.nl/wetmanipulatiefontwerp",
-   "commissie": "Tweede Kamer der Staten-Generaal",
-   "themas": [],
-   "bouw": false
-  },
-  {
-   "id": "4e8c9d63630fcdca",
-   "bron": "Internetconsultatie",
-   "soort": "Consultatie",
-   "wat": "Toegankelijkheid innovatiebox",
-   "datum": "2026-12-14",
-   "start": "2026-10-30",
-   "url": "https://www.internetconsultatie.nl/toegankelijkheid_innovatiebox",
-   "commissie": "Fin",
-   "themas": [],
-   "bouw": false
-  },
-  {
-   "id": "ecacb606d2ae22e1",
-   "bron": "Tweede Kamer",
-   "soort": "Wetgevingsoverleg",
-   "wat": "Regels betreffende de financiering van politieke partijen en transparantieregels met betrekking tot hun interne organisatie en financiën, evenals regels met betrekking tot het toezicht en het verbieden van politieke partijen (Wet op de politieke partijen) (36742) (antwoord 1e termijn + 2e termijn)",
-   "datum": "2026-12-14",
-   "tijd": "10:00",
-   "status": "Uitgevoerd",
-   "commissie": "vaste commissie voor Binnenlandse Zaken",
-   "commissie_afk": "BiZa",
-   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A05819",
-   "themas": [],
-   "kerncommissie": false
-  },
-  {
-   "id": "e537dacf895b3995",
-   "bron": "Tweede Kamer",
-   "soort": "Notaoverleg",
-   "wat": "Meerjarenprogramma Infrastructuur, Ruimte en Transport (MIRT) - reservering voor mogelijke voortzetting notaoverleg 7 december",
-   "datum": "2026-12-14",
-   "tijd": "10:00",
-   "status": "Geannuleerd",
-   "commissie": "vaste commissie voor Infrastructuur en Waterstaat",
-   "commissie_afk": "I&W",
-   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A06719",
-   "themas": [],
-   "kerncommissie": true
-  },
-  {
-   "id": "2349c0fef86ffb12",
-   "bron": "Tweede Kamer",
-   "soort": "Inbreng schriftelijk overleg",
-   "wat": "EU-informatievoorziening",
-   "datum": "2026-12-14",
-   "tijd": "14:00",
-   "status": "Uitgevoerd",
-   "commissie": "vaste commissie voor Europese Zaken",
-   "commissie_afk": "EU",
-   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09488",
-   "themas": [],
-   "kerncommissie": false
-  },
-  {
-   "id": "5345c063f719a464",
-   "bron": "Internetconsultatie",
-   "soort": "Consultatie",
-   "wat": "Bbl wijziging EPBD IV derde tranche",
-   "datum": "2026-12-15",
-   "start": "2026-11-17",
-   "url": "https://www.internetconsultatie.nl/bbl_epbdiv_derdetranche",
-   "commissie": "BZK",
-   "themas": [],
-   "bouw": false
-  },
-  {
-   "id": "f1e7eef15d2fb5a9",
-   "bron": "Internetconsultatie",
-   "soort": "Consultatie",
-   "wat": "Wijziging Wjsg en wet JD en VOG BES in verband met het uitwisselen van justitiële gegevens voor screening van natuurlijke en rechtspersonen",
-   "datum": "2026-12-15",
-   "start": "2026-10-01",
-   "url": "https://www.internetconsultatie.nl/uitwisselingjustitielegegevens",
-   "commissie": "JenV",
-   "themas": [],
-   "bouw": false
-  },
   {
    "id": "4c7f0a962a747112",
    "bron": "Internetconsultatie",
@@ -352,6 +262,18 @@
    "bouw": false
   },
   {
+   "id": "fb93314a4c7df3b9",
+   "bron": "Internetconsultatie",
+   "soort": "Consultatie",
+   "wat": "verwijderen SETU Standard for Vacancies 1.1",
+   "datum": "2026-12-21",
+   "start": "2026-11-23",
+   "url": "https://www.internetconsultatie.nl/verwijderen_setu_vacancies",
+   "commissie": "BZK",
+   "themas": [],
+   "bouw": false
+  },
+  {
    "id": "47d557d61bee4681",
    "bron": "Internetconsultatie",
    "soort": "Consultatie",
@@ -371,18 +293,6 @@
    "datum": "2026-12-21",
    "start": "2026-11-23",
    "url": "https://www.internetconsultatie.nl/versiewijzigingen_setu",
-   "commissie": "BZK",
-   "themas": [],
-   "bouw": false
-  },
-  {
-   "id": "fb93314a4c7df3b9",
-   "bron": "Internetconsultatie",
-   "soort": "Consultatie",
-   "wat": "verwijderen SETU Standard for Vacancies 1.1",
-   "datum": "2026-12-21",
-   "start": "2026-11-23",
-   "url": "https://www.internetconsultatie.nl/verwijderen_setu_vacancies",
    "commissie": "BZK",
    "themas": [],
    "bouw": false
@@ -544,6 +454,20 @@
    "commissie": "SZW",
    "themas": [],
    "bouw": false
+  },
+  {
+   "id": "f1b7b3507ea94a27",
+   "bron": "Tweede Kamer",
+   "soort": "Gesprek",
+   "wat": "Eurocommissaris Hoekstra",
+   "datum": "2027-01-12",
+   "tijd": "15:30",
+   "status": "Gepland",
+   "commissie": "vaste commissie voor Europese Zaken",
+   "commissie_afk": "EU",
+   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09424",
+   "themas": [],
+   "kerncommissie": false
   },
   {
    "id": "f8c1b2bd6d721bb1",
@@ -926,6 +850,18 @@
    "kerncommissie": true
   },
   {
+   "id": "53aabe9c237001af",
+   "bron": "Internetconsultatie",
+   "soort": "Consultatie",
+   "wat": "Subsidieregeling marktintroductie watertechnologie",
+   "datum": "2027-01-26",
+   "start": "2026-12-15",
+   "url": "https://www.internetconsultatie.nl/martkintroductie_watertechnologie",
+   "commissie": "IenW",
+   "themas": [],
+   "bouw": false
+  },
+  {
    "id": "14a5c023ad928c2a",
    "bron": "Internetconsultatie",
    "soort": "Consultatie",
@@ -1170,6 +1106,34 @@
    "kerncommissie": true
   },
   {
+   "id": "12f01db60238c80d",
+   "bron": "Tweede Kamer",
+   "soort": "Notaoverleg",
+   "wat": "Klimaatadaptatie",
+   "datum": "2027-02-08",
+   "tijd": "15:00",
+   "status": "Gepland",
+   "commissie": "vaste commissie voor Infrastructuur en Waterstaat",
+   "commissie_afk": "I&W",
+   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09049",
+   "themas": [
+    "Klimaatadaptatie"
+   ],
+   "kerncommissie": true
+  },
+  {
+   "id": "e9a4edced2492d2d",
+   "bron": "Internetconsultatie",
+   "soort": "Consultatie",
+   "wat": "Besluit gezichtsvergelijking voor opsporingsdoeleinden",
+   "datum": "2027-02-10",
+   "start": "2026-12-16",
+   "url": "https://www.internetconsultatie.nl/catchstrafrecht",
+   "commissie": "JenV",
+   "themas": [],
+   "bouw": false
+  },
+  {
    "id": "bbd936412fc31715",
    "bron": "Tweede Kamer",
    "soort": "Commissiedebat",
@@ -1294,6 +1258,20 @@
    "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09364",
    "themas": [],
    "kerncommissie": true
+  },
+  {
+   "id": "965ae5c977f3e792",
+   "bron": "Tweede Kamer",
+   "soort": "Strategische procedurevergadering",
+   "wat": "Strategische procedurevergadering Binnenlandse Zaken",
+   "datum": "2027-02-18",
+   "tijd": "13:00",
+   "status": "Gepland",
+   "commissie": "vaste commissie voor Binnenlandse Zaken",
+   "commissie_afk": "BiZa",
+   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09035",
+   "themas": [],
+   "kerncommissie": false
   },
   {
    "id": "a4bce26b4395e4fa",
@@ -1488,6 +1466,62 @@
    "commissie": "vaste commissie voor Europese Zaken",
    "commissie_afk": "EU",
    "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A07322",
+   "themas": [],
+   "kerncommissie": false
+  },
+  {
+   "id": "46f6be0c6c0c6189",
+   "bron": "Tweede Kamer",
+   "soort": "Commissiedebat",
+   "wat": "Luchtvaart",
+   "datum": "2027-04-14",
+   "tijd": "13:00",
+   "status": "Gepland",
+   "commissie": "vaste commissie voor Infrastructuur en Waterstaat",
+   "commissie_afk": "I&W",
+   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A07685",
+   "themas": [],
+   "kerncommissie": true
+  },
+  {
+   "id": "11a3e9dd12c7cf52",
+   "bron": "Tweede Kamer",
+   "soort": "Commissiedebat",
+   "wat": "Herstel Groningen",
+   "datum": "2027-04-14",
+   "tijd": "13:30",
+   "status": "Gepland",
+   "commissie": "vaste commissie voor Binnenlandse Zaken",
+   "commissie_afk": "BiZa",
+   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A08171",
+   "themas": [],
+   "kerncommissie": false
+  },
+  {
+   "id": "e88dcfa5fda960f6",
+   "bron": "Tweede Kamer",
+   "soort": "Commissiedebat",
+   "wat": "Slagvaardige overheid en regeldruk (verplaatst naar 18 februari 2027)",
+   "datum": "2027-04-15",
+   "tijd": "14:00",
+   "status": "Verplaatst",
+   "commissie": "vaste commissie voor Binnenlandse Zaken",
+   "commissie_afk": "BiZa",
+   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A08628",
+   "themas": [],
+   "kerncommissie": false
+  },
+  {
+   "id": "0852f4ce3965dc6a",
+   "bron": "Tweede Kamer",
+   "soort": "Commissiedebat",
+   "wat": "Functioneren Rijksdienst",
+   "datum": "2027-04-15",
+   "tijd": "14:00",
+   "status": "Gepland",
+   "commissie": "vaste commissie voor Binnenlandse Zaken",
+   "commissie_afk": "BiZa",
+   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09104",
    "themas": [],
    "kerncommissie": false
   }
