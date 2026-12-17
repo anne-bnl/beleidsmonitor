@@ -1,118 +1,6 @@
 {
- "bijgewerkt": "2026-12-16T15:25:10+00:00",
+ "bijgewerkt": "2026-12-17T10:59:46+00:00",
  "items": [
-  {
-   "id": "4c7f0a962a747112",
-   "bron": "Internetconsultatie",
-   "soort": "Consultatie",
-   "wat": "Besluit gerichte bekostiging verbetering basisvaardigheden",
-   "datum": "2026-12-16",
-   "start": "2026-11-18",
-   "url": "https://www.internetconsultatie.nl/verbeteringbasisvaardigheden",
-   "commissie": "OCW",
-   "themas": [],
-   "bouw": false
-  },
-  {
-   "id": "ea1745ebc859c353",
-   "bron": "Internetconsultatie",
-   "soort": "Consultatie",
-   "wat": "Wetsvoorstel implementatie Richtlijn Btw in het digitale tijdperk - elektronische facturatie en digitale rapportageverplichting",
-   "datum": "2026-12-16",
-   "start": "2026-11-18",
-   "url": "https://www.internetconsultatie.nl/efactuur",
-   "commissie": "Fin",
-   "themas": [],
-   "bouw": false
-  },
-  {
-   "id": "68a3dd4579062379",
-   "bron": "Tweede Kamer",
-   "soort": "Commissiedebat",
-   "wat": "EU-informatievoorziening",
-   "datum": "2026-12-16",
-   "tijd": "10:00",
-   "status": "Geannuleerd",
-   "commissie": "vaste commissie voor Europese Zaken",
-   "commissie_afk": "EU",
-   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A06013",
-   "themas": [],
-   "kerncommissie": false
-  },
-  {
-   "id": "e59d1da373573281",
-   "bron": "Tweede Kamer",
-   "soort": "Gesprek",
-   "wat": "UITGESTELD TOT NADER ORDER - Ambtelijk vertrouwelijk gesprek over de 'Aanvullende reactie in de inbreukprocedure inzake de bescherming van de grutto onder de Vogelrichtlijn'",
-   "datum": "2026-12-16",
-   "tijd": "13:00",
-   "status": "Verplaatst",
-   "commissie": "vaste commissie voor Landbouw, Visserij, Voedselzekerheid en Natuur",
-   "commissie_afk": "LVVN",
-   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A08449",
-   "themas": [
-    "Natuurherstel en gebiedsbescherming"
-   ],
-   "kerncommissie": true
-  },
-  {
-   "id": "fbad404b6f88d9d0",
-   "bron": "Tweede Kamer",
-   "soort": "Commissiedebat",
-   "wat": "Verkeersveiligheid",
-   "datum": "2026-12-16",
-   "tijd": "13:00",
-   "status": "Gepland",
-   "commissie": "vaste commissie voor Infrastructuur en Waterstaat",
-   "commissie_afk": "I&W",
-   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A02813",
-   "themas": [],
-   "kerncommissie": true
-  },
-  {
-   "id": "590aa76c51167589",
-   "bron": "Tweede Kamer",
-   "soort": "Plenair debat (wetgeving)",
-   "wat": "Wijziging van de Omgevingswet (spoedwet vervangen omgevingswaarden stikstofdepositie door omgevingswaarden stikstofemissie) (37052)",
-   "datum": "2026-12-16",
-   "tijd": "14:01",
-   "status": "Gepland",
-   "commissie": "TK",
-   "commissie_afk": "TK",
-   "url": "https://www.tweedekamer.nl/debat_en_vergadering/plenaire_vergaderingen/details/activiteit?id=2026A09457",
-   "themas": [
-    "Stikstof"
-   ],
-   "kerncommissie": false
-  },
-  {
-   "id": "9142825b9a191261",
-   "bron": "Tweede Kamer",
-   "soort": "Commissiedebat",
-   "wat": "Gevolgen AI voor het concurrentievermogen en de nationale veiligheid ",
-   "datum": "2026-12-16",
-   "tijd": "15:00",
-   "status": "Gepland",
-   "commissie": "vaste commissie voor Economische Zaken",
-   "commissie_afk": "EZ",
-   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A07284",
-   "themas": [],
-   "kerncommissie": false
-  },
-  {
-   "id": "0948ae0c4e0ce0e4",
-   "bron": "Tweede Kamer",
-   "soort": "Notaoverleg",
-   "wat": "Nota Ruimte (verplaatst naar 27 januari 2027)",
-   "datum": "2026-12-16",
-   "tijd": "16:00",
-   "status": "Verplaatst",
-   "commissie": "vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening",
-   "commissie_afk": "VRO",
-   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A07540",
-   "themas": [],
-   "kerncommissie": true
-  },
   {
    "id": "41edaf2bd50b5f99",
    "bron": "Internetconsultatie",
@@ -126,13 +14,29 @@
    "bouw": false
   },
   {
+   "id": "590aa76c51167589",
+   "bron": "Tweede Kamer",
+   "soort": "Plenair debat (wetgeving)",
+   "wat": "Wijziging van de Omgevingswet (spoedwet vervangen omgevingswaarden stikstofdepositie door omgevingswaarden stikstofemissie) (37052) (antwoord 1e termijn en rest)",
+   "datum": "2026-12-17",
+   "tijd": "10:16",
+   "status": "Gepland",
+   "commissie": "TK",
+   "commissie_afk": "TK",
+   "url": "https://www.tweedekamer.nl/debat_en_vergadering/plenaire_vergaderingen/details/activiteit?id=2026A09593",
+   "themas": [
+    "Stikstof"
+   ],
+   "kerncommissie": false
+  },
+  {
    "id": "9126011bef04b497",
    "bron": "Tweede Kamer",
    "soort": "Inbreng schriftelijk overleg",
    "wat": "Ontwerpbesluit tot wijziging van het Besluit energie-audit en enkele andere besluiten in verband met de implementatie van richtlijn nr. (EU) 2023/1791 van het Europees Parlement en de Raad van 13 september 2023 betreffende energie-efficiëntie en tot wijziging van Verordening (EU) 2023/955 (herschikking) (Pb EU 2023, L 231)",
    "datum": "2026-12-17",
    "tijd": "12:00",
-   "status": "Gepland",
+   "status": "Uitgevoerd",
    "commissie": "vaste commissie voor Klimaat en Groene Groei",
    "commissie_afk": "K&GG",
    "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09392",
@@ -262,6 +166,18 @@
    "bouw": false
   },
   {
+   "id": "fb93314a4c7df3b9",
+   "bron": "Internetconsultatie",
+   "soort": "Consultatie",
+   "wat": "verwijderen SETU Standard for Vacancies 1.1",
+   "datum": "2026-12-21",
+   "start": "2026-11-23",
+   "url": "https://www.internetconsultatie.nl/verwijderen_setu_vacancies",
+   "commissie": "BZK",
+   "themas": [],
+   "bouw": false
+  },
+  {
    "id": "47d557d61bee4681",
    "bron": "Internetconsultatie",
    "soort": "Consultatie",
@@ -281,18 +197,6 @@
    "datum": "2026-12-21",
    "start": "2026-11-23",
    "url": "https://www.internetconsultatie.nl/versiewijzigingen_setu",
-   "commissie": "BZK",
-   "themas": [],
-   "bouw": false
-  },
-  {
-   "id": "fb93314a4c7df3b9",
-   "bron": "Internetconsultatie",
-   "soort": "Consultatie",
-   "wat": "verwijderen SETU Standard for Vacancies 1.1",
-   "datum": "2026-12-21",
-   "start": "2026-11-23",
-   "url": "https://www.internetconsultatie.nl/verwijderen_setu_vacancies",
    "commissie": "BZK",
    "themas": [],
    "bouw": false
@@ -482,6 +386,18 @@
    "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09424",
    "themas": [],
    "kerncommissie": false
+  },
+  {
+   "id": "8a45f1f20bb82d3e",
+   "bron": "Internetconsultatie",
+   "soort": "Consultatie",
+   "wat": "Wijziging van het Besluit SUWI in verband met de mogelijkheid tot het registreren van asielzoekers als werkzoekende en enkele technische wijzigingen",
+   "datum": "2027-01-13",
+   "start": "2026-12-16",
+   "url": "https://www.internetconsultatie.nl/besluitsuwiverkzoekende",
+   "commissie": "SZW",
+   "themas": [],
+   "bouw": false
   },
   {
    "id": "f8c1b2bd6d721bb1",
@@ -848,6 +764,32 @@
    "bouw": true
   },
   {
+   "id": "8c370215acb77b2b",
+   "bron": "Internetconsultatie",
+   "soort": "Consultatie",
+   "wat": "Uitvoeringswet Terugkeerverordening",
+   "datum": "2027-01-25",
+   "start": "2026-12-17",
+   "url": "https://www.internetconsultatie.nl/terugkeerverordening",
+   "commissie": "JenV",
+   "themas": [],
+   "bouw": false
+  },
+  {
+   "id": "34cb5e1a1fe3ce3c",
+   "bron": "Tweede Kamer",
+   "soort": "Notaoverleg",
+   "wat": "Notaoverleg over de initiatiefnota van het lid Kröger inzake een isolatie-offensief (36729) ",
+   "datum": "2027-01-25",
+   "tijd": "10:00",
+   "status": "Gepland",
+   "commissie": "vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening",
+   "commissie_afk": "VRO",
+   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A06533",
+   "themas": [],
+   "kerncommissie": true
+  },
+  {
    "id": "a205231e32e762c1",
    "bron": "Tweede Kamer",
    "soort": "Inbreng schriftelijk overleg",
@@ -860,20 +802,6 @@
    "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A08812",
    "themas": [],
    "kerncommissie": false
-  },
-  {
-   "id": "34cb5e1a1fe3ce3c",
-   "bron": "Tweede Kamer",
-   "soort": "Notaoverleg",
-   "wat": "Notaoverleg over de initiatiefnota van het lid Kröger inzake een isolatie-offensief (36729) ",
-   "datum": "2027-01-25",
-   "tijd": "14:00",
-   "status": "Gepland",
-   "commissie": "vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening",
-   "commissie_afk": "VRO",
-   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A06533",
-   "themas": [],
-   "kerncommissie": true
   },
   {
    "id": "4337adcb037f207a",
@@ -908,6 +836,18 @@
    "start": "2026-12-14",
    "url": "https://www.internetconsultatie.nl/omgevingsregeling_epbdiv_tranche2",
    "commissie": "BZK",
+   "themas": [],
+   "bouw": false
+  },
+  {
+   "id": "7bd68b6db70eca9c",
+   "bron": "Internetconsultatie",
+   "soort": "Consultatie",
+   "wat": "Wijziging van de Regeling Waadi in verband met het aanwijzen van stichtingen en opleidingen in het kader van de toelatingsplicht op grond van de Wtta",
+   "datum": "2027-01-27",
+   "start": "2026-12-17",
+   "url": "https://www.internetconsultatie.nl/wijzigingwaadiwtta",
+   "commissie": "SZW",
    "themas": [],
    "bouw": false
   },
@@ -1006,6 +946,30 @@
    "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09494",
    "themas": [],
    "kerncommissie": true
+  },
+  {
+   "id": "fe8e166bc15dc800",
+   "bron": "Internetconsultatie",
+   "soort": "Consultatie",
+   "wat": "Wet implementatie EPBD IV",
+   "datum": "2027-01-28",
+   "start": "2026-12-17",
+   "url": "https://www.internetconsultatie.nl/epbdiv",
+   "commissie": "JenV",
+   "themas": [],
+   "bouw": false
+  },
+  {
+   "id": "3797642896b6a0b4",
+   "bron": "Internetconsultatie",
+   "soort": "Consultatie",
+   "wat": "Samenwerkfunctionaliteit DSO-LV voor toezicht en handhaving",
+   "datum": "2027-01-28",
+   "start": "2026-12-17",
+   "url": "https://www.internetconsultatie.nl/samenwerkfunctionaliteit",
+   "commissie": "BZK",
+   "themas": [],
+   "bouw": false
   },
   {
    "id": "930d0727c0ceae71",
@@ -1287,7 +1251,7 @@
    "soort": "Strategische procedurevergadering",
    "wat": "Strategische procedurevergadering Infrastructuur en Waterstaat",
    "datum": "2027-02-17",
-   "tijd": "12:00",
+   "tijd": "11:30",
    "status": "Gepland",
    "commissie": "vaste commissie voor Infrastructuur en Waterstaat",
    "commissie_afk": "I&W",
@@ -1320,6 +1284,20 @@
    "commissie": "vaste commissie voor Landbouw, Visserij, Voedselzekerheid en Natuur",
    "commissie_afk": "LVVN",
    "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09364",
+   "themas": [],
+   "kerncommissie": true
+  },
+  {
+   "id": "aa5ad3564690b28f",
+   "bron": "Tweede Kamer",
+   "soort": "Commissiedebat",
+   "wat": "Leefbaarheid en Veiligheid",
+   "datum": "2027-02-17",
+   "tijd": "16:00",
+   "status": "Gepland",
+   "commissie": "vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening",
+   "commissie_afk": "VRO",
+   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A04824",
    "themas": [],
    "kerncommissie": true
   },
@@ -1366,6 +1344,20 @@
    "kerncommissie": false
   },
   {
+   "id": "edb790a1a1f244f2",
+   "bron": "Tweede Kamer",
+   "soort": "Commissiedebat",
+   "wat": "Voortgang Agrifood Innovatieagenda",
+   "datum": "2027-02-18",
+   "tijd": "14:45",
+   "status": "Gepland",
+   "commissie": "vaste commissie voor Landbouw, Visserij, Voedselzekerheid en Natuur",
+   "commissie_afk": "LVVN",
+   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09571",
+   "themas": [],
+   "kerncommissie": true
+  },
+  {
    "id": "3b4ef6decb35863d",
    "bron": "Tweede Kamer",
    "soort": "Commissiedebat",
@@ -1402,6 +1394,18 @@
    "start": "2026-12-14",
    "url": "https://www.internetconsultatie.nl/marktremediebevoegdheid",
    "commissie": "EZK",
+   "themas": [],
+   "bouw": false
+  },
+  {
+   "id": "c3f17ad9935da801",
+   "bron": "Internetconsultatie",
+   "soort": "Consultatie",
+   "wat": "Wijziging Regeling Nederlandse identiteitskaart i.v.m. overheveling bepalingen leges",
+   "datum": "2027-03-01",
+   "start": "2026-12-16",
+   "url": "https://www.internetconsultatie.nl/overhevelingbepalingenleges",
+   "commissie": "BZK",
    "themas": [],
    "bouw": false
   },
@@ -1460,6 +1464,20 @@
    "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09497",
    "themas": [],
    "kerncommissie": false
+  },
+  {
+   "id": "9ca9c7c8faf99122",
+   "bron": "Tweede Kamer",
+   "soort": "Commissiedebat",
+   "wat": "Milieuraad op 12 maart 2027",
+   "datum": "2027-03-09",
+   "tijd": "16:30",
+   "status": "Gepland",
+   "commissie": "vaste commissie voor Infrastructuur en Waterstaat",
+   "commissie_afk": "I&W",
+   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09597",
+   "themas": [],
+   "kerncommissie": true
   },
   {
    "id": "84690c4b49a7afdf",
