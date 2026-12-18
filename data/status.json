@@ -1,18 +1,11 @@
 {
  "run": {
-  "run_op": "2026-12-17T10:59:46+00:00",
+  "run_op": "2026-12-18T10:35:19+00:00",
   "bronnen_totaal": 90,
-  "bronnen_gelukt": 73,
+  "bronnen_gelukt": 80,
   "bronnen_mislukt": [
    "Europees Parlement nieuws",
-   "Gemeente Amsterdam",
-   "RIVM",
-   "Raad voor de leefomgeving en infrastructuur (Rli)",
-   "BIJ12",
-   "Universiteit Leiden",
-   "Zoogdiervereniging",
-   "Dutch Green Building Council",
-   "LTO Nederland"
+   "Gemeente Amsterdam"
   ],
   "bronnen_zoekcontrole": [
    "Open Overheid (Woo-publicaties)",
@@ -24,18 +17,18 @@
    "ICLEI Europe",
    "Mobilisation for the Environment (MOB)"
   ],
-  "documenten_gelezen": 298,
+  "documenten_gelezen": 632,
   "documenten_mislukt": [
    {
-    "id": "98567ab035fb2f1a",
-    "titel": "Lijst van ingekomen stukken",
-    "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Document(dd9ebfad-61a9-4877-a753-5f41bcc99f5d)/resource",
-    "fout": "HTTPError: 404 Client Error: Not Found for url: https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Document(dd9ebfad-61a9-4877-a753-5f41bcc99f5d)/resource"
+    "id": "82f3812a3c37f3e0",
+    "titel": "Milieueffectrapport MIRT-verkenning N35 Wijthmen-Nijverdal",
+    "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Document(19d89629-c86e-4c15-97a7-266016b6c8d6)/resource",
+    "fout": "ValueError: Document te groot"
    }
   ],
   "achterstand_documenten": 0,
   "vervallen_uit_oude_rij": 0,
-  "doorgelaten": 716
+  "doorgelaten": 1524
  },
  "bronnen": [
   {
@@ -45,16 +38,16 @@
    "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/",
    "filter": "alles",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
-   "gevonden": 1648,
-   "nieuw": 174,
-   "gewijzigd": 169,
-   "doorgelaten": 343,
-   "toelichting": "52 oudere stukken (> 90 dagen) alleen administratief bijgewerkt, overgeslagen",
+   "gevonden": 1742,
+   "nieuw": 385,
+   "gewijzigd": 411,
+   "doorgelaten": 796,
+   "toelichting": "582 oudere stukken (> 90 dagen) alleen administratief bijgewerkt, overgeslagen",
    "fout": null,
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "Tweede Kamer (besluiten en stemmingen)",
@@ -63,16 +56,16 @@
    "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/",
    "filter": "alles",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
-   "gevonden": 834,
-   "nieuw": 234,
-   "gewijzigd": 5,
-   "doorgelaten": 236,
-   "toelichting": "462 besluiten zonder besluittekst overgeslagen",
+   "gevonden": 1313,
+   "nieuw": 637,
+   "gewijzigd": 8,
+   "doorgelaten": 550,
+   "toelichting": "458 besluiten zonder besluittekst overgeslagen",
    "fout": null,
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "Staatsblad",
@@ -81,16 +74,16 @@
    "url": "https://repository.overheid.nl/sru",
    "filter": "alles",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
-   "gevonden": 21,
-   "nieuw": 5,
+   "gevonden": 19,
+   "nieuw": 3,
    "gewijzigd": 0,
-   "doorgelaten": 5,
+   "doorgelaten": 3,
    "toelichting": null,
    "fout": null,
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "Staatscourant",
@@ -99,16 +92,16 @@
    "url": "https://repository.overheid.nl/sru",
    "filter": "trefwoord",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
-   "gevonden": 764,
-   "nieuw": 219,
-   "gewijzigd": 86,
+   "gevonden": 921,
+   "nieuw": 230,
+   "gewijzigd": 93,
    "doorgelaten": 6,
-   "toelichting": "14 treffers in volledige tekst",
+   "toelichting": "17 treffers in volledige tekst",
    "fout": null,
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "Provinciale bladen",
@@ -117,16 +110,16 @@
    "url": "https://repository.overheid.nl/sru",
    "filter": "trefwoord",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
-   "gevonden": 272,
-   "nieuw": 86,
+   "gevonden": 319,
+   "nieuw": 131,
    "gewijzigd": 0,
-   "doorgelaten": 19,
-   "toelichting": "28 treffers in volledige tekst",
+   "doorgelaten": 46,
+   "toelichting": "37 treffers in volledige tekst",
    "fout": null,
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "Gemeentebladen",
@@ -135,16 +128,16 @@
    "url": "https://repository.overheid.nl/sru",
    "filter": "trefwoord",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
-   "gevonden": 8041,
-   "nieuw": 2872,
-   "gewijzigd": 62,
-   "doorgelaten": 37,
+   "gevonden": 8397,
+   "nieuw": 2699,
+   "gewijzigd": 0,
+   "doorgelaten": 30,
    "toelichting": "81 treffers in volledige tekst",
    "fout": null,
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "Waterschapsbladen",
@@ -153,16 +146,16 @@
    "url": "https://repository.overheid.nl/sru",
    "filter": "trefwoord",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
-   "gevonden": 372,
-   "nieuw": 161,
+   "gevonden": 458,
+   "nieuw": 159,
    "gewijzigd": 0,
-   "doorgelaten": 8,
-   "toelichting": "11 treffers in volledige tekst",
+   "doorgelaten": 3,
+   "toelichting": "8 treffers in volledige tekst",
    "fout": null,
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "Bladen gemeenschappelijke regelingen",
@@ -171,16 +164,16 @@
    "url": "https://repository.overheid.nl/sru",
    "filter": "trefwoord",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
-   "gevonden": 47,
-   "nieuw": 27,
+   "gevonden": 55,
+   "nieuw": 16,
    "gewijzigd": 0,
    "doorgelaten": 0,
    "toelichting": null,
    "fout": null,
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "Eerste Kamer",
@@ -189,7 +182,7 @@
    "url": "https://www.eerstekamer.nl/nieuws",
    "filter": "alles",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
    "gevonden": 50,
    "nieuw": 1,
@@ -199,7 +192,7 @@
    "fout": null,
    "methode_gebruikt": "pagina",
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "Rijksoverheid nieuws (alle ministeries)",
@@ -208,16 +201,16 @@
    "url": "https://www.rijksoverheid.nl/api/rss?query=%7B%22filters%22%3A%5B%7B%22field%22%3A%22content_type%22%2C%22values%22%3A%5B%22pro%3AnewsDocument%22%5D%2C%22type%22%3A%22all%22%7D%5D%2C%22resultSearchTerm%22%3A%22%22%2C%22pageTitle%22%3A%22Nieuws%22%7D",
    "filter": "trefwoord",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
    "gevonden": 20,
    "nieuw": 12,
    "gewijzigd": 0,
-   "doorgelaten": 0,
+   "doorgelaten": 1,
    "toelichting": null,
    "fout": null,
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "Rijksoverheid nieuws over natuur",
@@ -226,16 +219,16 @@
    "url": "https://www.rijksoverheid.nl/api/rss?query=%7B%22filters%22%3A%5B%7B%22field%22%3A%22content_type%22%2C%22values%22%3A%5B%22pro%3AnewsDocument%22%5D%2C%22type%22%3A%22all%22%7D%5D%2C%22resultSearchTerm%22%3A%22natuur%22%2C%22pageTitle%22%3A%22Nieuws%22%7D",
    "filter": "alles",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
    "gevonden": 20,
-   "nieuw": 2,
+   "nieuw": 0,
    "gewijzigd": 0,
-   "doorgelaten": 2,
+   "doorgelaten": 0,
    "toelichting": null,
    "fout": null,
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "Rijksoverheid nieuws over stikstof",
@@ -244,7 +237,7 @@
    "url": "https://www.rijksoverheid.nl/api/rss?query=%7B%22filters%22%3A%5B%7B%22field%22%3A%22content_type%22%2C%22values%22%3A%5B%22pro%3AnewsDocument%22%5D%2C%22type%22%3A%22all%22%7D%5D%2C%22resultSearchTerm%22%3A%22stikstof%22%2C%22pageTitle%22%3A%22Nieuws%22%7D",
    "filter": "alles",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
    "gevonden": 20,
    "nieuw": 0,
@@ -253,7 +246,7 @@
    "toelichting": null,
    "fout": null,
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "Rijksoverheid nieuws over water",
@@ -262,25 +255,7 @@
    "url": "https://www.rijksoverheid.nl/api/rss?query=%7B%22filters%22%3A%5B%7B%22field%22%3A%22content_type%22%2C%22values%22%3A%5B%22pro%3AnewsDocument%22%5D%2C%22type%22%3A%22all%22%7D%5D%2C%22resultSearchTerm%22%3A%22water%22%2C%22pageTitle%22%3A%22Nieuws%22%7D",
    "filter": "alles",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
-   "gelukt": true,
-   "gevonden": 20,
-   "nieuw": 2,
-   "gewijzigd": 0,
-   "doorgelaten": 2,
-   "toelichting": null,
-   "fout": null,
-   "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
-  },
-  {
-   "bron": "Rijksoverheid nieuws over woningbouw",
-   "categorie": "Rijk",
-   "methode": "feed",
-   "url": "https://www.rijksoverheid.nl/api/rss?query=%7B%22filters%22%3A%5B%7B%22field%22%3A%22content_type%22%2C%22values%22%3A%5B%22pro%3AnewsDocument%22%5D%2C%22type%22%3A%22all%22%7D%5D%2C%22resultSearchTerm%22%3A%22woningbouw%22%2C%22pageTitle%22%3A%22Nieuws%22%7D",
-   "filter": "alles",
-   "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
    "gevonden": 20,
    "nieuw": 0,
@@ -289,7 +264,25 @@
    "toelichting": null,
    "fout": null,
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
+  },
+  {
+   "bron": "Rijksoverheid nieuws over woningbouw",
+   "categorie": "Rijk",
+   "methode": "feed",
+   "url": "https://www.rijksoverheid.nl/api/rss?query=%7B%22filters%22%3A%5B%7B%22field%22%3A%22content_type%22%2C%22values%22%3A%5B%22pro%3AnewsDocument%22%5D%2C%22type%22%3A%22all%22%7D%5D%2C%22resultSearchTerm%22%3A%22woningbouw%22%2C%22pageTitle%22%3A%22Nieuws%22%7D",
+   "filter": "alles",
+   "toegevoegd": "eigen",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
+   "gelukt": true,
+   "gevonden": 20,
+   "nieuw": 1,
+   "gewijzigd": 0,
+   "doorgelaten": 1,
+   "toelichting": null,
+   "fout": null,
+   "fouten_op_rij": 0,
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "Internetconsultatie",
@@ -298,16 +291,16 @@
    "url": "https://www.internetconsultatie.nl/",
    "filter": "alles",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
-   "gevonden": 52,
-   "nieuw": 6,
+   "gevonden": 53,
+   "nieuw": 2,
    "gewijzigd": 0,
-   "doorgelaten": 6,
-   "toelichting": "52 open consultaties via KOOP-koppeling",
+   "doorgelaten": 2,
+   "toelichting": "53 open consultaties via KOOP-koppeling",
    "fout": null,
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "Wetgevingskalender",
@@ -316,16 +309,16 @@
    "url": "https://wetgevingskalender.overheid.nl/",
    "filter": "trefwoord",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
-   "gevonden": 30,
-   "nieuw": 5,
-   "gewijzigd": 11,
-   "doorgelaten": 5,
-   "toelichting": "30 gewijzigde regelingen via KOOP-zoekdienst",
+   "gevonden": 34,
+   "nieuw": 10,
+   "gewijzigd": 12,
+   "doorgelaten": 8,
+   "toelichting": "34 gewijzigde regelingen via KOOP-zoekdienst",
    "fout": null,
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "Open Overheid (Woo-publicaties)",
@@ -334,7 +327,7 @@
    "url": "https://open.overheid.nl/",
    "filter": "trefwoord",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": null,
    "gevonden": 0,
    "nieuw": 0,
@@ -350,7 +343,7 @@
    "url": "https://wetten.overheid.nl/",
    "filter": "trefwoord",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
    "gevonden": 0,
    "nieuw": 0,
@@ -366,17 +359,17 @@
    "url": "https://www.ipo.nl/nieuws/",
    "filter": "alles",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
    "gevonden": 8,
-   "nieuw": 0,
+   "nieuw": 1,
    "gewijzigd": 0,
-   "doorgelaten": 0,
-   "toelichting": "pagina opgebouwd in browser, links vergeleken",
+   "doorgelaten": 1,
+   "toelichting": "links op pagina vergeleken",
    "fout": null,
-   "methode_gebruikt": "browser",
+   "methode_gebruikt": "pagina",
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "VNG",
@@ -385,17 +378,17 @@
    "url": "https://vng.nl/nieuws",
    "filter": "trefwoord",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
    "gevonden": 10,
-   "nieuw": 1,
+   "nieuw": 10,
    "gewijzigd": 0,
    "doorgelaten": 0,
    "toelichting": "links op pagina vergeleken",
    "fout": null,
    "methode_gebruikt": "pagina",
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "Unie van Waterschappen",
@@ -404,7 +397,7 @@
    "url": "https://unievanwaterschappen.nl/nieuws/",
    "filter": "alles",
    "toegevoegd": "voorstel",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": null,
    "gevonden": 0,
    "nieuw": 0,
@@ -420,16 +413,16 @@
    "url": "https://data.rechtspraak.nl/uitspraken/zoeken",
    "filter": "trefwoord",
    "toegevoegd": "voorstel",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
-   "gevonden": 1767,
-   "nieuw": 353,
-   "gewijzigd": 121,
-   "doorgelaten": 12,
+   "gevonden": 1871,
+   "nieuw": 582,
+   "gewijzigd": 163,
+   "doorgelaten": 20,
    "toelichting": null,
    "fout": null,
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "Raad van State (nieuws en uitspraken)",
@@ -438,7 +431,7 @@
    "url": "https://www.raadvanstate.nl/actueel/nieuws/",
    "filter": "alles",
    "toegevoegd": "voorstel",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
    "gevonden": 15,
    "nieuw": 0,
@@ -448,7 +441,7 @@
    "fout": null,
    "methode_gebruikt": "feed",
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "Europese Commissie persberichten",
@@ -457,17 +450,17 @@
    "url": "https://ec.europa.eu/commission/presscorner/home/en",
    "filter": "trefwoord",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
    "gevonden": 25,
-   "nieuw": 9,
-   "gewijzigd": 0,
+   "nieuw": 6,
+   "gewijzigd": 1,
    "doorgelaten": 0,
    "toelichting": "pagina opgebouwd in browser, links vergeleken",
    "fout": null,
    "methode_gebruikt": "browser",
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "Europese Commissie consultaties (Have your say)",
@@ -476,17 +469,17 @@
    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say_en",
    "filter": "trefwoord",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
    "gevonden": 9,
-   "nieuw": 3,
+   "nieuw": 0,
    "gewijzigd": 0,
    "doorgelaten": 0,
    "toelichting": "pagina opgebouwd in browser, links vergeleken",
    "fout": null,
    "methode_gebruikt": "browser",
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "Europees Parlement nieuws",
@@ -495,7 +488,7 @@
    "url": "https://www.europarl.europa.eu/news/nl",
    "filter": "trefwoord",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": false,
    "gevonden": 0,
    "nieuw": 0,
@@ -503,7 +496,7 @@
    "doorgelaten": 0,
    "toelichting": null,
    "fout": "ValueError: Ook na opbouwen in de browser geen berichten herkend (0 links)",
-   "fouten_op_rij": 54,
+   "fouten_op_rij": 55,
    "laatst_gelukt": "2026-10-23T04:53:46.879895+00:00"
   },
   {
@@ -513,7 +506,7 @@
    "url": "https://eur-lex.europa.eu/homepage.html",
    "filter": "trefwoord",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": null,
    "gevonden": 0,
    "nieuw": 0,
@@ -529,7 +522,7 @@
    "url": "https://www.eea.europa.eu/en/newsroom/news",
    "filter": "trefwoord",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
    "gevonden": 25,
    "nieuw": 1,
@@ -539,7 +532,7 @@
    "fout": null,
    "methode_gebruikt": "feed",
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "FIEC",
@@ -548,17 +541,17 @@
    "url": "https://www.fiec.eu/",
    "filter": "trefwoord",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
    "gevonden": 11,
-   "nieuw": 0,
+   "nieuw": 1,
    "gewijzigd": 0,
    "doorgelaten": 0,
    "toelichting": "links op pagina vergeleken",
    "fout": null,
    "methode_gebruikt": "pagina",
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "Provincie Drenthe",
@@ -567,17 +560,17 @@
    "url": "https://www.provincie.drenthe.nl/",
    "filter": "trefwoord",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
    "gevonden": 8,
-   "nieuw": 0,
+   "nieuw": 1,
    "gewijzigd": 0,
    "doorgelaten": 0,
    "toelichting": "links op pagina vergeleken",
    "fout": null,
    "methode_gebruikt": "pagina",
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "Provincie Flevoland",
@@ -586,17 +579,17 @@
    "url": "https://www.flevoland.nl/nieuwsoverzicht",
    "filter": "trefwoord",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
-   "gevonden": 345,
-   "nieuw": 0,
+   "gevonden": 348,
+   "nieuw": 3,
    "gewijzigd": 0,
-   "doorgelaten": 0,
+   "doorgelaten": 2,
    "toelichting": "links op pagina vergeleken",
    "fout": null,
    "methode_gebruikt": "pagina",
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "Provincie Fryslân",
@@ -605,7 +598,7 @@
    "url": "https://www.fryslan.frl/nieuws",
    "filter": "trefwoord",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": null,
    "gevonden": 0,
    "nieuw": 0,
@@ -621,17 +614,17 @@
    "url": "https://www.gelderland.nl/",
    "filter": "trefwoord",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
    "gevonden": 3,
-   "nieuw": 0,
+   "nieuw": 3,
    "gewijzigd": 0,
-   "doorgelaten": 0,
+   "doorgelaten": 1,
    "toelichting": "pagina opgebouwd in browser, links vergeleken",
    "fout": null,
    "methode_gebruikt": "browser",
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "Provincie Groningen",
@@ -640,17 +633,17 @@
    "url": "https://www.provinciegroningen.nl/",
    "filter": "trefwoord",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
    "gevonden": 6,
-   "nieuw": 1,
+   "nieuw": 2,
    "gewijzigd": 0,
    "doorgelaten": 0,
    "toelichting": "links op pagina vergeleken",
    "fout": null,
    "methode_gebruikt": "pagina",
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "Provincie Limburg",
@@ -659,17 +652,17 @@
    "url": "https://www.limburg.nl/",
    "filter": "trefwoord",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
    "gevonden": 8,
-   "nieuw": 1,
-   "gewijzigd": 0,
+   "nieuw": 0,
+   "gewijzigd": 1,
    "doorgelaten": 0,
    "toelichting": "links op pagina vergeleken",
    "fout": null,
    "methode_gebruikt": "pagina",
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "Provincie Noord-Brabant",
@@ -678,17 +671,17 @@
    "url": "https://www.brabant.nl/",
    "filter": "trefwoord",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
    "gevonden": 8,
-   "nieuw": 5,
+   "nieuw": 2,
    "gewijzigd": 0,
    "doorgelaten": 0,
    "toelichting": "links op pagina vergeleken",
    "fout": null,
    "methode_gebruikt": "pagina",
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "Provincie Noord-Holland",
@@ -697,17 +690,17 @@
    "url": "https://www.noord-holland.nl/",
    "filter": "trefwoord",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
    "gevonden": 9,
-   "nieuw": 3,
-   "gewijzigd": 0,
-   "doorgelaten": 1,
+   "nieuw": 2,
+   "gewijzigd": 1,
+   "doorgelaten": 0,
    "toelichting": "links op pagina vergeleken",
    "fout": null,
    "methode_gebruikt": "pagina",
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "Provincie Overijssel",
@@ -716,17 +709,17 @@
    "url": "https://www.overijssel.nl/",
    "filter": "trefwoord",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
    "gevonden": 11,
-   "nieuw": 2,
+   "nieuw": 3,
    "gewijzigd": 0,
-   "doorgelaten": 0,
+   "doorgelaten": 1,
    "toelichting": "links op pagina vergeleken",
    "fout": null,
    "methode_gebruikt": "pagina",
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "Provincie Utrecht",
@@ -735,17 +728,17 @@
    "url": "https://www.provincie-utrecht.nl/",
    "filter": "trefwoord",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
    "gevonden": 14,
-   "nieuw": 1,
+   "nieuw": 2,
    "gewijzigd": 0,
    "doorgelaten": 0,
    "toelichting": "links op pagina vergeleken",
    "fout": null,
    "methode_gebruikt": "pagina",
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "Provincie Zeeland",
@@ -754,17 +747,17 @@
    "url": "https://www.zeeland.nl/",
    "filter": "trefwoord",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
-   "gevonden": 17,
-   "nieuw": 1,
+   "gevonden": 19,
+   "nieuw": 2,
    "gewijzigd": 0,
    "doorgelaten": 0,
    "toelichting": "links op pagina vergeleken",
    "fout": null,
    "methode_gebruikt": "pagina",
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "Provincie Zuid-Holland",
@@ -773,17 +766,17 @@
    "url": "https://www.zuid-holland.nl/",
    "filter": "trefwoord",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
    "gevonden": 10,
    "nieuw": 1,
-   "gewijzigd": 1,
+   "gewijzigd": 0,
    "doorgelaten": 0,
    "toelichting": "links op pagina vergeleken",
    "fout": null,
    "methode_gebruikt": "pagina",
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "Gemeente Amsterdam",
@@ -792,7 +785,7 @@
    "url": "https://www.amsterdam.nl/nieuws/",
    "filter": "trefwoord",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": false,
    "gevonden": 0,
    "nieuw": 0,
@@ -800,7 +793,7 @@
    "doorgelaten": 0,
    "toelichting": null,
    "fout": "PermissionError: Website staat automatisch uitlezen van deze pagina niet toe (robots.txt)",
-   "fouten_op_rij": 11,
+   "fouten_op_rij": 12,
    "laatst_gelukt": "2026-12-06T13:32:15.633986+00:00"
   },
   {
@@ -810,7 +803,7 @@
    "url": "https://www.rotterdam.nl/nieuws",
    "filter": "trefwoord",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": null,
    "gevonden": 0,
    "nieuw": 0,
@@ -826,17 +819,17 @@
    "url": "https://www.utrecht.nl/nieuws/",
    "filter": "trefwoord",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
-   "gevonden": 38,
-   "nieuw": 0,
+   "gevonden": 40,
+   "nieuw": 2,
    "gewijzigd": 0,
    "doorgelaten": 0,
    "toelichting": "links op pagina vergeleken",
    "fout": null,
    "methode_gebruikt": "pagina",
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "Wetenschappelijke publicaties (OpenAlex)",
@@ -845,16 +838,16 @@
    "url": "https://openalex.org/",
    "filter": "alles",
    "toegevoegd": "voorstel",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
-   "gevonden": 62,
-   "nieuw": 14,
-   "gewijzigd": 1,
-   "doorgelaten": 15,
-   "toelichting": "62 publicaties uit 14 zoekvragen",
+   "gevonden": 79,
+   "nieuw": 22,
+   "gewijzigd": 0,
+   "doorgelaten": 22,
+   "toelichting": "79 publicaties uit 14 zoekvragen",
    "fout": null,
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "PBL nieuws",
@@ -863,7 +856,7 @@
    "url": "https://www.pbl.nl/feed/article/rss.xml",
    "filter": "alles",
    "toegevoegd": "voorstel",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
    "gevonden": 25,
    "nieuw": 0,
@@ -872,7 +865,7 @@
    "toelichting": null,
    "fout": null,
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "PBL publicaties",
@@ -881,16 +874,16 @@
    "url": "https://www.pbl.nl/feed/publication/rss.xml",
    "filter": "alles",
    "toegevoegd": "voorstel",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
    "gevonden": 25,
-   "nieuw": 1,
+   "nieuw": 2,
    "gewijzigd": 0,
-   "doorgelaten": 1,
+   "doorgelaten": 2,
    "toelichting": null,
    "fout": null,
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "RIVM",
@@ -899,16 +892,16 @@
    "url": "https://www.rivm.nl/nieuws/rss.xml",
    "filter": "trefwoord",
    "toegevoegd": "voorstel",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
-   "gelukt": false,
-   "gevonden": 0,
-   "nieuw": 0,
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
+   "gelukt": true,
+   "gevonden": 20,
+   "nieuw": 2,
    "gewijzigd": 0,
-   "doorgelaten": 0,
+   "doorgelaten": 1,
    "toelichting": null,
-   "fout": "ConnectionError: HTTPSConnectionPool(host='www.rivm.nl', port=443): Max retries exceeded with url: /nieuws/rss.xml (Caused by NewConnectionError(\"HTTPSConnection(host='www.rivm.nl', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-   "fouten_op_rij": 1,
-   "laatst_gelukt": "2026-12-16T15:25:10.224025+00:00"
+   "fout": null,
+   "fouten_op_rij": 0,
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "Raad voor de leefomgeving en infrastructuur (Rli)",
@@ -917,16 +910,17 @@
    "url": "https://www.rli.nl/",
    "filter": "alles",
    "toegevoegd": "voorstel",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
-   "gelukt": false,
-   "gevonden": 0,
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
+   "gelukt": true,
+   "gevonden": 8,
    "nieuw": 0,
    "gewijzigd": 0,
    "doorgelaten": 0,
-   "toelichting": null,
-   "fout": "ConnectionError: HTTPSConnectionPool(host='www.rli.nl', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.rli.nl', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-   "fouten_op_rij": 1,
-   "laatst_gelukt": "2026-12-16T15:25:10.224025+00:00"
+   "toelichting": "links op pagina vergeleken",
+   "fout": null,
+   "methode_gebruikt": "pagina",
+   "fouten_op_rij": 0,
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "BIJ12",
@@ -935,16 +929,17 @@
    "url": "https://www.bij12.nl/nieuws/",
    "filter": "alles",
    "toegevoegd": "voorstel",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
-   "gelukt": false,
-   "gevonden": 0,
-   "nieuw": 0,
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
+   "gelukt": true,
+   "gevonden": 8,
+   "nieuw": 1,
    "gewijzigd": 0,
-   "doorgelaten": 0,
-   "toelichting": null,
-   "fout": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.bij12.nl/nieuws/\", waiting until \"networkidle\"\n",
-   "fouten_op_rij": 1,
-   "laatst_gelukt": "2026-12-16T15:25:10.224025+00:00"
+   "doorgelaten": 1,
+   "toelichting": "links op pagina vergeleken",
+   "fout": null,
+   "methode_gebruikt": "pagina",
+   "fouten_op_rij": 0,
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "Rijkswaterstaat",
@@ -953,7 +948,7 @@
    "url": "https://www.rijkswaterstaat.nl/nieuws",
    "filter": "trefwoord",
    "toegevoegd": "voorstel",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
    "gevonden": 12,
    "nieuw": 2,
@@ -963,7 +958,7 @@
    "fout": null,
    "methode_gebruikt": "pagina",
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "STOWA",
@@ -972,7 +967,7 @@
    "url": "https://www.stowa.nl/nieuws",
    "filter": "alles",
    "toegevoegd": "voorstel",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
    "gevonden": 13,
    "nieuw": 0,
@@ -982,7 +977,7 @@
    "fout": null,
    "methode_gebruikt": "pagina",
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "Deltares",
@@ -991,17 +986,17 @@
    "url": "https://www.deltares.nl/nieuws",
    "filter": "trefwoord",
    "toegevoegd": "voorstel",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
    "gevonden": 10,
-   "nieuw": 1,
+   "nieuw": 0,
    "gewijzigd": 0,
-   "doorgelaten": 1,
+   "doorgelaten": 0,
    "toelichting": "links op pagina vergeleken",
    "fout": null,
    "methode_gebruikt": "pagina",
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "EIB",
@@ -1010,7 +1005,7 @@
    "url": "https://www.eib.nl/news/",
    "filter": "alles",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
    "gevonden": 9,
    "nieuw": 0,
@@ -1020,7 +1015,7 @@
    "fout": null,
    "methode_gebruikt": "feed",
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "WUR",
@@ -1029,7 +1024,7 @@
    "url": "https://www.wur.nl/nl.htm",
    "filter": "trefwoord",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
    "gevonden": 11,
    "nieuw": 0,
@@ -1039,7 +1034,7 @@
    "fout": null,
    "methode_gebruikt": "pagina",
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "TNO",
@@ -1048,7 +1043,7 @@
    "url": "https://www.tno.nl/nl/newsroom/",
    "filter": "trefwoord",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
    "gevonden": 7,
    "nieuw": 3,
@@ -1058,7 +1053,7 @@
    "fout": null,
    "methode_gebruikt": "pagina",
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "Universiteiten van Nederland",
@@ -1067,17 +1062,17 @@
    "url": "https://www.universiteitenvannederland.nl/",
    "filter": "trefwoord",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
    "gevonden": 5,
-   "nieuw": 1,
+   "nieuw": 2,
    "gewijzigd": 0,
    "doorgelaten": 0,
    "toelichting": "links op pagina vergeleken",
    "fout": null,
    "methode_gebruikt": "pagina",
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "Universiteit Leiden",
@@ -1086,16 +1081,17 @@
    "url": "https://www.universiteitleiden.nl/nieuws",
    "filter": "trefwoord",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
-   "gelukt": false,
-   "gevonden": 0,
-   "nieuw": 0,
-   "gewijzigd": 0,
-   "doorgelaten": 0,
-   "toelichting": null,
-   "fout": "ConnectTimeout: HTTPSConnectionPool(host='www.universiteitleiden.nl', port=443): Max retries exceeded with url: /nieuws (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.universiteitleiden.nl', port=443) at 0x7fc5e8719880>, 'Connection to www.universiteitleiden.nl timed out. (connect timeout=40)'))",
-   "fouten_op_rij": 1,
-   "laatst_gelukt": "2026-12-16T15:25:10.224025+00:00"
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
+   "gelukt": true,
+   "gevonden": 15,
+   "nieuw": 7,
+   "gewijzigd": 1,
+   "doorgelaten": 2,
+   "toelichting": "links op pagina vergeleken",
+   "fout": null,
+   "methode_gebruikt": "pagina",
+   "fouten_op_rij": 0,
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "Universiteit Utrecht",
@@ -1104,17 +1100,17 @@
    "url": "https://www.uu.nl/nieuws",
    "filter": "trefwoord",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
-   "gevonden": 24,
-   "nieuw": 3,
+   "gevonden": 25,
+   "nieuw": 5,
    "gewijzigd": 0,
-   "doorgelaten": 0,
+   "doorgelaten": 1,
    "toelichting": "links op pagina vergeleken",
    "fout": null,
    "methode_gebruikt": "pagina",
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "Universiteit van Amsterdam",
@@ -1123,7 +1119,7 @@
    "url": "https://www.uva.nl/",
    "filter": "trefwoord",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
    "gevonden": 9,
    "nieuw": 0,
@@ -1133,7 +1129,7 @@
    "fout": null,
    "methode_gebruikt": "pagina",
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "Vrije Universiteit Amsterdam",
@@ -1142,17 +1138,17 @@
    "url": "https://vu.nl/nl/nieuws",
    "filter": "trefwoord",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
    "gevonden": 9,
-   "nieuw": 2,
+   "nieuw": 6,
    "gewijzigd": 0,
    "doorgelaten": 0,
    "toelichting": "pagina opgebouwd in browser, links vergeleken",
    "fout": null,
    "methode_gebruikt": "browser",
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "PLOS",
@@ -1161,7 +1157,7 @@
    "url": "https://journals.plos.org/plosone/feed/atom",
    "filter": "trefwoord",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
    "gevonden": 30,
    "nieuw": 30,
@@ -1170,7 +1166,7 @@
    "toelichting": null,
    "fout": null,
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "Vogelbescherming",
@@ -1179,17 +1175,17 @@
    "url": "https://www.vogelbescherming.nl/actueel/nieuws",
    "filter": "alles",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
    "gevonden": 50,
-   "nieuw": 1,
+   "nieuw": 0,
    "gewijzigd": 0,
-   "doorgelaten": 1,
+   "doorgelaten": 0,
    "toelichting": "via feed https://www.vogelbescherming.nl/?act=nieuws.rss",
    "fout": null,
    "methode_gebruikt": "feed",
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "Natuurmonumenten",
@@ -1198,17 +1194,17 @@
    "url": "https://www.natuurmonumenten.nl/nieuws",
    "filter": "alles",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
    "gevonden": 30,
-   "nieuw": 2,
+   "nieuw": 0,
    "gewijzigd": 0,
-   "doorgelaten": 2,
+   "doorgelaten": 0,
    "toelichting": "via feed https://www.natuurmonumenten.nl/api/news?_format=rss",
    "fout": null,
    "methode_gebruikt": "feed",
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "Staatsbosbeheer",
@@ -1217,17 +1213,17 @@
    "url": "https://www.staatsbosbeheer.nl/wat-we-doen/nieuws",
    "filter": "alles",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
    "gevonden": 10,
-   "nieuw": 0,
+   "nieuw": 1,
    "gewijzigd": 0,
-   "doorgelaten": 0,
+   "doorgelaten": 1,
    "toelichting": "pagina opgebouwd in browser, links vergeleken",
    "fout": null,
    "methode_gebruikt": "browser",
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "De Vlinderstichting",
@@ -1236,7 +1232,7 @@
    "url": "https://www.vlinderstichting.nl/actueel/nieuws/",
    "filter": "alles",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
    "gevonden": 10,
    "nieuw": 0,
@@ -1246,7 +1242,7 @@
    "fout": null,
    "methode_gebruikt": "feed",
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "Zoogdiervereniging",
@@ -1255,16 +1251,17 @@
    "url": "https://www.zoogdiervereniging.nl/nieuws",
    "filter": "alles",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
-   "gelukt": false,
-   "gevonden": 0,
-   "nieuw": 0,
-   "gewijzigd": 0,
-   "doorgelaten": 0,
-   "toelichting": null,
-   "fout": "ValueError: Ook na opbouwen in de browser geen berichten herkend (0 links)",
-   "fouten_op_rij": 1,
-   "laatst_gelukt": "2026-12-16T15:25:10.224025+00:00"
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
+   "gelukt": true,
+   "gevonden": 19,
+   "nieuw": 1,
+   "gewijzigd": 1,
+   "doorgelaten": 2,
+   "toelichting": "links op pagina vergeleken",
+   "fout": null,
+   "methode_gebruikt": "pagina",
+   "fouten_op_rij": 0,
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "EIS Kenniscentrum Insecten",
@@ -1273,7 +1270,7 @@
    "url": "https://kenniscentruminsecten.nl/actueel/",
    "filter": "alles",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
    "gevonden": 10,
    "nieuw": 0,
@@ -1283,7 +1280,7 @@
    "fout": null,
    "methode_gebruikt": "pagina",
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "Sovon Vogelonderzoek",
@@ -1292,17 +1289,17 @@
    "url": "https://www.sovon.nl/",
    "filter": "alles",
    "toegevoegd": "voorstel",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
    "gevonden": 6,
-   "nieuw": 1,
+   "nieuw": 0,
    "gewijzigd": 0,
-   "doorgelaten": 1,
+   "doorgelaten": 0,
    "toelichting": "links op pagina vergeleken",
    "fout": null,
    "methode_gebruikt": "pagina",
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "RAVON",
@@ -1311,7 +1308,7 @@
    "url": "https://www.ravon.nl/nieuws",
    "filter": "alles",
    "toegevoegd": "voorstel",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
    "gevonden": 13,
    "nieuw": 0,
@@ -1321,7 +1318,7 @@
    "fout": null,
    "methode_gebruikt": "pagina",
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "FLORON",
@@ -1330,7 +1327,7 @@
    "url": "https://www.floron.nl/nieuws",
    "filter": "alles",
    "toegevoegd": "voorstel",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
    "gevonden": 6,
    "nieuw": 0,
@@ -1340,7 +1337,7 @@
    "fout": null,
    "methode_gebruikt": "pagina",
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "Natuur & Milieu",
@@ -1349,7 +1346,7 @@
    "url": "https://natuurenmilieu.nl/nieuws/",
    "filter": "alles",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": null,
    "gevonden": 0,
    "nieuw": 0,
@@ -1365,17 +1362,17 @@
    "url": "https://www.vhg.org/nieuws",
    "filter": "trefwoord",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
    "gevonden": 4,
-   "nieuw": 4,
+   "nieuw": 0,
    "gewijzigd": 0,
    "doorgelaten": 0,
    "toelichting": "links op pagina vergeleken",
    "fout": null,
    "methode_gebruikt": "pagina",
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "KAN Kennisnetwerk natuurinclusief bouwen",
@@ -1384,7 +1381,7 @@
    "url": "https://www.kanbouwen.nl/",
    "filter": "alles",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
    "gevonden": 10,
    "nieuw": 0,
@@ -1394,7 +1391,7 @@
    "fout": null,
    "methode_gebruikt": "feed",
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "Dutch Green Building Council",
@@ -1403,16 +1400,17 @@
    "url": "https://www.dgbc.nl/nieuws",
    "filter": "trefwoord",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
-   "gelukt": false,
-   "gevonden": 0,
-   "nieuw": 0,
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
+   "gelukt": true,
+   "gevonden": 12,
+   "nieuw": 1,
    "gewijzigd": 0,
    "doorgelaten": 0,
-   "toelichting": null,
-   "fout": "ValueError: Ook na opbouwen in de browser geen berichten herkend (0 links)",
-   "fouten_op_rij": 1,
-   "laatst_gelukt": "2026-12-16T15:25:10.224025+00:00"
+   "toelichting": "links op pagina vergeleken",
+   "fout": null,
+   "methode_gebruikt": "pagina",
+   "fouten_op_rij": 0,
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "World Green Building Council",
@@ -1421,7 +1419,7 @@
    "url": "https://worldgbc.org/",
    "filter": "trefwoord",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
    "gevonden": 6,
    "nieuw": 0,
@@ -1431,7 +1429,7 @@
    "fout": null,
    "methode_gebruikt": "pagina",
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "IUCN",
@@ -1440,7 +1438,7 @@
    "url": "https://iucn.org/news",
    "filter": "trefwoord",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
    "gevonden": 4,
    "nieuw": 0,
@@ -1450,7 +1448,7 @@
    "fout": null,
    "methode_gebruikt": "feed",
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "ICLEI Europe",
@@ -1459,7 +1457,7 @@
    "url": "https://iclei-europe.org/news/",
    "filter": "trefwoord",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": null,
    "gevonden": 0,
    "nieuw": 0,
@@ -1475,7 +1473,7 @@
    "url": "https://www.mobilisation.nl/",
    "filter": "alles",
    "toegevoegd": "voorstel",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": null,
    "gevonden": 0,
    "nieuw": 0,
@@ -1491,17 +1489,17 @@
    "url": "https://www.greenpeace.org/nl/nieuws/",
    "filter": "trefwoord",
    "toegevoegd": "voorstel",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
-   "gevonden": 23,
-   "nieuw": 3,
+   "gevonden": 22,
+   "nieuw": 1,
    "gewijzigd": 0,
-   "doorgelaten": 2,
+   "doorgelaten": 1,
    "toelichting": "links op pagina vergeleken",
    "fout": null,
    "methode_gebruikt": "pagina",
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "LTO Nederland",
@@ -1510,16 +1508,17 @@
    "url": "https://www.lto.nl/nieuws/",
    "filter": "trefwoord",
    "toegevoegd": "voorstel",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
-   "gelukt": false,
-   "gevonden": 0,
-   "nieuw": 0,
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
+   "gelukt": true,
+   "gevonden": 11,
+   "nieuw": 6,
    "gewijzigd": 0,
-   "doorgelaten": 0,
-   "toelichting": null,
-   "fout": "ValueError: Ook na opbouwen in de browser geen berichten herkend (0 links)",
-   "fouten_op_rij": 1,
-   "laatst_gelukt": "2026-12-16T15:25:10.224025+00:00"
+   "doorgelaten": 1,
+   "toelichting": "links op pagina vergeleken",
+   "fout": null,
+   "methode_gebruikt": "pagina",
+   "fouten_op_rij": 0,
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "NOS Binnenland",
@@ -1528,16 +1527,16 @@
    "url": "https://feeds.nos.nl/nosnieuwsbinnenland",
    "filter": "trefwoord",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
    "gevonden": 20,
-   "nieuw": 10,
-   "gewijzigd": 1,
-   "doorgelaten": 0,
+   "nieuw": 20,
+   "gewijzigd": 0,
+   "doorgelaten": 2,
    "toelichting": null,
    "fout": null,
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "NOS Politiek",
@@ -1546,16 +1545,16 @@
    "url": "https://feeds.nos.nl/nosnieuwspolitiek",
    "filter": "trefwoord",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
    "gevonden": 20,
-   "nieuw": 7,
-   "gewijzigd": 0,
-   "doorgelaten": 0,
+   "nieuw": 6,
+   "gewijzigd": 1,
+   "doorgelaten": 1,
    "toelichting": null,
    "fout": null,
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "NU.nl Algemeen",
@@ -1564,16 +1563,16 @@
    "url": "https://www.nu.nl/rss/Algemeen",
    "filter": "trefwoord",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
    "gevonden": 30,
-   "nieuw": 30,
+   "nieuw": 29,
    "gewijzigd": 0,
    "doorgelaten": 2,
    "toelichting": null,
    "fout": null,
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "Trouw",
@@ -1582,17 +1581,17 @@
    "url": "https://www.trouw.nl/duurzaamheid-economie",
    "filter": "trefwoord",
    "toegevoegd": "voorstel",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
    "gevonden": 99,
-   "nieuw": 35,
-   "gewijzigd": 3,
-   "doorgelaten": 0,
+   "nieuw": 50,
+   "gewijzigd": 4,
+   "doorgelaten": 2,
    "toelichting": "via feed https://www.trouw.nl/rss.xml",
    "fout": null,
    "methode_gebruikt": "feed",
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "Binnenlands Bestuur",
@@ -1601,17 +1600,17 @@
    "url": "https://www.binnenlandsbestuur.nl/",
    "filter": "trefwoord",
    "toegevoegd": "voorstel",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
    "gevonden": 150,
-   "nieuw": 8,
+   "nieuw": 13,
    "gewijzigd": 0,
    "doorgelaten": 1,
    "toelichting": "via feed https://www.binnenlandsbestuur.nl/feeds/articles.rss",
    "fout": null,
    "methode_gebruikt": "feed",
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "Cobouw",
@@ -1620,17 +1619,17 @@
    "url": "https://www.cobouw.nl/",
    "filter": "trefwoord",
    "toegevoegd": "voorstel",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
    "gevonden": 54,
    "nieuw": 6,
-   "gewijzigd": 3,
-   "doorgelaten": 4,
+   "gewijzigd": 7,
+   "doorgelaten": 5,
    "toelichting": "links op pagina vergeleken",
    "fout": null,
    "methode_gebruikt": "pagina",
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "BouwTotaal",
@@ -1639,7 +1638,7 @@
    "url": "https://www.bouwtotaal.nl/",
    "filter": "trefwoord",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
    "gevonden": 16,
    "nieuw": 0,
@@ -1649,7 +1648,7 @@
    "fout": null,
    "methode_gebruikt": "pagina",
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "Bouwend Nederland",
@@ -1658,17 +1657,17 @@
    "url": "https://www.bouwendnederland.nl/actueel/nieuws",
    "filter": "alles",
    "toegevoegd": "eigen",
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00",
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00",
    "gelukt": true,
    "gevonden": 11,
-   "nieuw": 3,
+   "nieuw": 5,
    "gewijzigd": 0,
-   "doorgelaten": 3,
+   "doorgelaten": 5,
    "toelichting": "links op pagina vergeleken",
    "fout": null,
    "methode_gebruikt": "pagina",
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-17T10:59:46.985677+00:00"
+   "laatst_gelukt": "2026-12-18T10:35:19.038287+00:00"
   },
   {
    "bron": "Tweede Kamer (agenda: debatten en overleggen)",
@@ -1677,13 +1676,13 @@
    "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/",
    "filter": "commissie of thema",
    "gelukt": true,
-   "gevonden": 72,
+   "gevonden": 77,
    "nieuw": 0,
    "gewijzigd": 0,
-   "doorgelaten": 72,
-   "toelichting": "72 geplande activiteiten in de komende 120 dagen",
+   "doorgelaten": 77,
+   "toelichting": "77 geplande activiteiten in de komende 120 dagen",
    "fout": null,
-   "gecontroleerd_op": "2026-12-17T10:59:46+00:00"
+   "gecontroleerd_op": "2026-12-18T10:35:19+00:00"
   }
  ]
 }
