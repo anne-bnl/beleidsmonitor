@@ -1,44 +1,6 @@
 {
- "bijgewerkt": "2026-12-18T10:35:19+00:00",
+ "bijgewerkt": "2026-12-19T10:04:31+00:00",
  "items": [
-  {
-   "id": "91bc503e3bb13216",
-   "bron": "Internetconsultatie",
-   "soort": "Consultatie",
-   "wat": "Regeling groot onderhoud banenstelsel Schiphol 2027",
-   "datum": "2026-12-18",
-   "start": "2026-11-20",
-   "url": "https://www.internetconsultatie.nl/groot_baanonderhoud_schiphol_2027",
-   "commissie": "IenW",
-   "themas": [],
-   "bouw": false
-  },
-  {
-   "id": "96f01bfdc22d2d20",
-   "bron": "Internetconsultatie",
-   "soort": "Consultatie",
-   "wat": "Registratie terugroepacties in kentekenregister",
-   "datum": "2026-12-18",
-   "start": "2026-11-17",
-   "url": "https://www.internetconsultatie.nl/registratie_terugroepacties_voertuigen",
-   "commissie": "IenW",
-   "themas": [],
-   "bouw": false
-  },
-  {
-   "id": "71f9e58c949fa3ce",
-   "bron": "Internetconsultatie",
-   "soort": "Consultatie",
-   "wat": "Besluit ter uitvoering van het programma landbouw, natuur en stikstof",
-   "datum": "2026-12-18",
-   "start": "2026-11-03",
-   "url": "https://www.internetconsultatie.nl/amvbprogrammalns",
-   "commissie": "EZK",
-   "themas": [
-    "Stikstof"
-   ],
-   "bouw": false
-  },
   {
    "id": "fb93314a4c7df3b9",
    "bron": "Internetconsultatie",
@@ -550,20 +512,6 @@
    "kerncommissie": false
   },
   {
-   "id": "aa5ad3564690b28f",
-   "bron": "Tweede Kamer",
-   "soort": "Commissiedebat",
-   "wat": "Leefbaarheid en Veiligheid",
-   "datum": "2027-01-20",
-   "tijd": "15:30",
-   "status": "Gepland",
-   "commissie": "vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening",
-   "commissie_afk": "VRO",
-   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A04824",
-   "themas": [],
-   "kerncommissie": true
-  },
-  {
    "id": "f126a5227dfe62ed",
    "bron": "Tweede Kamer",
    "soort": "Rondetafelgesprek",
@@ -750,7 +698,21 @@
    "wat": "Notaoverleg over de initiatiefnota van het lid Kröger inzake een isolatie-offensief (36729) ",
    "datum": "2027-01-25",
    "tijd": "10:00",
-   "status": "Gepland",
+   "status": "Geannuleerd",
+   "commissie": "vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening",
+   "commissie_afk": "VRO",
+   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09718",
+   "themas": [],
+   "kerncommissie": true
+  },
+  {
+   "id": "278b54c87db6dd0f",
+   "bron": "Tweede Kamer",
+   "soort": "Notaoverleg",
+   "wat": "Notaoverleg over de initiatiefnota van het lid Kröger inzake een isolatie-offensief (36729) ",
+   "datum": "2027-01-25",
+   "tijd": "10:00",
+   "status": "Verplaatst",
    "commissie": "vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening",
    "commissie_afk": "VRO",
    "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A06533",
@@ -1313,6 +1275,18 @@
    "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A06963",
    "themas": [],
    "kerncommissie": false
+  },
+  {
+   "id": "7f50160c3c3d3ced",
+   "bron": "Internetconsultatie",
+   "soort": "Consultatie",
+   "wat": "Verzamelwet Justitie en Veiligheid en Asiel en Migratie 20XX",
+   "datum": "2027-02-12",
+   "start": "2026-12-18",
+   "url": "https://www.internetconsultatie.nl/verzamelwetjenvaenm",
+   "commissie": "JenV",
+   "themas": [],
+   "bouw": false
   },
   {
    "id": "073d5998c07cd374",
