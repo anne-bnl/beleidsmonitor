@@ -1,0 +1,358 @@
+{
+ "run": {
+  "run_op": "2026-12-20T10:10:31+00:00",
+  "bronnen_totaal": 90,
+  "bronnen_gelukt": 80,
+  "bronnen_mislukt": [
+   "Europees Parlement nieuws",
+   "Gemeente Amsterdam"
+  ],
+  "bronnen_zoekcontrole": [
+   "Open Overheid (Woo-publicaties)",
+   "Unie van Waterschappen",
+   "EUR-Lex",
+   "Provincie Fryslân",
+   "Gemeente Rotterdam",
+   "Natuur & Milieu",
+   "ICLEI Europe",
+   "Mobilisation for the Environment (MOB)"
+  ],
+  "documenten_gelezen": 0,
+  "documenten_mislukt": [],
+  "achterstand_documenten": 0,
+  "vervallen_uit_oude_rij": 0,
+  "doorgelaten": 19
+ },
+ "items": [
+  {
+   "id": "a0499484e3a28cb9",
+   "bron": "Rijksoverheid nieuws over natuur",
+   "cat": "Rijk",
+   "soort": "",
+   "titel": "Vogelgriep vastgesteld in Moergestel",
+   "datum": "2026-12-19",
+   "status": "nieuw",
+   "themas": [],
+   "themas_tekst": [],
+   "bouw": false,
+   "doc_fout": false,
+   "volledige_tekst": false,
+   "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/19/vogelgriep-vastgesteld-in-moergestel",
+   "rubriek": "bericht"
+  },
+  {
+   "id": "5d39851a0ba0197d",
+   "bron": "Internetconsultatie",
+   "cat": "Consultaties",
+   "soort": "Internetconsultatie",
+   "titel": "SOLTA",
+   "datum": "2026-12-20",
+   "status": "nieuw",
+   "themas": [],
+   "themas_tekst": [],
+   "bouw": false,
+   "doc_fout": false,
+   "volledige_tekst": false,
+   "url": "https://www.internetconsultatie.nl/solta",
+   "rubriek": "planning"
+  },
+  {
+   "id": "14767580da9e63f8",
+   "bron": "Wetenschappelijke publicaties (OpenAlex)",
+   "cat": "Onderzoek",
+   "soort": "Wetenschappelijke publicatie (article)",
+   "titel": "Spectroscopic Validation of MS/MS Fragment Ion Structures Predicted by Mechanistic Fragmentation Modeling",
+   "datum": "2026-12-19",
+   "status": "nieuw",
+   "themas": [],
+   "themas_tekst": [],
+   "bouw": false,
+   "doc_fout": false,
+   "volledige_tekst": false,
+   "url": "https://doi.org/10.1021/acs.analchem.6c07358",
+   "rubriek": "onderzoek"
+  },
+  {
+   "id": "d4e70562e3cfee1e",
+   "bron": "Wetenschappelijke publicaties (OpenAlex)",
+   "cat": "Onderzoek",
+   "soort": "Wetenschappelijke publicatie (article)",
+   "titel": "Integrated characterization of Western Iberian Zostera marina meadows as potential donor sources for restoration",
+   "datum": "2026-12-18",
+   "status": "nieuw",
+   "themas": [
+    "Natuurherstel en gebiedsbescherming"
+   ],
+   "themas_tekst": [],
+   "bouw": false,
+   "doc_fout": false,
+   "volledige_tekst": false,
+   "url": "https://doi.org/10.1016/j.marenvres.2026.108645",
+   "rubriek": "onderzoek"
+  },
+  {
+   "id": "746c2cae7d7607eb",
+   "bron": "Wetenschappelijke publicaties (OpenAlex)",
+   "cat": "Onderzoek",
+   "soort": "Wetenschappelijke publicatie (article)",
+   "titel": "Conservation status assessment of the Greek flora under Article 17 of the 92/43/EEC Habitats Directive",
+   "datum": "2026-12-18",
+   "status": "nieuw",
+   "themas": [
+    "Natuurherstel en gebiedsbescherming"
+   ],
+   "themas_tekst": [],
+   "bouw": false,
+   "doc_fout": false,
+   "volledige_tekst": false,
+   "url": "https://doi.org/10.5209/mbot.109232",
+   "rubriek": "onderzoek"
+  },
+  {
+   "id": "c5bf913896ba6ed5",
+   "bron": "Wetenschappelijke publicaties (OpenAlex)",
+   "cat": "Onderzoek",
+   "soort": "Wetenschappelijke publicatie (article)",
+   "titel": "Affordable housing and environmental attributes: Evidence from NOAH and LIHTC in New Orleans",
+   "datum": "2026-12-18",
+   "status": "nieuw",
+   "themas": [],
+   "themas_tekst": [],
+   "bouw": false,
+   "doc_fout": false,
+   "volledige_tekst": false,
+   "url": "https://doi.org/10.1016/j.cities.2026.107990",
+   "rubriek": "onderzoek"
+  },
+  {
+   "id": "7fad60b40176eb07",
+   "bron": "Wetenschappelijke publicaties (OpenAlex)",
+   "cat": "Onderzoek",
+   "soort": "Wetenschappelijke publicatie (article)",
+   "titel": "Assessment of aquatic biodiversity conservation value across multiple taxa in the sustainable seaport buffer zone of Mempawah, West Kalimantan, using environmental DNA metabarcoding",
+   "datum": "2026-12-19",
+   "status": "nieuw",
+   "themas": [
+    "Natuurherstel en gebiedsbescherming",
+    "eDNA en monitoring"
+   ],
+   "themas_tekst": [],
+   "bouw": false,
+   "doc_fout": false,
+   "volledige_tekst": false,
+   "url": "https://doi.org/10.1007/s42452-026-09916-z",
+   "rubriek": "onderzoek"
+  },
+  {
+   "id": "e6213ec5f8c0d5d6",
+   "bron": "Wetenschappelijke publicaties (OpenAlex)",
+   "cat": "Onderzoek",
+   "soort": "Wetenschappelijke publicatie (article)",
+   "titel": "Environmental Genomics of Ecosystem Change: Integrating Environmental DNA, Metagenomics, Microbial Ecology, and Biogeochemical Processes to Monitor Biodiversity and Ecosystem Function",
+   "datum": "2026-12-19",
+   "status": "nieuw",
+   "themas": [
+    "Natuurherstel en gebiedsbescherming",
+    "eDNA en monitoring"
+   ],
+   "themas_tekst": [],
+   "bouw": false,
+   "doc_fout": false,
+   "volledige_tekst": false,
+   "url": "https://doi.org/10.5281/zenodo.25426770",
+   "rubriek": "onderzoek"
+  },
+  {
+   "id": "337d6e5e384d4cee",
+   "bron": "Wetenschappelijke publicaties (OpenAlex)",
+   "cat": "Onderzoek",
+   "soort": "Wetenschappelijke publicatie (article)",
+   "titel": "eDNA metabarcoding and seine surveys reveal complementary signals of seasonal fish biodiversity in the Wanquan Estuary, Hainan Island, China",
+   "datum": "2026-12-17",
+   "status": "nieuw",
+   "themas": [
+    "Natuurherstel en gebiedsbescherming",
+    "eDNA en monitoring"
+   ],
+   "themas_tekst": [],
+   "bouw": false,
+   "doc_fout": false,
+   "volledige_tekst": false,
+   "url": "https://doi.org/10.1016/j.rsma.2026.105803",
+   "rubriek": "onderzoek"
+  },
+  {
+   "id": "6c873ff0d6ad708d",
+   "bron": "Wetenschappelijke publicaties (OpenAlex)",
+   "cat": "Onderzoek",
+   "soort": "Wetenschappelijke publicatie (article)",
+   "titel": "Where conservation matters most: hotspot discovery for the bamboo coral Isidella elongata in the central Mediterranean Sea",
+   "datum": "2026-12-17",
+   "status": "nieuw",
+   "themas": [
+    "Natuurherstel en gebiedsbescherming",
+    "eDNA en monitoring"
+   ],
+   "themas_tekst": [],
+   "bouw": false,
+   "doc_fout": false,
+   "volledige_tekst": false,
+   "url": "https://doi.org/10.1016/j.marenvres.2026.108623",
+   "rubriek": "onderzoek"
+  },
+  {
+   "id": "cf9e56c543210a19",
+   "bron": "Wetenschappelijke publicaties (OpenAlex)",
+   "cat": "Onderzoek",
+   "soort": "Wetenschappelijke publicatie (article)",
+   "titel": "Policy entrepreneurship for water quality improvement: insights from the implementation of hydro-morphological projects in the Netherlands",
+   "datum": "2026-12-19",
+   "status": "nieuw",
+   "themas": [
+    "Waterkwaliteit"
+   ],
+   "themas_tekst": [],
+   "bouw": false,
+   "doc_fout": false,
+   "volledige_tekst": false,
+   "url": "https://doi.org/10.1080/1523908x.2026.2777265",
+   "rubriek": "onderzoek"
+  },
+  {
+   "id": "1112c9f5331c4363",
+   "bron": "Wetenschappelijke publicaties (OpenAlex)",
+   "cat": "Onderzoek",
+   "soort": "Wetenschappelijke publicatie (article)",
+   "titel": "Qualidade da água e integridade ecológica do rio angueira (ne portugal):: uma avaliação hidromorfológica, físico-química e biológica",
+   "datum": "2026-12-18",
+   "status": "nieuw",
+   "themas": [
+    "Waterkwaliteit"
+   ],
+   "themas_tekst": [],
+   "bouw": false,
+   "doc_fout": false,
+   "volledige_tekst": false,
+   "url": "https://revistas.rcaap.pt/finisterra/article/view/48260",
+   "rubriek": "onderzoek"
+  },
+  {
+   "id": "d50718812bad575f",
+   "bron": "Wetenschappelijke publicaties (OpenAlex)",
+   "cat": "Onderzoek",
+   "soort": "Wetenschappelijke publicatie (article)",
+   "titel": "Long-term trends of groundwater quality and occurrence of emerging contaminants in Austria and their link to changing land cover",
+   "datum": "2026-12-16",
+   "status": "nieuw",
+   "themas": [
+    "Waterkwaliteit"
+   ],
+   "themas_tekst": [],
+   "bouw": false,
+   "doc_fout": false,
+   "volledige_tekst": false,
+   "url": "https://doi.org/10.1016/j.jhydrol.2026.137019",
+   "rubriek": "onderzoek"
+  },
+  {
+   "id": "d53d56f1c75b8d62",
+   "bron": "Wetenschappelijke publicaties (OpenAlex)",
+   "cat": "Onderzoek",
+   "soort": "Wetenschappelijke publicatie (article)",
+   "titel": "Seasonal and intra-diurnal outdoor thermal performance provided by extensive green roofs under Mediterranean semi-arid conditions: Implications for urban Nature-based Solutions",
+   "datum": "2026-12-19",
+   "status": "nieuw",
+   "themas": [],
+   "themas_tekst": [],
+   "bouw": false,
+   "doc_fout": false,
+   "volledige_tekst": false,
+   "url": "https://doi.org/10.1016/j.uclim.2026.103271",
+   "rubriek": "onderzoek"
+  },
+  {
+   "id": "58a6595cf0b535bc",
+   "bron": "Wetenschappelijke publicaties (OpenAlex)",
+   "cat": "Onderzoek",
+   "soort": "Wetenschappelijke publicatie (article)",
+   "titel": "Net climate benefits of China bamboo forest harvests",
+   "datum": "2026-12-19",
+   "status": "nieuw",
+   "themas": [],
+   "themas_tekst": [],
+   "bouw": false,
+   "doc_fout": false,
+   "volledige_tekst": false,
+   "url": "https://doi.org/10.1016/j.eiar.2026.108896",
+   "rubriek": "onderzoek"
+  },
+  {
+   "id": "379b2b6e40f5fc6a",
+   "bron": "Wetenschappelijke publicaties (OpenAlex)",
+   "cat": "Onderzoek",
+   "soort": "Wetenschappelijke publicatie (article)",
+   "titel": "Water resilience beyond infrastructure: a literature review of regenerative water systems under climate change",
+   "datum": "2026-12-19",
+   "status": "nieuw",
+   "themas": [
+    "Klimaatadaptatie"
+   ],
+   "themas_tekst": [],
+   "bouw": false,
+   "doc_fout": false,
+   "volledige_tekst": false,
+   "url": "https://doi.org/10.2166/wcc.2026.547",
+   "rubriek": "onderzoek"
+  },
+  {
+   "id": "bd60fce470f2ac55",
+   "bron": "Wetenschappelijke publicaties (OpenAlex)",
+   "cat": "Onderzoek",
+   "soort": "Wetenschappelijke publicatie (article)",
+   "titel": "An assessment of rainwater management strategies in urban areas",
+   "datum": "2026-12-18",
+   "status": "nieuw",
+   "themas": [],
+   "themas_tekst": [],
+   "bouw": false,
+   "doc_fout": false,
+   "volledige_tekst": false,
+   "url": "https://doi.org/10.17512/instal.2026.12.12",
+   "rubriek": "onderzoek"
+  },
+  {
+   "id": "2f9642ad229a9d15",
+   "bron": "NOS Binnenland",
+   "cat": "Media",
+   "soort": "",
+   "titel": "19/12 in Nieuwsuur: Turning Point conferentie • Bevoegdheden inlichtingendiensten • Oekraïense energiesector",
+   "datum": "2026-12-19",
+   "status": "nieuw",
+   "themas": [],
+   "themas_tekst": [],
+   "bouw": true,
+   "doc_fout": false,
+   "volledige_tekst": false,
+   "url": "https://nos.nl/l/2644670",
+   "rubriek": "bericht"
+  },
+  {
+   "id": "ba606308402a88e6",
+   "bron": "NU.nl Algemeen",
+   "cat": "Media",
+   "soort": "",
+   "titel": "Zelfs droomboeren van het kabinet worstelen met nieuwe stikstofeisen",
+   "datum": "2026-12-20",
+   "status": "nieuw",
+   "themas": [
+    "Stikstof"
+   ],
+   "themas_tekst": [],
+   "bouw": false,
+   "doc_fout": false,
+   "volledige_tekst": false,
+   "url": "https://www.nu.nl/job-van-der-plicht/6419444/zelfs-droomboeren-van-het-kabinet-worstelen-met-nieuwe-stikstofeisen.html",
+   "rubriek": "bericht"
+  }
+ ]
+}
