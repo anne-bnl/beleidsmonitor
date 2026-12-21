@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-20T10:10:31+00:00",
+ "bijgewerkt": "2026-12-21T11:51:58+00:00",
  "items": [
   {
    "id": "fb93314a4c7df3b9",
@@ -370,6 +370,20 @@
    "kerncommissie": false
   },
   {
+   "id": "ddb96297305a2f76",
+   "bron": "Tweede Kamer",
+   "soort": "Inbreng verslag (wetsvoorstel)",
+   "wat": "Wet ter implementatie van Verordening (EU) 2024/2747 van het Europees Parlement en de Raad van 9 oktober 2024 tot vaststelling van een kader van maatregelen in verband met noodsituaties op de interne markt en met de veerkracht van de interne markt en tot wijziging van verordening (EG) nr. 2679/98 van de Raad (verordening inzake noodsituaties op de interne markt en veerkracht van de interne markt), Verordening (EU) 2024/2748 van het Europees Parlement en de Raad van 9 oktober 2024 tot wijziging van de verordeningen (EU) nr. 305/2011, (EU) 2016/424, (EU) 2016/425, (EU) 2016/426, (EU) 2023/988 en (EU) 2023/1230 inzake noodprocedures voor conformiteitsbeoordeling, vermoeden van conformiteit, vaststelling van gemeenschappelijke specificaties en markttoezicht in geval van noodsituaties op de interne markt en Richtlijn (EU) 2024/2749 van het Europees Parlement en de Raad van 9 oktober 2024 tot wijziging van de richtlijnen 2000/14/EG, 2006/42/EG, 2010/35/EU, 2014/29/EU, 2014/30/EU, 2014/33/EU, 2014/34/EU, 2014/35/EU, 2014/53/EU en 2014/68/EU en tot invoering van noodprocedures voor conformiteitsbeoordeling, vermoeden van conformiteit, vaststelling van gemeenschappelijke specificaties en markttoezicht in geval van noodsituaties op de interne markt (Implementatiewet Europees kader voor noodsituaties op de interne markt)",
+   "datum": "2027-01-14",
+   "tijd": "14:00",
+   "status": "Gepland",
+   "commissie": "vaste commissie voor Economische Zaken",
+   "commissie_afk": "EZ",
+   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09729",
+   "themas": [],
+   "kerncommissie": false
+  },
+  {
    "id": "7274bd61d67288bc",
    "bron": "Tweede Kamer",
    "soort": "Inbreng verslag (wetsvoorstel)",
@@ -416,6 +430,18 @@
    "start": "2026-11-18",
    "url": "https://www.internetconsultatie.nl/wetdirectaanpassenob",
    "commissie": "Fin",
+   "themas": [],
+   "bouw": false
+  },
+  {
+   "id": "87bf99f8cfa487a3",
+   "bron": "Internetconsultatie",
+   "soort": "Consultatie",
+   "wat": "Wijziging van het Baadi in verband met het mogelijk maken van gegevensuitwisseling tussen de SNA, de NAU en de NLA ten behoeve van de uitvoering van het toelatingsstelsel",
+   "datum": "2027-01-18",
+   "start": "2026-12-21",
+   "url": "https://www.internetconsultatie.nl/wijzigingbaadigegevensuitwisseling",
+   "commissie": "SZW",
    "themas": [],
    "bouw": false
   },
@@ -678,6 +704,20 @@
     "Soortenbescherming"
    ],
    "bouw": true
+  },
+  {
+   "id": "2f05f9f7bbfb0cd1",
+   "bron": "Internetconsultatie",
+   "soort": "Consultatie",
+   "wat": "Beleidsregel Toelating en ontheffing uitleners wtta",
+   "datum": "2027-01-25",
+   "start": "2026-12-21",
+   "url": "https://www.internetconsultatie.nl/beleidsregeluitlenerswtta",
+   "commissie": "SZW",
+   "themas": [
+    "Soortenbescherming"
+   ],
+   "bouw": false
   },
   {
    "id": "5d39851a0ba0197d",
@@ -970,6 +1010,18 @@
    "kerncommissie": true
   },
   {
+   "id": "19e4c4f9b8d648ae",
+   "bron": "Internetconsultatie",
+   "soort": "Consultatie",
+   "wat": "AMvB I&R kat",
+   "datum": "2027-01-31",
+   "start": "2026-12-21",
+   "url": "https://www.internetconsultatie.nl/ienrkat",
+   "commissie": "LVVN",
+   "themas": [],
+   "bouw": false
+  },
+  {
    "id": "bd9288f7d1e6c024",
    "bron": "Internetconsultatie",
    "soort": "Consultatie",
@@ -992,6 +1044,18 @@
    "start": "2026-12-03",
    "url": "https://www.internetconsultatie.nl/onwaardigheidtoterven",
    "commissie": "JenV",
+   "themas": [],
+   "bouw": false
+  },
+  {
+   "id": "babad17c137ef320",
+   "bron": "Internetconsultatie",
+   "soort": "Consultatie",
+   "wat": "Uitvoeringsbesluit Wabvpz",
+   "datum": "2027-02-01",
+   "start": "2026-12-21",
+   "url": "https://www.internetconsultatie.nl/authenticatiemiddelen",
+   "commissie": "VWS",
    "themas": [],
    "bouw": false
   },
@@ -1105,6 +1169,18 @@
    "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09096",
    "themas": [],
    "kerncommissie": true
+  },
+  {
+   "id": "a76706ebb1012481",
+   "bron": "Internetconsultatie",
+   "soort": "Consultatie",
+   "wat": "Besluit aanvullende opleidingseisen mbo-docenten basisvaardigheden, zij-instroom in beroep in het mbo en omzetting specifieke uitkering educatie",
+   "datum": "2027-02-05",
+   "start": "2026-12-21",
+   "url": "https://www.internetconsultatie.nl/besluitbasisvaardighedenmbo",
+   "commissie": "OCW",
+   "themas": [],
+   "bouw": false
   },
   {
    "id": "59dce5ddd7cdadf4",
@@ -1222,7 +1298,7 @@
    "id": "733d0076f16c4c4a",
    "bron": "Tweede Kamer",
    "soort": "Rondetafelgesprek",
-   "wat": "RTG EU ",
+   "wat": "Rondetafelgesprek over de gevolgen voor Nederland van het 28e regime voor ondernemingen (EU Inc.)",
    "datum": "2027-02-11",
    "tijd": "10:00",
    "status": "Gepland",
@@ -1435,6 +1511,18 @@
    "start": "2026-12-14",
    "url": "https://www.internetconsultatie.nl/marktremediebevoegdheid",
    "commissie": "EZK",
+   "themas": [],
+   "bouw": false
+  },
+  {
+   "id": "22cfb4428ccd9531",
+   "bron": "Internetconsultatie",
+   "soort": "Consultatie",
+   "wat": "Verzamelwet Wpg en Wjsg",
+   "datum": "2027-02-28",
+   "start": "2026-12-21",
+   "url": "https://www.internetconsultatie.nl/verzamelwetwpgenwjsg",
+   "commissie": "JenV",
    "themas": [],
    "bouw": false
   },
