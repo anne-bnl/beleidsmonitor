@@ -1,42 +1,6 @@
 {
- "bijgewerkt": "2026-12-21T11:51:58+00:00",
+ "bijgewerkt": "2026-12-22T11:39:32+00:00",
  "items": [
-  {
-   "id": "fb93314a4c7df3b9",
-   "bron": "Internetconsultatie",
-   "soort": "Consultatie",
-   "wat": "verwijderen SETU Standard for Vacancies 1.1",
-   "datum": "2026-12-21",
-   "start": "2026-11-23",
-   "url": "https://www.internetconsultatie.nl/verwijderen_setu_vacancies",
-   "commissie": "BZK",
-   "themas": [],
-   "bouw": false
-  },
-  {
-   "id": "47d557d61bee4681",
-   "bron": "Internetconsultatie",
-   "soort": "Consultatie",
-   "wat": "SETU Standard Inquiry Pay Equity 2.0",
-   "datum": "2026-12-21",
-   "start": "2026-11-23",
-   "url": "https://www.internetconsultatie.nl/setu_standard_inquiry_pay_equity_2_0",
-   "commissie": "BZK",
-   "themas": [],
-   "bouw": false
-  },
-  {
-   "id": "7d32c12c0004e813",
-   "bron": "Internetconsultatie",
-   "soort": "Consultatie",
-   "wat": "Versiewijzigingen SETU",
-   "datum": "2026-12-21",
-   "start": "2026-11-23",
-   "url": "https://www.internetconsultatie.nl/versiewijzigingen_setu",
-   "commissie": "BZK",
-   "themas": [],
-   "bouw": false
-  },
   {
    "id": "532f771f45cf4121",
    "bron": "Internetconsultatie",
@@ -541,7 +505,7 @@
    "id": "f126a5227dfe62ed",
    "bron": "Tweede Kamer",
    "soort": "Rondetafelgesprek",
-   "wat": "Rondetafelgesprek over de gestegen prijzen van basisbehoeften",
+   "wat": "Rondetafelgesprek De gestegen prijzen van basisbehoeften",
    "datum": "2027-01-20",
    "tijd": "15:30",
    "status": "Gepland",
@@ -1072,6 +1036,18 @@
    "bouw": false
   },
   {
+   "id": "e671cf062d253319",
+   "bron": "Internetconsultatie",
+   "soort": "Consultatie",
+   "wat": "Wijziging Vrijstellingsregeling Wft (rekening afgescheiden vermogen)",
+   "datum": "2027-02-02",
+   "start": "2026-12-22",
+   "url": "https://www.internetconsultatie.nl/rav",
+   "commissie": "Fin",
+   "themas": [],
+   "bouw": false
+  },
+  {
    "id": "33287fdc236e0a9f",
    "bron": "Tweede Kamer",
    "soort": "Commissiedebat",
@@ -1134,7 +1110,7 @@
    "id": "5ebc40a573dfc06d",
    "bron": "Tweede Kamer",
    "soort": "Commissiedebat",
-   "wat": "Rijksvastgoedbedrijf en renovatie Binnenhof (verplaatst naar 10 februari 2027)",
+   "wat": "Rijksvastgoed en renovatie Binnenhof (verplaatst naar 10 februari 2027)",
    "datum": "2027-02-03",
    "tijd": "14:30",
    "status": "Verplaatst",
@@ -1723,20 +1699,6 @@
    "kerncommissie": false
   },
   {
-   "id": "dfd6e9319561596c",
-   "bron": "Tweede Kamer",
-   "soort": "Commissiedebat",
-   "wat": "Raad Algemene Zaken 20 april 2027",
-   "datum": "2027-04-01",
-   "tijd": "10:30",
-   "status": "Gepland",
-   "commissie": "vaste commissie voor Europese Zaken",
-   "commissie_afk": "EU",
-   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A07322",
-   "themas": [],
-   "kerncommissie": false
-  },
-  {
    "id": "46f6be0c6c0c6189",
    "bron": "Tweede Kamer",
    "soort": "Commissiedebat",
@@ -1805,6 +1767,34 @@
    "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09104",
    "themas": [],
    "kerncommissie": false
+  },
+  {
+   "id": "dfd6e9319561596c",
+   "bron": "Tweede Kamer",
+   "soort": "Commissiedebat",
+   "wat": "Raad Algemene Zaken 20 april 2027",
+   "datum": "2027-04-15",
+   "tijd": "18:00",
+   "status": "Gepland",
+   "commissie": "vaste commissie voor Europese Zaken",
+   "commissie_afk": "EU",
+   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A07322",
+   "themas": [],
+   "kerncommissie": false
+  },
+  {
+   "id": "e874be1754ec4dfb",
+   "bron": "Tweede Kamer",
+   "soort": "Commissiedebat",
+   "wat": "Landbouw- en Visserijraad (april)",
+   "datum": "2027-04-21",
+   "tijd": "10:00",
+   "status": "Gepland",
+   "commissie": "vaste commissie voor Landbouw, Visserij, Voedselzekerheid en Natuur",
+   "commissie_afk": "LVVN",
+   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09232",
+   "themas": [],
+   "kerncommissie": true
   }
  ]
 }
