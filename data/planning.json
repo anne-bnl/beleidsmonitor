@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-22T11:39:32+00:00",
+ "bijgewerkt": "2026-12-23T11:30:46+00:00",
  "items": [
   {
    "id": "532f771f45cf4121",
@@ -1793,6 +1793,20 @@
    "commissie": "vaste commissie voor Landbouw, Visserij, Voedselzekerheid en Natuur",
    "commissie_afk": "LVVN",
    "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09232",
+   "themas": [],
+   "kerncommissie": true
+  },
+  {
+   "id": "7842907f3ebb493a",
+   "bron": "Tweede Kamer",
+   "soort": "Commissiedebat",
+   "wat": "Openbaar vervoer en taxi",
+   "datum": "2027-04-22",
+   "tijd": "13:00",
+   "status": "Gepland",
+   "commissie": "vaste commissie voor Infrastructuur en Waterstaat",
+   "commissie_afk": "I&W",
+   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A07686",
    "themas": [],
    "kerncommissie": true
   }
