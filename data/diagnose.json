@@ -26,7 +26,7 @@
   "voorbeeld": "﻿<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<consultaties>\r\n  <consultatie>\r\n    <titel>Wijziging Vrijstellingsregeling Wft (rekening afgescheiden vermogen)</titel>\r\n    <url>https://www.internetconsultatie.nl/rav</url>\r\n    <startdatum>22-12-2026</startdatum>\r\n    <einddatum>02-02-2027</einddatum>\r\n    <departementen>\r\n      <departement>Fin</departement>\r\n    </departementen>\r\n  </consultatie>\r\n  <consultatie>\r\n    <titel>Besluit aanvullende opleidingseisen mbo-docenten basisvaardigheden, zij-instroom in beroep in het mbo en omzetting specifieke uitkering educatie</titel>\r\n    <url>https://www.internetconsultatie.nl/besluitbasisvaardighedenmbo</url>\r\n    <startdatum>21-12-2026</startdatum>\r\n    <einddatum>05-02-2027</einddatum>\r\n    <departementen>\r\n      <departement>OCW</departement>\r\n    </departementen>\r\n  </consultatie>\r\n  <consultatie>\r\n    <titel>Verzamelwet Wpg en Wjsg</titel>\r\n    <url>https://www.internetconsultatie.nl/verzamelwetwpgenwjsg</url>\r\n    <startdatum>21-12-2026</startdatum>\r\n    <einddatum>28-02-2027</einddatum>\r\n    <departementen>\r\n      <departement>JenV</departement>\r\n    </departementen>\r\n  </consultatie>\r\n  <consultatie>\r\n    <titel>Beleidsregel Toelating en ontheffing uitleners wtta</titel>\r\n    <url>https://www.internetconsultatie.nl/beleidsregeluitlenerswtta</url>\r\n    <startdatum>21-12-2026</startdatum>\r\n    <einddatum>25-01-2027</einddatum>\r\n    <departementen>\r\n      <departement>SZW</departement>\r\n    </departementen>\r\n  </consultatie>\r\n  <consultatie>\r\n    <titel>AMvB I&amp;R kat</titel>\r\n    <url>https://www.internetconsultatie.nl/ienrkat</url>\r\n    <startdatum>21-12-2026</startdatum>\r\n    <einddatum>31-01-2027</einddatum>\r\n    <departementen>\r\n      <departement>LVVN</departement>\r\n    </departementen>\r\n  </consultatie>\r\n  <consultatie>\r\n    <titel>Uitvoeringsbesluit Wabvpz</titel>\r\n    <url>https://www.internetconsultatie.nl/authenticatiemiddelen</url>\r\n    <startdatum>21-12-2026</startdatum>\r\n    <einddatum>01-02-2027</einddatum>\r\n    <departementen>\r\n      <departement>VWS</departement>\r\n    </departementen>\r\n  </consultatie>\r\n  <consultatie>\r\n    <titel>Wijziging van het Baadi in verband met het mogelijk maken van gegevensuitwisseling tussen de SNA, de NAU en de NLA ten behoeve van de uitvoering van het toelatingsstelsel</titel>\r\n    <url>https://www.internetconsultatie.nl/wijzigingbaadigegevensuitwisseling</url>\r\n    <startdatum>21-12-2026</startdatum>\r\n    <einddatum>18-01-2027</einddatum>\r\n    <departementen>\r\n  "
  },
  "Wetgevingskalender": {
-  "voorbeeld": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<searchRetrieveResponse xmlns=\"http://www.loc.gov/zing/srw/\"\n                        xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"\n                        xsi:schemaLocation=\"http://www.loc.gov/zing/srw/ http://www.loc.gov/standards/sru/xmlFiles/srw-types.xsd\">\n   <version>1.2</version>\n   <numberOfRecords>13</numberOfRecords>\n   <records>\n      <record>\n         <recordSchema>http://standaarden.overheid.nl/sru/</recordSchema>\n         <recordPacking>xml</recordPacking>\n         <recordData>\n            <gzd xmlns=\"http://standaarden.overheid.nl/sru\"\n                 xmlns:dcterms=\"http://purl.org/dc/terms/\"\n                 xmlns:overheidwk=\"http://standaarden.overheid.nl/wk/terms/\"\n                 xsi:schemaLocation=\"http://standaarden.overheid.nl/sru https://standaarden.overheid.nl/sru/gzd.xsd\">\n               <originalData>\n                  <overheidwk:meta>\n                     <owmskern>\n                        <dcterms:identifier>WGK010853</dcterms:identifier>\n                        <dcterms:title>Wijziging Awgb en WvSr vermelding seksuele gerichtheid en toevoegen discriminatie transgender en intersekse personen aan WvSr</dcterms:title>\n                        <dcterms:modified>2026-12-24</dcterms:modified>\n                     </owmskern>\n                     <owmsmantel>\n                        <dcterms:issued>2020-10-07</dcterms:issued>\n                     </owmsmantel>\n                     <regelgevingipm>\n                        <overheidwk:type>Wet</overheidwk:type>\n                        <overheidwk:departementeersteondertekenaar>Ministerie van Binnenlandse Zaken en Koninkrijksrelaties</overheidwk:departementeersteondertekenaar>\n                        <overheidwk:actievefase>Tweede Kamer</overheidwk:actievefase>\n                     </regelgevingipm>\n                  </overheidwk:meta>\n               </originalData>\n               <enrichedData>\n                  <overheidwk:locatie>https://repository.officiele-overheidspublicaties.nl/wgk/WGK010853/1/xml/WGK010853.xml</overheidwk:locatie>\n               </enrichedData>\n            </gzd>\n         </recordData>\n         <recordPosition>1</recordPosition>\n      </record>\n      <record>\n         <recordSchema>http://standaarden.overheid.nl/sru/</recordSchema>\n         <recordPacking>xml</recordPacking>\n         <recordData>\n            <gzd xmlns=\"http://standaarden.overheid.nl/sru\"\n                 xmlns:dcterms=\"http://purl.org/dc/terms/\"\n "
+  "voorbeeld": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<searchRetrieveResponse xmlns=\"http://www.loc.gov/zing/srw/\"\n                        xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"\n                        xsi:schemaLocation=\"http://www.loc.gov/zing/srw/ http://www.loc.gov/standards/sru/xmlFiles/srw-types.xsd\">\n   <version>1.2</version>\n   <numberOfRecords>7</numberOfRecords>\n   <records>\n      <record>\n         <recordSchema>http://standaarden.overheid.nl/sru/</recordSchema>\n         <recordPacking>xml</recordPacking>\n         <recordData>\n            <gzd xmlns=\"http://standaarden.overheid.nl/sru\"\n                 xmlns:dcterms=\"http://purl.org/dc/terms/\"\n                 xmlns:overheidwk=\"http://standaarden.overheid.nl/wk/terms/\"\n                 xsi:schemaLocation=\"http://standaarden.overheid.nl/sru https://standaarden.overheid.nl/sru/gzd.xsd\">\n               <originalData>\n                  <overheidwk:meta>\n                     <owmskern>\n                        <dcterms:identifier>WGK010853</dcterms:identifier>\n                        <dcterms:title>Wijziging Awgb en WvSr vermelding seksuele gerichtheid en toevoegen discriminatie transgender en intersekse personen aan WvSr</dcterms:title>\n                        <dcterms:modified>2026-12-24</dcterms:modified>\n                     </owmskern>\n                     <owmsmantel>\n                        <dcterms:issued>2020-10-07</dcterms:issued>\n                     </owmsmantel>\n                     <regelgevingipm>\n                        <overheidwk:type>Wet</overheidwk:type>\n                        <overheidwk:departementeersteondertekenaar>Ministerie van Binnenlandse Zaken en Koninkrijksrelaties</overheidwk:departementeersteondertekenaar>\n                        <overheidwk:actievefase>Tweede Kamer</overheidwk:actievefase>\n                     </regelgevingipm>\n                  </overheidwk:meta>\n               </originalData>\n               <enrichedData>\n                  <overheidwk:locatie>https://repository.officiele-overheidspublicaties.nl/wgk/WGK010853/1/xml/WGK010853.xml</overheidwk:locatie>\n               </enrichedData>\n            </gzd>\n         </recordData>\n         <recordPosition>1</recordPosition>\n      </record>\n      <record>\n         <recordSchema>http://standaarden.overheid.nl/sru/</recordSchema>\n         <recordPacking>xml</recordPacking>\n         <recordData>\n            <gzd xmlns=\"http://standaarden.overheid.nl/sru\"\n                 xmlns:dcterms=\"http://purl.org/dc/terms/\"\n  "
  },
  "Open Overheid (Woo-publicaties)": {
   "plooi_proef": {
@@ -61,37 +61,24 @@
   "robots": {
    "status": 200,
    "regels": [
-    "<html><head><script type=\"text/javascript\"><!--",
-    "function leastFactor(n) {",
-    "if (isNaN(n) || !isFinite(n)) return NaN;",
-    "if (typeof phantom !== 'undefined') return 'phantom';",
-    "if (typeof module !== 'undefined' && module.exports) return 'node';",
-    "if (n==0) return 0;",
-    "if (n%1 || n*n<2) return 1;",
-    "if (n%2==0) return 2;",
-    "if (n%3==0) return 3;",
-    "if (n%5==0) return 5;",
-    "var m=Math.sqrt(n);",
-    "for (var i=7;i<=m;i+=30) {",
-    "if (n%i==0)      return i;",
-    "if (n%(i+4)==0)  return i+4;",
-    "if (n%(i+6)==0)  return i+6;",
-    "if (n%(i+10)==0) return i+10;",
-    "if (n%(i+12)==0) return i+12;",
-    "if (n%(i+16)==0) return i+16;",
-    "if (n%(i+22)==0) return i+22;",
-    "if (n%(i+24)==0) return i+24;",
-    "}",
-    "return n;",
-    "}",
-    "function go() {",
-    "var p=2991457644879; var s=259054517; var n;"
+    "User-agent: *",
+    "Disallow: /gf-entries-in-excel/",
+    "Disallow: /gravityexport-lite/",
+    "Disallow: /gravityexport/",
+    "Disallow: /wp-admin/",
+    "Allow: /wp-admin/admin-ajax.php",
+    "Sitemap: https://www.ipo.nl/sitemap_index.xml",
+    "User-agent: *",
+    "Disallow:",
+    "Sitemap: https://www.ipo.nl/sitemap_index.xml",
+    "Sitemap: https://www.bij12.nl/sitemap_index.xml",
+    "Sitemap: https://www.risicokaart.nl/sitemap_index.xml",
+    "Sitemap: https://www.lisa.nl/sitemap_index.xml",
+    "Sitemap: https://www.archeodepot.nl/sitemap_index.xml",
+    "Sitemap: https://werkenbij.ipo.nl/sitemap_index.xml"
    ],
    "pagina_toegestaan": true
-  },
-  "json_eindpunten": [
-   "https://consentcdn.cookiebot.com/consentconfig/a9c75efe-5c1d-4f18-a3fc-c8236fd074b7/settings.json"
-  ]
+  }
  },
  "VNG": {
   "robots": {
@@ -213,12 +200,12 @@
    "https://ec.europa.eu/commission/presscorner/assets/i18n-eui/nl.json",
    "https://ec.europa.eu/commission/presscorner/assets/i18n/nl.json",
    "https://ec.europa.eu/commission/presscorner/assets/i18n-ecl/nl.json",
+   "https://ec.europa.eu/commission/presscorner/assets/i18n/en.json",
    "https://ec.europa.eu/commission/presscorner/assets/i18n-eui/en.json",
    "https://ec.europa.eu/commission/presscorner/assets/i18n-ecl/en.json",
-   "https://ec.europa.eu/commission/presscorner/assets/i18n/en.json",
-   "https://ec.europa.eu/commission/presscorner/api/highlights?language=en&ts=1798198492888",
-   "https://ec.europa.eu/commission/presscorner/api/lastdailynews?language=en&ts=1798198492891",
-   "https://ec.europa.eu/commission/presscorner/api/latestnews?language=en&ts=1798198492890&pagesize=20&pagenumber=1",
+   "https://ec.europa.eu/commission/presscorner/api/highlights?language=en&ts=1798282837220",
+   "https://ec.europa.eu/commission/presscorner/api/lastdailynews?language=en&ts=1798282837222",
+   "https://ec.europa.eu/commission/presscorner/api/latestnews?language=en&ts=1798282837221&pagesize=20&pagenumber=1",
    "https://eams.fpfis.tech.ec.europa.eu/config?siteID=7bcd6c43-58a3-489c-aa36-10b24f1fd5b9"
   ]
  },
@@ -258,18 +245,18 @@
    "https://eams.fpfis.tech.ec.europa.eu/config?siteID=237&instance=ec.europa.eu",
    "https://ec.europa.eu/info/law/better-regulation/assets/env-json-config.json",
    "https://ec.europa.eu/info/law/better-regulation/brpapi/getAccessibilityDates",
+   "https://ec.europa.eu/info/law/better-regulation/brpapi/topics",
    "https://ec.europa.eu/info/law/better-regulation/brpapi/maintenance-message",
    "https://ec.europa.eu/info/law/better-regulation/brpapi/config",
-   "https://ec.europa.eu/info/law/better-regulation/assets/i18n-eui/en.json",
    "https://ec.europa.eu/info/law/better-regulation/brpapi/getOpcPublicationsIdsWithoutEcas",
+   "https://ec.europa.eu/info/law/better-regulation/assets/i18n-eui/en.json",
    "https://ec.europa.eu/info/law/better-regulation/assets/i18n-ecl/en.json",
-   "https://ec.europa.eu/info/law/better-regulation/assets/i18n-eui-addons/en.json",
    "https://ec.europa.eu/info/law/better-regulation/assets/i18n/en.json",
-   "https://ec.europa.eu/info/law/better-regulation/brpapi/topics",
+   "https://ec.europa.eu/info/law/better-regulation/assets/i18n-eui-addons/en.json",
    "https://ec.europa.eu/info/law/better-regulation/brpapi/closingSoon?language=EN",
    "https://ec.europa.eu/info/law/better-regulation/brpapi/initiativeHighlights?language=EN",
    "https://audiovisual.ec.europa.eu/oembed?url=https%3A%2F%2Faudiovisual.ec.europa.eu%2Fembed%2FI-136353%3Flanguage%3Den",
-   "https://eams.fpfis.tech.ec.europa.eu/config?siteID=f04b98a2-38f4-4d46-aeda-d36b3a24a789"
+   "https://8hwk2cyeyb.execute-api.eu-west-1.amazonaws.com/parrotfish-prod/media?reference=I-136353&withChapters=true&relatedMediaTypes=VIDEO"
   ]
  },
  "Europees Parlement nieuws": {
@@ -308,9 +295,7 @@
  },
  "EUR-Lex": {
   "robots": {
-   "status": 202,
-   "regels": [],
-   "pagina_toegestaan": true
+   "fout": "ReadTimeout"
   }
  },
  "Europees Milieuagentschap (EEA)": {
@@ -440,19 +425,19 @@
   "json_eindpunten": [
    "https://www.gelderland.nl/next/api/auth/session",
    "https://www.gelderland.nl/_next/data/YQgov6muETB-UZph26f0c/nl.json",
-   "https://www.gelderland.nl/_next/data/YQgov6muETB-UZph26f0c/nl/themas/politiek.json",
-   "https://www.gelderland.nl/_next/data/YQgov6muETB-UZph26f0c/nl.json",
-   "https://www.gelderland.nl/_next/data/YQgov6muETB-UZph26f0c/nl/vergunningen-startpagina.json",
-   "https://www.gelderland.nl/_next/data/YQgov6muETB-UZph26f0c/nl/themas/natuur.json",
+   "https://www.gelderland.nl/_next/data/YQgov6muETB-UZph26f0c/nl/themas/omgeving.json",
    "https://www.gelderland.nl/_next/data/YQgov6muETB-UZph26f0c/nl/themas/bereikbaar.json",
-   "https://www.gelderland.nl/_next/data/YQgov6muETB-UZph26f0c/nl/contact.json",
-   "https://consentcdn.cookiebot.com/consentconfig/93c554aa-a93d-4305-ae8c-e4033198a1f6/settings.json",
-   "https://www.gelderland.nl/_next/data/YQgov6muETB-UZph26f0c/nl/kaarten-en-cijfers.json",
-   "https://www.gelderland.nl/_next/data/YQgov6muETB-UZph26f0c/nl/themas/politiek/ps.json",
+   "https://www.gelderland.nl/_next/data/YQgov6muETB-UZph26f0c/nl/themas/economie.json",
    "https://www.gelderland.nl/_next/data/YQgov6muETB-UZph26f0c/nl/themas/stikstof.json",
+   "https://www.gelderland.nl/_next/data/YQgov6muETB-UZph26f0c/nl/themas/wonen-en-leven.json",
    "https://www.gelderland.nl/_next/data/YQgov6muETB-UZph26f0c/nl/wegwerkzaamheden.json",
-   "https://www.gelderland.nl/_next/data/YQgov6muETB-UZph26f0c/nl/subsidies.json",
-   "https://www.gelderland.nl/_next/data/YQgov6muETB-UZph26f0c/nl/themas/economie.json"
+   "https://www.gelderland.nl/_next/data/YQgov6muETB-UZph26f0c/nl/themas/politiek/ps.json",
+   "https://www.gelderland.nl/_next/data/YQgov6muETB-UZph26f0c/nl/themas/cultuur-en-erfgoed.json",
+   "https://www.gelderland.nl/_next/data/YQgov6muETB-UZph26f0c/nl/themas/organisatie.json",
+   "https://www.gelderland.nl/_next/data/YQgov6muETB-UZph26f0c/nl/themas/wonen.json",
+   "https://www.gelderland.nl/_next/data/YQgov6muETB-UZph26f0c/nl/contact.json",
+   "https://www.gelderland.nl/_next/data/YQgov6muETB-UZph26f0c/nl/vergunningen-startpagina.json",
+   "https://www.gelderland.nl/_next/data/YQgov6muETB-UZph26f0c/nl/subsidies.json"
   ]
  },
  "Provincie Groningen": {
@@ -684,16 +669,16 @@
  },
  "Wetenschappelijke publicaties (OpenAlex)": {
   "per_zoekvraag": {
-   "\"nitrogen deposition\" AND (\"Natura 2000\" OR \"protected area\" OR \"protected areas\" OR habitat OR heathland)": "fout: HTTPError: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=title_and_abstract.search%3A%22nitrogen+deposition%22+AND+%28%22Nat",
+   "\"nitrogen deposition\" AND (\"Natura 2000\" OR \"protected area\" OR \"protected areas\" OR habitat OR heathland)": 0,
    "(\"construction machinery\" OR \"construction equipment\" OR \"construction sector\" OR \"construction site\") AND (nitrogen OR NOx OR \"zero-emission\")": 0,
-   "ammonia OR \"nitrogen deposition\" OR (\"critical load\" AND nitrogen)": "fout: HTTPError: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=title_and_abstract.search%3Aammonia+OR+%22nitrogen+deposition%22+OR",
-   "\"Nature Restoration Law\" OR \"Nature Restoration Regulation\" OR \"Habitats Directive\"": 3,
+   "ammonia OR \"nitrogen deposition\" OR (\"critical load\" AND nitrogen)": 4,
+   "\"Nature Restoration Law\" OR \"Nature Restoration Regulation\" OR \"Habitats Directive\"": 1,
    "\"nature restoration\" OR \"habitat restoration\" OR \"ecological restoration\" OR \"conservation status\"": 1,
-   "(\"urban biodiversity\" OR \"urban green space\" OR \"green infrastructure\") AND (housing OR \"urban development\" OR \"urban planning\" OR building)": 17,
-   "\"nature-inclusive\" OR \"nature inclusive\" OR \"biodiversity-inclusive\" OR (\"green roof\" AND biodiversity) OR (\"green facade\" AND biodiversity)": 2,
+   "(\"urban biodiversity\" OR \"urban green space\" OR \"green infrastructure\") AND (housing OR \"urban development\" OR \"urban planning\" OR building)": 14,
+   "\"nature-inclusive\" OR \"nature inclusive\" OR \"biodiversity-inclusive\" OR (\"green roof\" AND biodiversity) OR (\"green facade\" AND biodiversity)": 0,
    "(\"Apus apus\" OR \"common swift\" OR \"house sparrow\" OR \"Passer domesticus\" OR \"bat roost\" OR \"bat roosts\" OR \"nest box\" OR \"nest boxes\") AND (building OR buildings OR renovation OR urban)": 0,
-   "(\"wildlife crossing\" OR \"wildlife crossings\" OR \"road ecology\" OR \"roadkill\" OR \"habitat fragmentation\") AND (road OR roads OR railway OR infrastructure)": 4,
-   "(\"environmental DNA\" OR eDNA) AND (monitoring OR survey OR detection)": 11,
+   "(\"wildlife crossing\" OR \"wildlife crossings\" OR \"road ecology\" OR \"roadkill\" OR \"habitat fragmentation\") AND (road OR roads OR railway OR infrastructure)": 3,
+   "(\"environmental DNA\" OR eDNA) AND (monitoring OR survey OR detection)": 9,
    "\"Water Framework Directive\"": 1,
    "PFAS AND (soil OR groundwater OR sediment OR \"surface water\")": 0,
    "(\"urban heat island\" OR \"heat stress\" OR \"climate adaptation\" OR \"pluvial flooding\") AND (urban OR city OR building OR \"built environment\")": 0,
@@ -737,35 +722,24 @@
   "robots": {
    "status": 200,
    "regels": [
-    "<html><head><script type=\"text/javascript\"><!--",
-    "function leastFactor(n) {",
-    "if (isNaN(n) || !isFinite(n)) return NaN;",
-    "if (typeof phantom !== 'undefined') return 'phantom';",
-    "if (typeof module !== 'undefined' && module.exports) return 'node';",
-    "if (n==0) return 0;",
-    "if (n%1 || n*n<2) return 1;",
-    "if (n%2==0) return 2;",
-    "if (n%3==0) return 3;",
-    "if (n%5==0) return 5;",
-    "var m=Math.sqrt(n);",
-    "for (var i=7;i<=m;i+=30) {",
-    "if (n%i==0)      return i;",
-    "if (n%(i+4)==0)  return i+4;",
-    "if (n%(i+6)==0)  return i+6;",
-    "if (n%(i+10)==0) return i+10;",
-    "if (n%(i+12)==0) return i+12;",
-    "if (n%(i+16)==0) return i+16;",
-    "if (n%(i+22)==0) return i+22;",
-    "if (n%(i+24)==0) return i+24;",
-    "}",
-    "return n;",
-    "}",
-    "function go() {",
-    "var p=3564507561563; var s=3417714797; var n;"
+    "User-agent: *",
+    "Disallow: /gf-entries-in-excel/",
+    "Disallow: /gravityexport-lite/",
+    "Disallow: /gravityexport/",
+    "Disallow: /wp-admin/",
+    "Allow: /wp-admin/admin-ajax.php",
+    "Sitemap: https://www.bij12.nl/sitemap_index.xml",
+    "User-agent: *",
+    "Disallow:",
+    "Sitemap: https://www.bij12.nl/sitemap_index.xml",
+    "Sitemap: https://www.risicokaart.nl/sitemap_index.xml",
+    "Sitemap: https://www.lisa.nl/sitemap_index.xml",
+    "Sitemap: https://www.archeodepot.nl/sitemap_index.xml",
+    "Sitemap: https://www.ipo.nl/sitemap_index.xml",
+    "Sitemap: https://werkenbij.ipo.nl/sitemap_index.xml"
    ],
    "pagina_toegestaan": true
-  },
-  "browserfout": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.bij12.nl/nieuws/\", waiting until \"networkidle\"\n"
+  }
  },
  "Rijkswaterstaat": {
   "robots": {
@@ -1126,35 +1100,34 @@
   "robots": {
    "status": 200,
    "regels": [
-    "<!DOCTYPE html>",
-    "<html lang=\"en\">",
-    "<head>",
-    "<meta charset=\"utf8\">",
-    "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">",
-    "<script nonce=\"jZnNthLg8Z6wf6bO4RkW0w==\">",
-    "(function(){",
-    "setTimeout(function(){",
-    "window.location.reload();",
-    "}, 5000);",
-    "}())",
-    "</script>",
-    "<link rel=\"icon\" href=\"data:,\">",
-    "<title>Even geduldâ¦</title>",
-    "<style nonce=\"jZnNthLg8Z6wf6bO4RkW0w==\">",
-    ".spinner {",
-    "-webkit-animation: spin 1s ease-out;",
-    "animation: spin 1s ease-out;",
-    "}",
-    "@keyframes spin {",
-    "0% {",
-    "-webkit-transform: rotate(0deg);",
-    "-moz-transform: rotate(0deg);",
-    "-ms-transform: rotate(0deg);",
-    "-o-transform: rotate(0deg);"
+    "User-agent: A6-Indexer",
+    "Disallow: /",
+    "User-agent: AhrefsBot",
+    "Disallow: /",
+    "User-agent: AlphaSeoBot",
+    "Disallow: /",
+    "User-agent: AlphaSeoBot-SA",
+    "Disallow: /",
+    "User-agent: AspiegelBot",
+    "Disallow: /",
+    "User-agent: Blackboard Safeassign",
+    "Disallow: /",
+    "User-agent: BLEXBot/1.0",
+    "Disallow: /",
+    "User-agent: Bytespider",
+    "Disallow: /",
+    "User-agent: crawler4j",
+    "Disallow: /",
+    "User-agent: DotBot",
+    "Disallow: /",
+    "User-agent: Gigabot",
+    "Disallow: /",
+    "User-agent: LieBaoFast",
+    "Disallow: /",
+    "User-agent: MauiBot"
    ],
    "pagina_toegestaan": true
-  },
-  "json_eindpunten": []
+  }
  },
  "EIS Kenniscentrum Insecten": {
   "robots": {
@@ -1216,9 +1189,23 @@
  },
  "RAVON": {
   "robots": {
-   "fout": "ConnectionError"
-  },
-  "browserfout": "Error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.ravon.nl/nieuws\nCall log:\nnavigating to \"https://www.ravon.nl/nieuws\", waiting until \"networkidle\"\n"
+   "status": 200,
+   "regels": [
+    "User-agent: Applebot-Extended",
+    "Disallow: /",
+    "User-agent: Facebot",
+    "Disallow: /",
+    "User-agent: *",
+    "Disallow: /wp-admin/",
+    "Allow: /wp-admin/admin-ajax.php",
+    "Disallow: /publicaties/publicatietype-",
+    "Disallow: /?s=",
+    "Disallow: /*?s=",
+    "Disallow: /search/",
+    "Sitemap: https://www.ravon.nl/sitemap_index.xml"
+   ],
+   "pagina_toegestaan": true
+  }
  },
  "FLORON": {
   "robots": {
@@ -1289,35 +1276,34 @@
   "robots": {
    "status": 200,
    "regels": [
-    "<!DOCTYPE html>",
-    "<html lang=\"en\">",
-    "<head>",
-    "<meta charset=\"utf8\">",
-    "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">",
-    "<script nonce=\"mbqgKEv+8/++6IhqvMtL2g==\">",
-    "(function(){",
-    "setTimeout(function(){",
-    "window.location.reload();",
-    "}, 5000);",
-    "}())",
-    "</script>",
-    "<link rel=\"icon\" href=\"data:,\">",
-    "<title>Even geduldâ¦</title>",
-    "<style nonce=\"mbqgKEv+8/++6IhqvMtL2g==\">",
-    ".spinner {",
-    "-webkit-animation: spin 1s ease-out;",
-    "animation: spin 1s ease-out;",
-    "}",
-    "@keyframes spin {",
-    "0% {",
-    "-webkit-transform: rotate(0deg);",
-    "-moz-transform: rotate(0deg);",
-    "-ms-transform: rotate(0deg);",
-    "-o-transform: rotate(0deg);"
+    "User-agent: *",
+    "Disallow: /*?_categories=",
+    "Disallow: /*?_sort_news=",
+    "Disallow: /*?_post_themes=",
+    "Disallow: /*?_search=",
+    "Disallow: /*?_sort_events=",
+    "Disallow: /*?_event_dates=",
+    "Disallow: /*?_event_themes=",
+    "Disallow: /*?_event_prices=",
+    "Disallow: /*?_dictionary_search=",
+    "Disallow: /*?_sort_partners=",
+    "Disallow: /*?_partner_ppc=",
+    "Disallow: /*?_organisation_type=",
+    "Disallow: /*?_search_events=",
+    "Disallow: /*?_search_partners=",
+    "Disallow: /*?_post_search=",
+    "Disallow: /*?_knowledge_center_themes=",
+    "Disallow: /*?_knowledge_center_subject=",
+    "Disallow: /*?_knowledge_center_level=",
+    "Disallow: /*?_knowledge_center_industry=",
+    "Disallow: /*?_faq_search=",
+    "Disallow: /*?_knowledge_popular_themes=",
+    "Disallow: /*?_sort_partners_theme_paris_proof=",
+    "Disallow: /*?_sort_partners_theme_circulariteit=",
+    "Disallow: /*?_toolbox_service="
    ],
    "pagina_toegestaan": true
-  },
-  "json_eindpunten": []
+  }
  },
  "World Green Building Council": {
   "robots": {
@@ -1370,7 +1356,7 @@
   "robots": {
    "status": 403,
    "regels": [
-    "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta http-equiv=\"content-security-policy\" content=\"default-src &#39;none&#39;; script-src &#39;nonce-EPQwegYy18rTC9ipFCdJsw&#39; &#39;unsafe-eval&#39; https://challenges.cloudflare.com; script-src-attr &#39;none&#39;; style-src &#39;unsafe-inline&#39;; img-src &#39;self&#39; https://challenges.cloudflare.com; connect-src &#39;self&#39; https://challenges.cloudflare.com; frame-src &#39;self&#39; https://challenges.cloudflare.com blob:; child-src &#39;self&#39; https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri &#39;self&#39;\"><style>*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,\"Helvetica Neue\",Arial,\"Noto Sans\",sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",\"Segoe UI Symbol\",\"Noto Color Emoji\"}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width <= 720px){.main-content{margin-top:4rem}}#challenge-error-text{background-image:url(\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8+PC9zdmc+\");background-repeat:no-repeat;background-size:contain;padding-left:34px}</style><meta http-equiv=\"refresh\" content=\"360\"></head><body><div class=\"main-wrapper\" role=\"main\"><div class=\"main-content\"><noscript><div class=\"h2\"><span id=\"challenge-error-text\">Enable JavaScript and cookies to continue</span></div></noscript></div></div><script nonce=\"EPQwegYy18rTC9ipFCdJsw\">(function(){window._cf_chl_opt = {cFPWv: 'g',cH: 'Cpzk10SFRtFZ5X_c9x1NNkklpk336JaWyfE8CkQqH_98Oljlm50DZxNX1Z-pTNn0NGJSTONOvnpAUtcmY5LvAb1md4PiS2fX1AAhEZOqhd9mkdKPEo1wNBu4uZiVn7AlYg',cITimeS: '1798198906',cN: 'EPQwegYy18rTC9ipFCdJsw',cRay: 'a6f7941d286c1770',cTplC:0,cTplO:0,cTplV:5,cType: 'managed',cUPMDTk:\"/robots.txt?__cf_chl_tk=ClUkftzxd8g_XqPZGhllfBshFOFu90FgyPgRL0SKCKCnVPXkhMqwk0oR4fnik1lqNDEHVdry7osPsH2d0oalHoiS-DZ3qqCykAQ75CONkrsNFhlfzoNmjTOsWYrKbGKLsJfqZQD1zOy7njO9-PVVNdzTaqhycLy9LmjN3Ul5rJZGoB3b75mW-L-QmoO6Su0IvssDkw7JYXYBCubeRs4H9Lrh7uY_ik4JAaVriS2U7OaLGTLRRLQt8nQN5XtzIOsFasKAdg\",cvId: '3',cZone: 'iclei-europe.org',fa:\"/robots.txt?__cf_chl_f_tk=ClUkftzxd8g_XqPZGhllfBshFOFu90FgyPgRL0SKCKCnVPXkhMqwk0oR4fnik1lqNDEHVdry7osPsH2d0oalHoiS-DZ3qqCykAQ75CONkrsNFhlfzoNmjTOsWYrKbGKLsJfqZQD1zOy7njO9-PVVNdzTaqhycLy9LmjN3Ul5rJZGoB3b75mW-L-QmoO6Su0IvssDkw7JYXYBCubeRs4H9Lrh7uY_ik4JAaVriS2U7OaLGTLRRLQt8nQN5XtzIOsFasKAdg\",md: 'Cgnmz-KAwlkREBMHQsC6K3-HnE1LvWOAXMe0xtWytIZOlchV3lwBEKMKPGA4lI-FgIUVGMsGI331Qe_oPai56xfZkjJfVbX_D-PuYSR7BLOyBSWadaX84eqGcjRK1N-340KkViaqCLXzn7969wu2WTjCQ5T-GuBt7LxvTkeinQPfLSKldym6qxOU37ttfj5tnXJnbYQ7ztA9TMO7y6p7gAUAif2ewQAF5vJ2FWEKmUflzwzxAFXSDZ-AV5TDoPVnOtR3PV6Z5hEQsjRoloOIW1gA2eZIHnnnoJE2T1pucYhYndN535RGQsKJO98nkInn_sXGQkSmeIQ7uHVkyNeHHhI69WzWBQH6L4JDPtW5-dscp1YuUAjdQA-WK7HS_F_dRbs4KQFIXrauGbk5wixqS84whLFaSDlYO6D0xpRGqqpizQKsH5AftB_5bwCGPIzJZntMCv6ebR0EBAOAWF34qXXm6nRh4aCC4o6jTtfTFmnnfX_ifGyvkCgVXYlzq8vf-lmXaZiWd2dhnj4myCWmzuIXnfaXXsjtfnn7nkcbn_NQSowKAf-n-7U2EWXfvRspo_6AUCPL7HsfQ16Ly0qFDme3w_G_JEnjiSttI2i3dW8VEoFo3eJfWDz-zto6EYR2ff0KJmwgKPWe1M6TSG-zIKtmEWWhZwew3ksA4zlKxq07w49DfYtijdp4EYfSyR7pCxgBDo4oCrP5DxfLQpgaKaH9GWRCsw',mdrd: 'Cu4gP_ac6DgBI6PUR9Ry6raT2DGTw67k4ICJuOyvKfzT1kdlaa1HVA56baWxzWz0eFKMpl0vjgF5SrRheninkDxTp1GstJf3hT1V2IyBpvJXoPvD0ZoX5JdBmcfLBuGY5IbjVinwG8wWSCCwkD_oiujpPwAQrc9O_tHHLd-1BB8tIYWeM8eAOWt5efFRj54RYoHlAYyyKgwz__5B9xK9B-3wwF4PecpRZ4ZuCGk04Kx08osIUOLkjy01WHIbkYHucIuA1Rf0raiFoNMspRnnMR9ll_Cm517v-AR_33lepDnzfNBRz56nCczGOA1ywoxEN-cNrmnioOrbUQDKkIxahOBgkE_WLRE_agBUEv15CSubjsg8ezAwXCq58bMnjxU_ipLaJ1lTnJG_L5X0uY8LD9H--5Sn9gE531PN3o9qucUdPWovkUBZxmW7aM7O-tVeCgwAAmUf8O767j0XSqh6eoGmQ3yWJFjfzN89qdG3R14Eu3EdoPFSrDc3JZV-uu1DIRI',};var a = document.createElement('script');a.nonce = 'EPQwegYy18rTC9ipFCdJsw';a.src = '/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=a6f7941d286c1770';window._cf_chl_opt.cOgUHash = location.hash === '' && location.href.indexOf('#') !== -1 ? '#' : location.hash;window._cf_chl_opt.cOgUQuery = location.search === '' && location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;if (window.history && window.history.replaceState) {var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\"/robots.txt?__cf_chl_rt_tk=ClUkftzxd8g_XqPZGhllfBshFOFu90FgyPgRL0SKCKCnVPXkhMqwk0oR4fnik1lqNDEHVdry7osPsH2d0oalHoiS-DZ3qqCykAQ75CONkrsNFhlfzoNmjTOsWYrKbGKLsJfqZQD1zOy7njO9-PVVNdzTaqhycLy9LmjN3Ul5rJZGoB3b75mW-L-QmoO6Su0IvssDkw7JYXYBCubeRs4H9Lrh7uY_ik4JAaVriS2U7OaLGTLRRLQt8nQN5XtzIOsFasKAdg\"+ window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName('head')[0].appendChild(a);}());</script></body></html>"
+    "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta http-equiv=\"content-security-policy\" content=\"default-src &#39;none&#39;; script-src &#39;nonce-xVLBbP721HYHLxbXPfa0HT&#39; &#39;unsafe-eval&#39; https://challenges.cloudflare.com; script-src-attr &#39;none&#39;; style-src &#39;unsafe-inline&#39;; img-src &#39;self&#39; https://challenges.cloudflare.com; connect-src &#39;self&#39; https://challenges.cloudflare.com; frame-src &#39;self&#39; https://challenges.cloudflare.com blob:; child-src &#39;self&#39; https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri &#39;self&#39;\"><style>*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,\"Helvetica Neue\",Arial,\"Noto Sans\",sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",\"Segoe UI Symbol\",\"Noto Color Emoji\"}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width <= 720px){.main-content{margin-top:4rem}}#challenge-error-text{background-image:url(\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8+PC9zdmc+\");background-repeat:no-repeat;background-size:contain;padding-left:34px}</style><meta http-equiv=\"refresh\" content=\"360\"></head><body><div class=\"main-wrapper\" role=\"main\"><div class=\"main-content\"><noscript><div class=\"h2\"><span id=\"challenge-error-text\">Enable JavaScript and cookies to continue</span></div></noscript></div></div><script nonce=\"xVLBbP721HYHLxbXPfa0HT\">(function(){window._cf_chl_opt = {cFPWv: 'g',cH: 'CrdQmldz7ER112jzndstwoM0XHiSt9QFnFAJF6gXxtJxeMwDmTLG6sp_Y8lWdJFZ-51Cj91yosyex-RzCmR8-Imu1AF8r2wJDo-SkwEN14Nv1aPdebccEd-gJVnxybniVQ',cITimeS: '1798282990',cN: 'xVLBbP721HYHLxbXPfa0HT',cRay: 'a6ff98f51daae3d7',cTplC:0,cTplO:0,cTplV:5,cType: 'managed',cUPMDTk:\"/robots.txt?__cf_chl_tk=Cio_McY2cQkbJCaRk4TnLVWVdnGc874eDxxVEt98nKNDq9euBBqCY3Cly9gHwQAEOGbtQ2o_S28X4xsDKBsU9bSFy2GzZAS9jfL5DyYekwo4wedu2DNLjA11QjhEJXLCul7YmpOGXLnyLsRUXd4FRraueVscIjG77K2yUAdKhJel0E9sFyDFKMaba3GECorrxakdZqzPwvXINIo_cqmg7viOYKgwx9sQ7zihEctw9iKvbbIqf9EfOVN3-p-fzCv9IBL7MUSsuA\",cvId: '3',cZone: 'iclei-europe.org',fa:\"/robots.txt?__cf_chl_f_tk=Cio_McY2cQkbJCaRk4TnLVWVdnGc874eDxxVEt98nKNDq9euBBqCY3Cly9gHwQAEOGbtQ2o_S28X4xsDKBsU9bSFy2GzZAS9jfL5DyYekwo4wedu2DNLjA11QjhEJXLCul7YmpOGXLnyLsRUXd4FRraueVscIjG77K2yUAdKhJel0E9sFyDFKMaba3GECorrxakdZqzPwvXINIo_cqmg7viOYKgwx9sQ7zihEctw9iKvbbIqf9EfOVN3-p-fzCv9IBL7MUSsuA\",md: 'CsOBJ53vnvcrjiKlghk9IGHRs0I7EfdYYkZZaUSTB1gSSnpEPbaHcUGWLx6NQer48dIsGZEnLCfUXgqjMJCI6own8ccU56NfNyeUD32s6Ejs_BzuerQYSu2-1834gJ8HdkdpFKDCOc7JqOARdBhaGY9-lSeCg6AOzluQ2OFZLrdTjG4qaUhSANyPfajqVKlD80_D94Aek05BnWS_dCMaHe7ci8vU12bBTHclZvBcTyMwjULFb4CnszMPM3UO9-MAhjESkxAubaEgwctEtZ1DwRX61CTtee6kgm0_MHGaXBW4DXAb2TXyJLjDMWpTayma0xESHIO3juoPHMy2pOdBaUAKKBEBebCDeslr9WLfjG_K3cjmx5gv2JjFZkc-C8yHBRahsBpY528bpkOI7_TBiQf9y_MVDO7zdKalN-LGu0kGHds2QmibqjrnIB8e846zxdNo-g4zjUBQo_eua9OI_8Ig-luoS8SWhzSScbiScCWMIX3LNeWN08trPlO8ycrMyPNJRydNdPcLq-ahB5MkcyDBC3Orf8BYLaoOpUsokn5wLpOBcO8bJXugx8kDN47LaXPX7DBxXI0-M1hC69wsABmyWTZzCZSSz4Fj-pLRF6bOdEPQUMy8e_tOf8srBR9BPpf_4aWAg942uVDI6njH5je31ozcJRw0vBR1MKLYSPD5GXtByvkCRm1NbViZakfJsu4P50ZvMYr0XCApIEGlMvw8YQcjetzYwPPXcvg',mdrd: 'CnX-Ch8iRok2vl_HoJ9NMNkuGLNE85UD9FNkrvxEFwBLJbOgwdgznixjCwDgQB1i_Tfo4_rIRYmkc-Q5TGqh23Mi6yHFhyDaH4toOzHaRhZ3Mdwb5zvB2xi2rGZmkXFjeh4viTHFH1Jub8I45dPqKrl6j8od8psaglga-elZpHbyD0y24NdCrVcywuV8gUchdNhlQyGnBvTm6uCpOUJxr2iJmMQetKhXPSeEcFmdCitMCfRvw6bBlVUkE7jETzfozp7V-wlAHpQMgQRm2Pn_w2NWSVL2y1zHahCaU2ScntRP-i5BqLFSgHNbM1MbKph2Xgg6Tqo1gqN-DNXepAaHEvK9rx4SXvGD2uct98If2dgiion4rRFzDq_cmenMn3-KqjhiKQ1-JM2JFR7mxMj7vsGJnMBMg6osc_1bYBXI41L2mXZVd8zBgKSYljWE1UQonwWr9d54qDfGouQp9lLgu5OBEiDpCTMSjeM5pxZr0DH0Mabl0dvQQVOxNW_CoSRzIi-MuQ',};var a = document.createElement('script');a.nonce = 'xVLBbP721HYHLxbXPfa0HT';a.src = '/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=a6ff98f51daae3d7';window._cf_chl_opt.cOgUHash = location.hash === '' && location.href.indexOf('#') !== -1 ? '#' : location.hash;window._cf_chl_opt.cOgUQuery = location.search === '' && location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;if (window.history && window.history.replaceState) {var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\"/robots.txt?__cf_chl_rt_tk=Cio_McY2cQkbJCaRk4TnLVWVdnGc874eDxxVEt98nKNDq9euBBqCY3Cly9gHwQAEOGbtQ2o_S28X4xsDKBsU9bSFy2GzZAS9jfL5DyYekwo4wedu2DNLjA11QjhEJXLCul7YmpOGXLnyLsRUXd4FRraueVscIjG77K2yUAdKhJel0E9sFyDFKMaba3GECorrxakdZqzPwvXINIo_cqmg7viOYKgwx9sQ7zihEctw9iKvbbIqf9EfOVN3-p-fzCv9IBL7MUSsuA\"+ window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName('head')[0].appendChild(a);}());</script></body></html>"
    ],
    "pagina_toegestaan": true
   }
@@ -1422,35 +1408,12 @@
   "robots": {
    "status": 200,
    "regels": [
-    "<!DOCTYPE html>",
-    "<html lang=\"en\">",
-    "<head>",
-    "<meta charset=\"utf8\">",
-    "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">",
-    "<script nonce=\"7DHRKa06z672vWXlAbuqbA==\">",
-    "(function(){",
-    "setTimeout(function(){",
-    "window.location.reload();",
-    "}, 5000);",
-    "}())",
-    "</script>",
-    "<link rel=\"icon\" href=\"data:,\">",
-    "<title>Even geduld…</title>",
-    "<style nonce=\"7DHRKa06z672vWXlAbuqbA==\">",
-    ".spinner {",
-    "-webkit-animation: spin 1s ease-out;",
-    "animation: spin 1s ease-out;",
-    "}",
-    "@keyframes spin {",
-    "0% {",
-    "-webkit-transform: rotate(0deg);",
-    "-moz-transform: rotate(0deg);",
-    "-ms-transform: rotate(0deg);",
-    "-o-transform: rotate(0deg);"
+    "User-agent: *",
+    "Disallow:",
+    "Sitemap: https://www.lto.nl/sitemap_index.xml"
    ],
    "pagina_toegestaan": true
-  },
-  "json_eindpunten": []
+  }
  },
  "Trouw": {
   "robots": {
