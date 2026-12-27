@@ -16472,7 +16472,7 @@
     "1d7fd786d6eb2ba2": "7f3c7c6e46281a0b",
     "85ccb3d41b63d1ba": "d7a93d719ecace99"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -27362,7 +27362,7 @@
     "e3489cfe4dfccca3": "f79a00c864f2f354",
     "ca796da97badbcef": "39841fc90c409dda"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -27571,7 +27571,7 @@
     "9523f9ad8fc1e3f1": "9ad1c066fb06d3ce",
     "77e6c32a6a1cfb55": "d3634b19321e755f"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -36636,86 +36636,86 @@
     "840a464eeeeb8e4f": "2f3e78f1e62182fc",
     "baa9f8a7ad70f418": "2f3e78f1e62182fc",
     "dcede65d98d0a9ce": "8e3ac9cb6f4e54a2",
-    "9b1f4b85597d1c9c": "18141a5effba8231",
-    "96554d37d8fa9df0": "18141a5effba8231",
+    "9b1f4b85597d1c9c": "0cf6da223396aa2d",
+    "96554d37d8fa9df0": "0cf6da223396aa2d",
     "daf60b0fb8b07b20": "3b771086f72d48e2",
-    "761245167e073116": "18141a5effba8231",
+    "761245167e073116": "0cf6da223396aa2d",
     "6821d69ca082f22f": "196c5bff0990d1f7",
-    "fa73e7d75e4f71dd": "18141a5effba8231",
-    "2fae4bd5775038cd": "39fcbad7be6589a1",
-    "43c95d666ea4e9b6": "18141a5effba8231",
+    "fa73e7d75e4f71dd": "0cf6da223396aa2d",
+    "2fae4bd5775038cd": "40f99225ad0c91b3",
+    "43c95d666ea4e9b6": "0cf6da223396aa2d",
     "ca3e0a139ba411a7": "3624853a814c914d",
-    "5f2610d833c3f395": "18141a5effba8231",
-    "6c76d96fc9cf9c0b": "389a5e99a9f29885",
+    "5f2610d833c3f395": "0cf6da223396aa2d",
+    "6c76d96fc9cf9c0b": "40f99225ad0c91b3",
     "fafaa32b82afc42f": "46e241bf78ebc29e",
     "d09d0422e09f5863": "f9a37f201f643065",
     "61ff90dff74ed0aa": "074b20d15fcad766",
     "d97ef179c43cae6f": "94115f12aab13a83",
-    "8849f36f9ae90af8": "18141a5effba8231",
+    "8849f36f9ae90af8": "0cf6da223396aa2d",
     "6652ceceac86e6c7": "9c6dec60dda5bc7a",
     "76c208c3070ad4b8": "26269802b7d7b829",
     "d17371bb476f736c": "46e241bf78ebc29e",
-    "d7184a43bf3790ee": "36d8d1d25b4a0cf5",
-    "b611197697c08e8b": "5b1e0e6b55fb33f7",
-    "19f54f97d7089aaa": "18141a5effba8231",
+    "d7184a43bf3790ee": "0cf6da223396aa2d",
+    "b611197697c08e8b": "b2fb8e99d8f3208e",
+    "19f54f97d7089aaa": "0cf6da223396aa2d",
     "945ec7b4caab9445": "fd4101b8415f6c2a",
-    "7f7265ecec0d5037": "18141a5effba8231",
-    "453857ff863ee720": "18141a5effba8231",
+    "7f7265ecec0d5037": "0cf6da223396aa2d",
+    "453857ff863ee720": "0cf6da223396aa2d",
     "d8d239b2bc511f53": "36c6ca0328beb868",
-    "c535a05d0c9f91f3": "18141a5effba8231",
-    "9ca67dd5ad984cda": "18141a5effba8231",
+    "c535a05d0c9f91f3": "0cf6da223396aa2d",
+    "9ca67dd5ad984cda": "0cf6da223396aa2d",
     "3cd6ea2bf1c27f8d": "83b08776cf811327",
     "3223937dfc02d4d3": "a306fb9a737d87ab",
     "391d32744d2143ef": "bc3e6aac87348d9c",
     "d36c38734de748e8": "c3a566a82b7db7fd",
-    "550e0083999f21a9": "18141a5effba8231",
-    "674fd602e8dcc60f": "18141a5effba8231",
+    "550e0083999f21a9": "0cf6da223396aa2d",
+    "674fd602e8dcc60f": "0cf6da223396aa2d",
     "934394ee16a8627d": "05cb3f14f66fe6cf",
-    "88910824bda28a1f": "cbcd3ca3cff1ab1d",
-    "26a677363d031307": "18141a5effba8231",
-    "e668bff75a7dc30b": "18141a5effba8231",
+    "88910824bda28a1f": "60eb239b9de86a04",
+    "26a677363d031307": "0cf6da223396aa2d",
+    "e668bff75a7dc30b": "0cf6da223396aa2d",
     "fdf04b9d4873b115": "e450046238f93102",
     "ddfacd178721e429": "143e7e5ddf5ce81a",
     "5ca02007f7bdcbf6": "1eff2e78056769c4",
-    "3be08a0d2afd1062": "1cb5c6eae33f1e6e",
-    "607a9d462af0d586": "18141a5effba8231",
+    "3be08a0d2afd1062": "b2fb8e99d8f3208e",
+    "607a9d462af0d586": "0cf6da223396aa2d",
     "7de930eb5d77f683": "ec55cb2b730aa27f",
-    "29cacbab72d2cd8e": "18141a5effba8231",
-    "6c4c481b8b39cda1": "18141a5effba8231",
-    "a5cd72fb4a65acb8": "18141a5effba8231",
+    "29cacbab72d2cd8e": "0cf6da223396aa2d",
+    "6c4c481b8b39cda1": "0cf6da223396aa2d",
+    "a5cd72fb4a65acb8": "0cf6da223396aa2d",
     "7ec57b2828c8cd8f": "009470a9164bae5e",
-    "966ff8135713e6b2": "18141a5effba8231",
+    "966ff8135713e6b2": "0cf6da223396aa2d",
     "6f9af26b50255aa5": "f4204d1ddcc9822a",
-    "c68621441848ea82": "18141a5effba8231",
-    "69a43816e43b18fc": "18141a5effba8231",
-    "4a3698222eb30fce": "18141a5effba8231",
+    "c68621441848ea82": "0cf6da223396aa2d",
+    "69a43816e43b18fc": "0cf6da223396aa2d",
+    "4a3698222eb30fce": "0cf6da223396aa2d",
     "b3c2fcc8cb800469": "141266caac5fdaf5",
-    "b3567ac37ea178f5": "18141a5effba8231",
+    "b3567ac37ea178f5": "0cf6da223396aa2d",
     "1c8aeab623e0c707": "bc3e6aac87348d9c",
-    "e311d3fcf5a270a6": "18141a5effba8231",
-    "bd7bbfb0f4680753": "18141a5effba8231",
+    "e311d3fcf5a270a6": "0cf6da223396aa2d",
+    "bd7bbfb0f4680753": "0cf6da223396aa2d",
     "b38e04b75a0af8d0": "46e241bf78ebc29e",
     "d2c149b084c8a8cd": "a3386196a6fca22f",
-    "502325d6b41cc882": "18141a5effba8231",
+    "502325d6b41cc882": "0cf6da223396aa2d",
     "8ce740bd7d612142": "46e241bf78ebc29e",
     "44b5d5e85e6c72d1": "26269802b7d7b829",
-    "9bdc396486b6a907": "18141a5effba8231",
-    "f840de5fddc4a34d": "18141a5effba8231",
+    "9bdc396486b6a907": "0cf6da223396aa2d",
+    "f840de5fddc4a34d": "0cf6da223396aa2d",
     "a48dc22443d1b473": "a0fb6a6dd8660456",
     "298b81ed77118949": "46e241bf78ebc29e",
     "dc8a863051f844c2": "e8920f90ab916562",
-    "5f45f34da20cae7f": "18141a5effba8231",
-    "f1a322f9a521034e": "18141a5effba8231",
-    "f530ed5a8bed35b0": "18141a5effba8231",
+    "5f45f34da20cae7f": "0cf6da223396aa2d",
+    "f1a322f9a521034e": "0cf6da223396aa2d",
+    "f530ed5a8bed35b0": "0cf6da223396aa2d",
     "909ed9b0514912d6": "18141a5effba8231",
-    "39d9876a0a66dca9": "5ea3e140665422eb",
-    "7fb8989259f1db89": "18141a5effba8231",
-    "6bbc28024538fdfa": "2c0feb664a2be53a",
-    "406ac71005868214": "4c600bc373df6dd6",
+    "39d9876a0a66dca9": "b2fb8e99d8f3208e",
+    "7fb8989259f1db89": "0cf6da223396aa2d",
+    "6bbc28024538fdfa": "67810a4c36dea63e",
+    "406ac71005868214": "40f99225ad0c91b3",
     "a1d6d15ab1cd9e29": "3bd95541ab1751d9",
     "17317a875dc72b09": "06c01352041615fc",
     "95c498b570db07bb": "26269802b7d7b829",
-    "b23ef3f207912f40": "18141a5effba8231",
+    "b23ef3f207912f40": "0cf6da223396aa2d",
     "7b8c9bb40baf7f34": "1b1797d0aab42b34",
     "58679d0382339b05": "46e241bf78ebc29e",
     "281ee07684292e77": "160b0c54c6b19cc6",
@@ -36725,115 +36725,115 @@
     "3155e8c9b3fec16a": "bc3e6aac87348d9c",
     "67f682767eec6ca2": "a76c0e984ea292e6",
     "820bdc838f712791": "bd6dfba0980f1b2d",
-    "ce311ae3894af8cc": "18141a5effba8231",
+    "ce311ae3894af8cc": "0cf6da223396aa2d",
     "be579cbc42699d1c": "f97b00578a89364a",
     "a5df195379f6d2a4": "50158c1978c148c3",
     "75fedae2fb16b317": "d20815dba1ac0f64",
-    "54a60a9e4e470a7f": "18141a5effba8231",
+    "54a60a9e4e470a7f": "0cf6da223396aa2d",
     "55a8bc8976c3807c": "d6e10f7e3ba6108a",
     "1e382978a3de14ba": "510c11b202b48eec",
-    "36742ad892dde1b6": "18141a5effba8231",
-    "5823666b3639dcc3": "18141a5effba8231",
+    "36742ad892dde1b6": "0cf6da223396aa2d",
+    "5823666b3639dcc3": "0cf6da223396aa2d",
     "ff666d30cce73108": "6c751a160b4150a8",
     "b7fe712b53af6ae3": "66d14894f0d3f0e5",
     "375b18003251efd5": "99c5d6b05f5e774a",
-    "f8746a2fb6ea2691": "18141a5effba8231",
-    "ac7d53467cc3581b": "18141a5effba8231",
-    "205757c6e2f46f80": "18141a5effba8231",
-    "0749390755e15b27": "18141a5effba8231",
+    "f8746a2fb6ea2691": "0cf6da223396aa2d",
+    "ac7d53467cc3581b": "0cf6da223396aa2d",
+    "205757c6e2f46f80": "0cf6da223396aa2d",
+    "0749390755e15b27": "0cf6da223396aa2d",
     "d436ec0a241bc4cf": "f630704e7f1fdb02",
-    "ec5719c1549e2496": "2c0feb664a2be53a",
+    "ec5719c1549e2496": "67810a4c36dea63e",
     "c921877c2cc3ad6e": "9be8a25d2b0e9ff7",
-    "5963af9c8b118d31": "1b068c5f994caee4",
-    "0ee125b92e6481f0": "be1950b865f767cd",
+    "5963af9c8b118d31": "40f99225ad0c91b3",
+    "0ee125b92e6481f0": "b2fb8e99d8f3208e",
     "008e329df26e4e84": "6ea0f61fcc17efd9",
     "eb312d4cd7e42609": "bc3e6aac87348d9c",
     "95235cbcec308c73": "90122647be6c9365",
     "55a19c86a2b4e9d3": "8f6c2005958e20bb",
-    "edd2a1235a501d92": "57159cb86252e173",
+    "edd2a1235a501d92": "40f99225ad0c91b3",
     "f83b819784c77645": "a52c64934e99b447",
     "6c19c6c685ce8a04": "bc3e6aac87348d9c",
-    "c12d3e2ee4e799b1": "18141a5effba8231",
-    "c7642757913d7a76": "18141a5effba8231",
+    "c12d3e2ee4e799b1": "0cf6da223396aa2d",
+    "c7642757913d7a76": "0cf6da223396aa2d",
     "1ff213303ed5bee3": "25dd87a686409cfa",
-    "2e592adeb2328f2d": "18141a5effba8231",
+    "2e592adeb2328f2d": "0cf6da223396aa2d",
     "b76c81e3180769b7": "3619f0c0840f29cd",
     "1d8e7a3d1fc48134": "cc5b6e93671b353c",
     "60f9ab2a0541cf60": "46e241bf78ebc29e",
-    "7ec0ce3ade0f9449": "02af57c84a208c56",
+    "7ec0ce3ade0f9449": "b2fb8e99d8f3208e",
     "8b8f92e78dafa728": "cb0bb851c0bb950e",
     "3dbe77bb80a1ae82": "2bcdb6cfe60e2db7",
-    "fca4835235b5a095": "18141a5effba8231",
+    "fca4835235b5a095": "0cf6da223396aa2d",
     "ab91ed665475d49b": "d239092ed12cb35b",
     "3057ab440508c2dc": "109e03c804f3b71f",
     "14fd6818e033b6c9": "2c095b1f57a3e7ea",
-    "bf0a6e3e39ad2e82": "18141a5effba8231",
-    "a5691cf72664a885": "18141a5effba8231",
-    "4cd60a389e3945af": "198443859b8b4b56",
-    "f548e90c119ac84c": "18141a5effba8231",
-    "2fcd8c3813eded0d": "18141a5effba8231",
-    "2d1a56ff51e69863": "18141a5effba8231",
-    "5b973fe6433cce05": "18141a5effba8231",
+    "bf0a6e3e39ad2e82": "0cf6da223396aa2d",
+    "a5691cf72664a885": "0cf6da223396aa2d",
+    "4cd60a389e3945af": "cf6774da96efccea",
+    "f548e90c119ac84c": "0cf6da223396aa2d",
+    "2fcd8c3813eded0d": "0cf6da223396aa2d",
+    "2d1a56ff51e69863": "0cf6da223396aa2d",
+    "5b973fe6433cce05": "0cf6da223396aa2d",
     "c2a6de0df0890860": "bc9d1057f7a16dde",
     "06e4e33d3e6bb392": "50158c1978c148c3",
-    "7b2270e01ce169f8": "4be7246eab180a2b",
+    "7b2270e01ce169f8": "40f99225ad0c91b3",
     "894b61a072b06401": "0fc244bb0384d530",
     "f1fd547c5f164c7b": "1eff2e78056769c4",
     "52321afe3bc232e3": "25824ba212f74a22",
-    "e554bc916c46c443": "18141a5effba8231",
+    "e554bc916c46c443": "0cf6da223396aa2d",
     "1f58230631bed150": "cea5d99c0ac8b782",
-    "767cd2252185ded3": "18141a5effba8231",
-    "4ea66a59812705b1": "cd8503ca04c77472",
+    "767cd2252185ded3": "0cf6da223396aa2d",
+    "4ea66a59812705b1": "40f99225ad0c91b3",
     "0ee9d4838ebd78b7": "0bad75d02c0fd858",
     "1c38b45df7540df3": "47e92be9b5ccc996",
     "acd6d325d6172a74": "4bdb01f0c75a306e",
-    "72beff9332c9f969": "18141a5effba8231",
+    "72beff9332c9f969": "0cf6da223396aa2d",
     "57f566e39536de8c": "c508906ae2770546",
     "b10d5193986d59c9": "46e241bf78ebc29e",
     "d5dd85796eb97ee2": "b2c4d30992cc4063",
     "62afe2090e567482": "26269802b7d7b829",
-    "64c155169f97c895": "0cb494f99d3b131e",
+    "64c155169f97c895": "0cf6da223396aa2d",
     "8094f28812e38e84": "46e241bf78ebc29e",
     "e7740e8d6169686c": "355ed04a5cad6502",
     "310e6248d5dc43d3": "2eda58964e005f47",
-    "50117a4dc5f06af5": "18141a5effba8231",
-    "1db5716b3e3455ff": "18141a5effba8231",
-    "4a2b177f5c78c280": "18141a5effba8231",
-    "a25961003fb14377": "18141a5effba8231",
-    "0bc88d2d76d7da32": "18141a5effba8231",
+    "50117a4dc5f06af5": "0cf6da223396aa2d",
+    "1db5716b3e3455ff": "0cf6da223396aa2d",
+    "4a2b177f5c78c280": "0cf6da223396aa2d",
+    "a25961003fb14377": "0cf6da223396aa2d",
+    "0bc88d2d76d7da32": "0cf6da223396aa2d",
     "246b5a3a323b5d86": "d1062aafb68d0678",
-    "9823bf03bb1f327e": "18141a5effba8231",
-    "8e8a632fe0fd1d5b": "18141a5effba8231",
+    "9823bf03bb1f327e": "0cf6da223396aa2d",
+    "8e8a632fe0fd1d5b": "0cf6da223396aa2d",
     "c4f1dda173b87193": "e63e6f4ab3d122e8",
     "ae6ada6904ada1d9": "dc35a22aa1e5ba2f",
-    "60bf0e45f723ab83": "18141a5effba8231",
+    "60bf0e45f723ab83": "0cf6da223396aa2d",
     "90bc619838da4701": "31c12a23cf40f50d",
     "e33d39667d2f6984": "b8b6c896b41987ba",
-    "cadb05ef6617e13e": "18141a5effba8231",
+    "cadb05ef6617e13e": "0cf6da223396aa2d",
     "21a44682b67fe0ef": "ab1a3037878b23e1",
     "a9a687be24c24a55": "85fdf5a2bfc45f43",
     "51b09566cc958576": "73a9e55fa6c198e5",
-    "59bfa57c0aa558f2": "4269f440b925dbc5",
-    "ef85e0b56d69d197": "cc0cfb4e8661ff60",
+    "59bfa57c0aa558f2": "40f99225ad0c91b3",
+    "ef85e0b56d69d197": "b2fb8e99d8f3208e",
     "d3b692ec420dee6e": "bc3e6aac87348d9c",
-    "fd08ad359fe7c5a4": "18141a5effba8231",
+    "fd08ad359fe7c5a4": "0cf6da223396aa2d",
     "a8a166791a7b6cb8": "8a906ef60f5ca75b",
-    "32a5238808b21475": "e122bb56e338554d",
-    "719408bfd6a099ab": "18141a5effba8231",
+    "32a5238808b21475": "40f99225ad0c91b3",
+    "719408bfd6a099ab": "0cf6da223396aa2d",
     "d409d6d7d673f57e": "46e241bf78ebc29e",
-    "462e490e350bda99": "18141a5effba8231",
+    "462e490e350bda99": "0cf6da223396aa2d",
     "34f6dd10eae48dbe": "26269802b7d7b829",
     "f878e2138493b9cd": "92167622286b3d3b",
     "2f6a313e826a6ace": "ca6ac9b6c586fd5b",
-    "1fe1af26defedab5": "18141a5effba8231",
+    "1fe1af26defedab5": "0cf6da223396aa2d",
     "ef586a45a1964374": "ec55cb2b730aa27f",
     "a42f8f55f972c5af": "18141a5effba8231",
-    "fe924d7ee0de3fd3": "18141a5effba8231",
-    "4768c135ecbeca6d": "18141a5effba8231",
+    "fe924d7ee0de3fd3": "0cf6da223396aa2d",
+    "4768c135ecbeca6d": "0cf6da223396aa2d",
     "1ab54caf0a48ec62": "b107c26d1eb28b66",
     "0b3e865316f37020": "d5a289d46931d18b",
     "73039e9990bd1328": "bfa97f14ca713775",
-    "ba01721ce494944d": "18141a5effba8231",
+    "ba01721ce494944d": "0cf6da223396aa2d",
     "5ef23718c03c81fe": "118ead5b5382be77",
     "74c125b7d843aeea": "118ead5b5382be77",
     "f9dc662ac78e500b": "118ead5b5382be77",
@@ -40854,7 +40854,7 @@
     "925655b192160e0b": "c23f2238028e0efe",
     "d95dd31d2f121f0d": "c23f2238028e0efe"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -46093,7 +46093,7 @@
     "b37cd4c31512c10d": "1f164ea50e59435b",
     "dec80e16a1cd8a1e": "f54b308be5f04e00"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -50359,7 +50359,7 @@
     "a51f5edc7c2808ee": "10b27b2006ca8994",
     "f59825e02411ce4f": "39fa54ad610479c9",
     "b767a97feeb9b8ae": "8cebda8304500586",
-    "84a6f81a8361d10c": "e9f0c75a5eb3e2ca",
+    "84a6f81a8361d10c": "14c6240af1eb18bb",
     "357aad1cd736b1d3": "7aa175b23817d851",
     "5adf4be7315ed0b6": "a25e898045fc9c1c",
     "bca3b4a2560e35e6": "200998453a47edbf",
@@ -50467,7 +50467,7 @@
     "d40489d80d971f18": "ab0746c7f1294b65",
     "bbde4aca3ba2ae6d": "c2471ed0b0d4075f",
     "d93d91a6dbc73b9f": "ac647506cae1403d",
-    "ad0c02394ecf80ee": "fa032c13d711c46c",
+    "ad0c02394ecf80ee": "14c6240af1eb18bb",
     "6cf6916d92f54274": "a58266b8cdc3f18a",
     "efc67ca543ce61e5": "325012fdaeb754a5",
     "8bc29eceec705665": "d257fe442da577b5",
@@ -50536,7 +50536,7 @@
     "157689be70b00fb2": "c2c7f88782b0bb9c",
     "ecedfe0d9369e2dd": "a066d1883908a7e1",
     "e09962a53ca64e68": "7456d9b5fe0d2d19",
-    "2b9a2c3ca605c8f6": "b26241095a74303b",
+    "2b9a2c3ca605c8f6": "14c6240af1eb18bb",
     "0d584e4487f9e27c": "0fe699bc6bc4d366",
     "a5cff55d1ca6fa7e": "6b21acfb29b5b1ee",
     "7ac146672b7f7985": "409e464a72474436",
@@ -50556,7 +50556,7 @@
     "f79491a0e4f6c719": "9e0265fa9afb7289",
     "ddda02dd945981f9": "663bcdfe377513a6",
     "5b74cc99d58a5276": "d8129eefc6441831",
-    "f75776bb3a26de20": "d712f1d998b8c4fa",
+    "f75776bb3a26de20": "14c6240af1eb18bb",
     "18946a1c2363b732": "5aa4a3b89700dab4",
     "389c9e86dae7d79c": "c9333b6ae115f4ec",
     "76ecef10d6b6876d": "690ca1912670f7d8",
@@ -50564,7 +50564,7 @@
     "eb792ddb4d833707": "6903816311a0d910",
     "a87b775f16f13e6f": "4a828590f14f14f6",
     "c9a1cfeae1d08878": "2dac2a75b35f5c85",
-    "2d10bd45d2b3d267": "1b39b01266667810",
+    "2d10bd45d2b3d267": "14c6240af1eb18bb",
     "3ab46cbb0558c169": "80cc4cbbc493a969",
     "50a9568f4c47dd1d": "d3efecfdac22774a",
     "8935db87077a868f": "a59324567e11f561",
@@ -50602,7 +50602,7 @@
     "14549a3afbfcd4bb": "a82f68129c256548",
     "c3eb4beaf2a940e7": "81a1e1ba845ed435",
     "8171594f3039bfca": "cf3f804481efe9c5",
-    "d1802510b3ee0e50": "7cae15da6f5e5f20",
+    "d1802510b3ee0e50": "14c6240af1eb18bb",
     "46a10b703ea43b12": "7e7913217b488dcc",
     "ff3d4aac0c376bcb": "3c0723383c17642c",
     "a355cb2b3419ce9e": "b472c05d0fc988bb",
@@ -50642,7 +50642,7 @@
     "ba84ebd3e63a79b7": "cfe8b9238967672e",
     "1087d686a713f8b9": "75254f663208c69d",
     "e5c6b774384f2a69": "c5302d4bbf9a7b80",
-    "1b8806bb846f4b0c": "179f38fac01ef772",
+    "1b8806bb846f4b0c": "14c6240af1eb18bb",
     "107caaeb1df39fc5": "9cfe817e40ab565a",
     "9a1f972c151a5841": "9314b35e1d7f3701",
     "5f1b06af06634ffb": "ab81445585116971",
@@ -50737,7 +50737,7 @@
     "49e2ce0d765621db": "20a44b509c206a24",
     "f66f1b518c0de7cc": "47c5dde6350ba4ed",
     "633c2e7034ce4bc1": "40774fcff94ac04d",
-    "2fe61ef3bac5b33e": "bfe0f6bae83466b7",
+    "2fe61ef3bac5b33e": "14c6240af1eb18bb",
     "d53abe24a48b21ae": "54fc1c91d24632c0",
     "372b163c51fe27fd": "fe298363a83f1e3e",
     "3c59bf56aaa7db8e": "66333568c9797287",
@@ -50750,14 +50750,14 @@
     "4b87374098b5b587": "3e47e0acc01a5cf1",
     "ad77350257891eb2": "8e0f42ef26e06122",
     "d216aea750d058ee": "f1ed1f0ce4c2687d",
-    "0bc7d70acafb7d11": "47a181b4e4a1462c",
+    "0bc7d70acafb7d11": "14c6240af1eb18bb",
     "33ac5ad50b4302f8": "d7e9605def416eaa",
     "1764f3fbdfc6ee0e": "5707eb0d4dc9484b",
-    "d4d4c0781d739b0c": "9c79cdb4f7aa8fa6",
+    "d4d4c0781d739b0c": "14c6240af1eb18bb",
     "481e9a40456e6447": "045aefba9c98f82b",
     "94fb1212f197eed6": "7ec098f4b57dc22d",
     "6953605e25a58d58": "f12dbd6b1cebed76",
-    "e94e6a562f59d462": "0ad27dd2c4b80e94",
+    "e94e6a562f59d462": "14c6240af1eb18bb",
     "5e4fa4fb821bd56d": "a3345350cab1cf12",
     "a105b2d799ac8f14": "c6721a7fa533ccbf",
     "cc52d8092ee9ee51": "4312ff9f74129718",
@@ -50884,12 +50884,12 @@
     "69a005b37c403928": "512e09ff679fe09d",
     "e7aafddd4ae15d65": "b700c6a6e332633d",
     "b3e15fd1952194af": "9d7e8d63a30a6034",
-    "cf1a547dadcc6605": "38e8bb2e862bd053",
+    "cf1a547dadcc6605": "14c6240af1eb18bb",
     "e97db7aa50b8d399": "1d1f1cafc4a52f57",
     "38f35e5974618bcf": "4de51f11a8ab5380",
     "0b6e377b5e44c24e": "f9469fd52191e64b",
     "3ec5aaed1a869d1f": "f012780ad2a235c2",
-    "fdcca58dd2495961": "0751e1404e7211b1",
+    "fdcca58dd2495961": "14c6240af1eb18bb",
     "a2e10ef15bb22d15": "542b238bb2b44dde",
     "a0d480615180c0a5": "b0fd77ca382ed22b",
     "c4b98331f44fe9b2": "cf37043c138638f2",
@@ -51046,7 +51046,7 @@
     "7a24d7d558149077": "014c824fb9fa8ce1",
     "4571e7175f3112c8": "10b27b2006ca8994",
     "136761400e686e92": "62e05d9e87028091",
-    "51818e54e3574656": "0808b10278fed393",
+    "51818e54e3574656": "14c6240af1eb18bb",
     "fabac70cc52393f3": "2fed42cf3723ee5e",
     "f8c573dfe2989fdc": "30fbba221e0f2744",
     "f1a64878d94bdd34": "43b4fc533e29e658",
@@ -51188,7 +51188,7 @@
     "1262d161cf5883e1": "10b27b2006ca8994",
     "385f33ebbcd0d759": "52eb4b3af29c78e2",
     "78169ba619d04386": "0a6fc85ab1e6bd5b",
-    "6291497d1ff1e1bf": "cc2dd8c369b5da85",
+    "6291497d1ff1e1bf": "14c6240af1eb18bb",
     "461fa4e2718d08f9": "9022ffeca258d97b",
     "04c1bcec3b90d621": "8d2eadf33e036471",
     "7a450817be19aa5d": "ea0bc9d503e315b8",
@@ -51243,7 +51243,7 @@
     "39c2fb9b66bddcca": "e8412a75af673932",
     "f9026935e6d602a3": "aeccc8c51b5c2038",
     "63eaec3df5eb85c6": "f4fccd6641da7b9d",
-    "a737e29261f0edc6": "757bcb53e8f5f63d",
+    "a737e29261f0edc6": "14c6240af1eb18bb",
     "24e3a149ed4563b0": "a60a6a5b6727072c",
     "48aee3726cccd9e2": "6f8b356c2fd5e9aa",
     "1c4ea62f17cf9665": "c0b1241766998a91",
@@ -51330,7 +51330,7 @@
     "3fcddacb962b0005": "c90044eb762c8c85",
     "be4f9828f82e0bfc": "e562307ebfb4a527",
     "2875b78243d656a6": "694a0fa5c64b735e",
-    "ef085464573eaa12": "a9418f7467173f2c",
+    "ef085464573eaa12": "14c6240af1eb18bb",
     "81aa9470b110c4fa": "b1c46654f1e5caee",
     "ceb7cd2640b69abc": "bf2c34eb749cf8e3",
     "21ff1b36ccdd3d85": "6a3460a23c2e64be",
@@ -51385,7 +51385,7 @@
     "d7073450017a7037": "ff75f0e7f789c857",
     "e6e90ac1b95083c7": "acb520312d87e2c9",
     "60136a96a6baecae": "04b0b2b24c86ba3f",
-    "c4cf537fb2a902ff": "465b96c48a7d4d28",
+    "c4cf537fb2a902ff": "14c6240af1eb18bb",
     "00fd7f1a4e5abf1c": "7776ffac46b737d4",
     "4a83d2b785887dbb": "2c3db89005f6b28c",
     "25b9ce43d57bb93d": "cb937dc5cf410d3d",
@@ -51416,7 +51416,7 @@
     "def24075ebfa37ae": "ac4f95c90810320a",
     "b0347db41f96c06c": "3af2edd4a1dc89f7",
     "669bb7ae528a3df2": "65a0839b825b3be4",
-    "830f9a9c994ccf22": "8d1c7a97d63e0da3",
+    "830f9a9c994ccf22": "14c6240af1eb18bb",
     "35211f9bd24baba9": "243b522ab8a7dd27",
     "814e8c0d1b53a307": "16a13372ebc8d818",
     "14bfb6abdd24b542": "28f040a33706a895",
@@ -51444,16 +51444,16 @@
     "10c5290550aec66f": "10b27b2006ca8994",
     "6eb60a723284e6f9": "b9e7c39a48071044",
     "201a465b8e7d45c4": "b3015755542ee437",
-    "d03e2e231016592e": "78c4931aea23e585",
+    "d03e2e231016592e": "14c6240af1eb18bb",
     "afefbaf748bbe492": "a8f559c04cbb245a",
     "760429f8b4c44069": "c9c5bd136a7b127f",
     "0aef4a9d381756b7": "7f9d0fdd25c1281f",
     "794df5adf14dcf68": "6fc7148e5ea9831f",
     "175abcf8dfd94fd0": "5f528f8da130b1a2",
-    "b0c449c44dbc3204": "93f3b09f3eda9f19",
+    "b0c449c44dbc3204": "14c6240af1eb18bb",
     "398f59432b8b186d": "7f82e20afdb29416",
     "6789a002d152c7c9": "a2ce4a9ccf393f97",
-    "6462f8f5e4ed4c14": "e755b1c206b1bd7a",
+    "6462f8f5e4ed4c14": "14c6240af1eb18bb",
     "3d1f7b27aa5e65b1": "a5c5fc6d2958e736",
     "11ba50ded465f893": "65a17c35eb1efbd8",
     "c90f7d4b44d3cfaf": "66101f28418e92bd",
@@ -51489,7 +51489,7 @@
     "6cbc0ded08c2ffc6": "db52888c7297b124",
     "efeed5eaf5978984": "bad44f045a59377a",
     "28af7a6160600037": "39ce8745725f8a6b",
-    "418d39b458c65acd": "74ac17dd2e5db854",
+    "418d39b458c65acd": "14c6240af1eb18bb",
     "a7a59d6a46f0d704": "e67d2a07cb3748ce",
     "e952fe3ae81a1d38": "54e8ed5eb8724d24",
     "4b4c8f3088456806": "bdc4f98a4c2b92f4",
@@ -51815,7 +51815,7 @@
     "65c61d941f2884ef": "c629157347795dcd",
     "16443a525c756af0": "7e339f5f8d0bc3e6",
     "bd0edcfc33064c3d": "c3334f30df09fd87",
-    "a13353e04e40c989": "b19622a167998ec7",
+    "a13353e04e40c989": "14c6240af1eb18bb",
     "28d8fac2f0c58a64": "b308c367bd8d99e8",
     "a7ae29d95e003df5": "895cb0d12b9e28aa",
     "9a770022dbab47f6": "1f544bc242206121",
@@ -51861,7 +51861,7 @@
     "2b79c1f577f988fe": "e3f17cceb91ba562",
     "fc9dffa6d4cc9790": "5f4fbe3428908df5",
     "f5171dc38932ff0b": "fb5470e9901598be",
-    "ba6d75f03913f832": "9d276be8e20a4643",
+    "ba6d75f03913f832": "14c6240af1eb18bb",
     "f5a6dbb1c29dc304": "720a71daff6f6d06",
     "fe15f8345b7d406d": "5a31ed4268eff58f",
     "0f76d987ca30ac36": "1f512a4ab4dd9f60",
@@ -51951,7 +51951,7 @@
     "d22f117583351df1": "edbde75af61b49ef",
     "7e007d5a3c168e5a": "938e92238cfcb4d1",
     "e8d6e4fef93cdb2f": "0d7e31636a41c072",
-    "382fb2b1f5554416": "bf8f83b8bf4f80f6",
+    "382fb2b1f5554416": "14c6240af1eb18bb",
     "8c65b533a266b210": "3795758f14d9b7ad",
     "472dc22c41421eca": "2f7e8eac22478bce",
     "0dde2ce994b205da": "a7125b46d44c9e96",
@@ -52124,7 +52124,7 @@
     "cd5d361f506f8abe": "a1e93626fa65996a",
     "48ed60055ca8ae63": "91bd36243dc55e9d",
     "033922467706a22c": "a0c3efc85c660b09",
-    "dd0aa5453d969d78": "889e5cc702ba58a4",
+    "dd0aa5453d969d78": "14c6240af1eb18bb",
     "36fc924192468899": "2f92f5bff4854130",
     "beea8954eea8458c": "9bc5aa94d601b24f",
     "21123c8a945398ec": "b81e92aae544b101",
@@ -52217,7 +52217,7 @@
     "35931a75c22fef1d": "d6486cc0170660a0",
     "1c89cc8dfdebfb02": "f469e8b7f23bfab2",
     "ffed21364e44adc8": "7465d274680ecc09",
-    "0805c4b88336f4a3": "1e84721fe12d65ec",
+    "0805c4b88336f4a3": "14c6240af1eb18bb",
     "20cf0c4d679dbfcd": "089da2b13abafaaa",
     "7bb2351f918d6f3f": "10b27b2006ca8994",
     "be30a96d19f35ad0": "7701003da3ff3547",
@@ -52257,7 +52257,7 @@
     "67116a9b46ad9058": "6641310b9c0ca819",
     "ab3872f63083b72b": "b5dd55adfb2dd706",
     "e5db0a2ff04abc97": "9eb3cb7d99b8e1a1",
-    "70971d927e2e5a76": "0514b8aa242c5707",
+    "70971d927e2e5a76": "14c6240af1eb18bb",
     "df2a7732a24b6e4b": "836f4830ecfdccef",
     "f4370013d2104dfd": "019d3e68a6a178ed",
     "e8afc4302f0deb54": "6b28636a162bd164",
@@ -52268,7 +52268,7 @@
     "6f9611e14e893d6b": "ca4cfa683901ac91",
     "1f72b7523ebac01e": "53d6c95b24b8e422",
     "7837c43bfda695d5": "763af669c01d9375",
-    "cc67ec23d6f18d3e": "cff52376c6d44036",
+    "cc67ec23d6f18d3e": "14c6240af1eb18bb",
     "ea5dc6bfa63d862e": "77ee3aea3abc420e",
     "b7ab35b80a402b9d": "b6eeea36c0c07e5f",
     "4ab14c8c0ba1e877": "7d5f065192acb2cb",
@@ -52303,7 +52303,7 @@
     "55e30a567bbf9220": "9db8665e78a592e4",
     "872cd534993ede18": "5549028fa660ccca",
     "080d0df02daf9ad9": "984c2cfd9a636533",
-    "7581fd0591e68265": "6a31783e19812664",
+    "7581fd0591e68265": "14c6240af1eb18bb",
     "016a1c0bd913982b": "6642cc74f213abda",
     "b1b936d729c7fcf7": "33772aa838d4ed6e",
     "a76ebb25ac7dff71": "e4371ed46448f6e2",
@@ -52323,12 +52323,12 @@
     "298b84e7ed6bdf6c": "cd820cbd84972913",
     "9c6464b4a7ad6dd0": "7af373bfbbcea879",
     "5279a697fc3cd5c2": "7ffed3da1f80131a",
-    "70ee1a4e5019ac3f": "ddbe5821eb309ae3",
+    "70ee1a4e5019ac3f": "14c6240af1eb18bb",
     "0691136e73c7986f": "b998ec690435fd95",
     "87e8ee5da230954e": "6b771159b45e1239",
     "0874fa2d654313cf": "10b27b2006ca8994",
     "2671e8fb7694dfaf": "dd9415648f35d2fc",
-    "37ea0bf1ffb0353e": "5b496c656dabb2ae",
+    "37ea0bf1ffb0353e": "14c6240af1eb18bb",
     "dbeece93ba0d90f8": "4b9e884009b769d9",
     "5294c6dc103e0b4e": "962457201b62f07a",
     "65e29a238e3bb8d9": "dea614f80e549a29",
@@ -101309,7 +101309,7 @@
    },
    "laatste_fout": null,
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00"
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00"
   },
   "Waterschapsbladen": {
    "gezien": {
@@ -109336,7 +109336,7 @@
     "b4c68c409b60e84f": "d819627a3258546c",
     "c0cfe57ea7684394": "559e97619f295c9d"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -110529,7 +110529,7 @@
     "75e2fa52ba2d5aa7": "53f05ce1a8718cdd",
     "d6e212a882d2f1a3": "4259b557bcd0405c"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -110673,7 +110673,7 @@
     "0aed055389752a12": "050fe326944375d0",
     "01719b571f257363": "16de70b787003f39"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -110825,7 +110825,7 @@
    },
    "laatste_fout": null,
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00"
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00"
   },
   "Wetgevingskalender": {
    "gezien": {
@@ -111254,7 +111254,7 @@
    },
    "laatste_fout": null,
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00"
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00"
   },
   "Open Overheid (Woo-publicaties)": {
    "gezien": {},
@@ -111301,7 +111301,7 @@
     "36ac426047717176": "141ea7237f5bcf7c",
     "f5e359ab49d05454": "4fa7679bf1765c7c"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -111515,7 +111515,7 @@
     "c7d008e474b37223": "57a597c7760ab820",
     "31a4652b47f7c67c": "9d4608a82753e2de"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -115664,7 +115664,7 @@
     "2b6aeb8cc8e5b1a7": "695833e4a1191f66",
     "facd48adc6d4682d": "a1e12f24dbc2ea9f",
     "3b3f75b8a95090c1": "3ae3f8a18a217bd2",
-    "e0eda3957bbdddf4": "bf575f7acb4bff0b",
+    "e0eda3957bbdddf4": "72e73eae74948bb0",
     "dbb10889c3c5952a": "a0f4124581ec5edb",
     "3239396067fb2c4c": "4ccca49f1750f747",
     "e1e5665e83728b6c": "551f7e47df88ce50",
@@ -138414,7 +138414,7 @@
     "1bb46089b80ae7f5": "a7ebe467c303375c",
     "54a6ca15d1cbfd26": "d34ef3e27de75d97",
     "abca481317c1fc8a": "bfe9c587adeb83ab",
-    "eccb45a67b2fa9ee": "e6a6c08297498736",
+    "eccb45a67b2fa9ee": "b781d9371f6862a6",
     "fa1183c598b3b46c": "a430ff3078a15347",
     "4ce2eb2e7ca73049": "15f8e83e2dcca68b",
     "3ab03a568e631d47": "adeac885c139237d",
@@ -142497,7 +142497,7 @@
     "66eb082db9e06ea1": "8a83c9cfd663584c",
     "8eaae984b69cec7e": "1d78f631f00a507c",
     "41ae9a374245af97": "714e9fd83997c621",
-    "15b74cf6b8263bb9": "4418fd37631dfdd7",
+    "15b74cf6b8263bb9": "9caaa078cfd00892",
     "3046f89bcaa282d9": "12eeab484e35999b",
     "83639cd4cba83a66": "b41b5aba40941d0b",
     "adbaa7bef31dab1b": "495569c9dccd7b25",
@@ -142556,9 +142556,11 @@
     "d8b8dcaf55d0a0db": "d377e8f57224b34c",
     "0d9bbb8a08fc53e4": "3a9d35b050201e4b",
     "a6c8627c29e57331": "40bb5ad30619240e",
-    "0a5ce58f9674d490": "0b3e8cacae1cb0c6"
+    "0a5ce58f9674d490": "0b3e8cacae1cb0c6",
+    "00186113306cee05": "3caabd7723d19cbb",
+    "319828ff6d6e8e40": "dcf87d6f508d9fa8"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -142612,7 +142614,7 @@
     "21f09775566e731e": "ebf5fdbc62189740"
    },
    "feed": "https://www.raadvanstate.nl/actueel/nieuws/?rss=true",
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -143029,7 +143031,7 @@
     "6679f35c762d49c1": "4b07f7525169cf4e",
     "29cd44dfa14b77a8": "39e48f7beb6d7140"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -143103,7 +143105,7 @@
     "f1dd5e9cb80a8b24": "8b08fec670192f36",
     "043a454b6df45dfd": "af2b69e20af09be2"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -143163,7 +143165,7 @@
    },
    "laatst_gelukt": "2026-10-23T04:53:46.879895+00:00",
    "laatste_fout": "ValueError: Ook na opbouwen in de browser geen berichten herkend (0 links)",
-   "fouten_op_rij": 63
+   "fouten_op_rij": 64
   },
   "EUR-Lex": {
    "gezien": {},
@@ -143244,7 +143246,7 @@
     "43dcf3150b8dcc26": "f62ff240b9663de8",
     "9ce8d019ee164f3b": "68acb256ebcfab39"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0,
    "feed": "https://www.eea.europa.eu/en/newsroom/news/rss.xml"
@@ -143308,7 +143310,7 @@
     "971fe67c0ba51fa1": "c3136c55f5a515c2",
     "e48af3bb6b8db421": "75de0880084a7f59"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -143394,7 +143396,7 @@
     "f2ac5a87de0f53f6": "90b94fb22134cf8d",
     "8ac11a0e2c609c3c": "a7b613dbbc13e7c8"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -144147,7 +144149,7 @@
     "3b86ecd2c87cdebc": "19ffb812083fec55",
     "429d8af12ab04b4d": "930b8e6dd6f304af"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -144204,7 +144206,7 @@
     "1b2508af93eb5981": "7b36d8d2617ead1e",
     "775b5a2f639b0101": "a2c186d675c8d913"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -144296,7 +144298,7 @@
     "76f4a2503ed0f49f": "7bcf78e64d3fad34",
     "84d57a4e31414ba5": "c73c81f8842cd196"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -144381,7 +144383,7 @@
     "999e995d5bf07bdc": "c09622a503c0d9a6",
     "e0ebff6f8bc653e6": "4320d30f8b3e5fec"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -144479,7 +144481,7 @@
     "d6064842a78d48a7": "31cba9a5de38c7de",
     "965289790bd85770": "13c3f219589367a1"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -144608,7 +144610,7 @@
     "0d9ddccedb2d7e81": "d8d835fe05f7574f",
     "e65b04db68a29379": "4ea8a772e24baf68"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -144702,7 +144704,7 @@
     "51df4f22c43a40bb": "cc9fc00d18425720",
     "8adb09aa11af20fc": "0ad20ceea7fc1114"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -144804,7 +144806,7 @@
     "7398b8e0ea2d90a3": "2d2a114381be8fbd",
     "90fc5db50ad5071e": "94228c2436ab036a"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -144902,7 +144904,7 @@
    },
    "laatste_fout": null,
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00"
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00"
   },
   "Provincie Zuid-Holland": {
    "gezien": {
@@ -144987,7 +144989,7 @@
     "04f7e6000af85d93": "0d39b3211648d4bf",
     "84096226498eb851": "f79a6b429afdf147"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -145071,7 +145073,7 @@
     "0ca47d1f75d45bb6": "d1d390db1c67eae2"
    },
    "laatste_fout": "PermissionError: Website staat automatisch uitlezen van deze pagina niet toe (robots.txt)",
-   "fouten_op_rij": 20,
+   "fouten_op_rij": 21,
    "laatst_gelukt": "2026-12-06T13:32:15.633986+00:00"
   },
   "Gemeente Rotterdam": {
@@ -145130,7 +145132,7 @@
     "41e5046ffb05ff89": "cec6846990f17d1f",
     "462866d2fb519f02": "774f11a1b388aaf1"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -145184,7 +145186,7 @@
    },
    "laatste_fout": null,
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00"
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00"
   },
   "Raad voor de leefomgeving en infrastructuur (Rli)": {
    "gezien": {
@@ -145212,8 +145214,8 @@
     "280d74e7d5adaf1b": "b8410a4d2b891c0f"
    },
    "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
-   "laatste_fout": null,
-   "fouten_op_rij": 0
+   "laatste_fout": "ConnectionError: HTTPSConnectionPool(host='www.rli.nl', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.rli.nl', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+   "fouten_op_rij": 1
   },
   "BIJ12": {
    "gezien": {
@@ -145255,7 +145257,7 @@
     "2ac802ef09bbeec6": "d6dd3663c193843e",
     "99860295c2c8397c": "6492d6df13ac5957"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -145439,7 +145441,7 @@
     "999496f8885946dc": "718dea44174cbf0a",
     "62a120029a1bfcdc": "636b7a9df0f0e0d5"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -145488,7 +145490,7 @@
     "310005318b068455": "d5d78ca029617d59",
     "1dfdc88c87accb5f": "884d0cbffb27b6db"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -145535,7 +145537,7 @@
     "02ebbb0e42b0c42e": "2543b067c0b441fa",
     "f6b5ac01567822f3": "ac5a513ce424d3f2"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -145561,7 +145563,7 @@
     "518656a90e327270": "f7c6607c94c6d291",
     "653884608ebd9188": "f503e49aba3e2cb4"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0,
    "feed": "https://www.eib.nl/feed/"
@@ -145617,7 +145619,7 @@
    },
    "laatste_fout": null,
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00"
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00"
   },
   "TNO": {
    "gezien": {
@@ -145688,7 +145690,7 @@
     "5fbcf4dc9e4c3dd7": "d389233330c174b0",
     "1e7f414105f936e5": "18dc1d4481fbb3bf"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -145710,7 +145712,7 @@
     "efae9287928184d3": "03f80c3495dd1cb9",
     "d54e135dc164b7c4": "5ced8b304a8b0728"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -145978,7 +145980,7 @@
     "bc12fe0b7075c648": "922df7f61c597b09",
     "5ee60873a513377b": "7cab50b36a1e5fe7"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -146200,7 +146202,7 @@
     "9237fe8598092c8f": "d6c404cde30f12c8",
     "9702c739c2c363ee": "cee73c84a832d152"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -146284,7 +146286,7 @@
    },
    "laatste_fout": null,
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00"
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00"
   },
   "Vrije Universiteit Amsterdam": {
    "gezien": {
@@ -146485,7 +146487,7 @@
     "c769e2781b1371be": "7716c02724f078ea",
     "806cffd6327145ab": "4005ffd63b100e27"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -147857,7 +147859,7 @@
     "3ff3f150f1253d92": "1d300582804435cb",
     "a47d1410fcd89106": "8979c7dfcf44810f"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -147961,7 +147963,7 @@
     "ab70d118a15bee62": "47e3789140323484"
    },
    "feed": "https://www.vogelbescherming.nl/?act=nieuws.rss",
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -148058,7 +148060,7 @@
     "df7187a72bb8b9cc": "4453e527077f359e"
    },
    "feed": "https://www.natuurmonumenten.nl/api/news?_format=rss",
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -148113,7 +148115,7 @@
     "2873b1fb5b88082d": "d452470bf3df86e6",
     "74218230001ca076": "b9573e1cf24df40c"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -148155,7 +148157,7 @@
     "e19d3925ee40caf3": "b46336a50ea82b3b",
     "10ed029190200e43": "5940e673ab0c5408"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "feed": "https://www.vlinderstichting.nl/feed/",
    "laatste_fout": null,
    "fouten_op_rij": 0
@@ -148190,8 +148192,8 @@
     "63ad21d8b292454e": "b475b988f774752c"
    },
    "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
-   "laatste_fout": null,
-   "fouten_op_rij": 0
+   "laatste_fout": "ValueError: Ook na opbouwen in de browser geen berichten herkend (0 links)",
+   "fouten_op_rij": 1
   },
   "EIS Kenniscentrum Insecten": {
    "gezien": {
@@ -148225,7 +148227,7 @@
     "dbd93d2a0abba356": "c540acb0e4615b54",
     "385eace69cabbece": "d3bb05cf99e58334"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -148259,7 +148261,7 @@
    },
    "laatste_fout": null,
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00"
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00"
   },
   "RAVON": {
    "gezien": {
@@ -148301,8 +148303,8 @@
     "a2c7f0b4af27c424": "8b7008a2921f8295"
    },
    "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
-   "laatste_fout": null,
-   "fouten_op_rij": 0
+   "laatste_fout": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+   "fouten_op_rij": 1
   },
   "FLORON": {
    "gezien": {
@@ -148319,7 +148321,7 @@
     "8face3942f0d9426": "e6861532110f7479",
     "65b1c663191aa94c": "2590855c8b6d715c"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -148382,7 +148384,7 @@
     "14688efb4d53854c": "21e4dc983236ffc8",
     "91941d48cca522a8": "99d8c4e670fdd266"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -148422,7 +148424,7 @@
     "b5ef30248cb7f760": "35f87cad4355220d"
    },
    "feed": "https://www.kanbouwen.nl/feed/",
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -148471,8 +148473,8 @@
     "033e17280a012abc": "41e4fd39b009748b"
    },
    "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
-   "laatste_fout": null,
-   "fouten_op_rij": 0
+   "laatste_fout": "ValueError: Ook na opbouwen in de browser geen berichten herkend (0 links)",
+   "fouten_op_rij": 1
   },
   "World Green Building Council": {
    "gezien": {
@@ -148485,7 +148487,7 @@
    },
    "laatste_fout": null,
    "fouten_op_rij": 0,
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00"
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00"
   },
   "IUCN": {
    "gezien": {
@@ -148494,7 +148496,7 @@
     "9108db1fbbf8291a": "ae14e360aea32cf0",
     "ba22c19386b08bf9": "439600a87c703553"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "feed": "https://iucn.org/rss.xml",
    "laatste_fout": null,
    "fouten_op_rij": 0
@@ -148574,7 +148576,7 @@
     "b93da2a56db05c7e": "990ad3affb556dc7",
     "59f8db6111b47896": "cc475de3acdc4fff"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -148659,8 +148661,8 @@
     "b5c27f3312640076": "d7b96d51caed0eb6"
    },
    "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
-   "laatste_fout": null,
-   "fouten_op_rij": 0
+   "laatste_fout": "ValueError: Ook na opbouwen in de browser geen berichten herkend (0 links)",
+   "fouten_op_rij": 1
   },
   "NOS Binnenland": {
    "gezien": {
@@ -149708,9 +149710,20 @@
     "470736017e0a2d4c": "6a4b171d1088c929",
     "909bd47e27ba4d3b": "fa91bccfa830b5de",
     "feea01e6b55f36d8": "d05269240ed4ea60",
-    "7bd1179b789ee8e1": "631550323660102f"
+    "7bd1179b789ee8e1": "631550323660102f",
+    "3f790fece4b69595": "68f9a22b9bec5809",
+    "480d7e6dd97cd23b": "fc9740a2882f911d",
+    "99f51aa20a2c53fe": "867ffc7bcde3cf49",
+    "f36069aff6221835": "cce25541b55bc50a",
+    "4e96577c2717cd9a": "e691ab4807d69770",
+    "062dcba07de6a7e7": "be78f8acaba34c4f",
+    "73abb5b2a8d6001e": "3082cd727b3008ee",
+    "5b5c1f722999080a": "d15689538e2aa310",
+    "87e34a7b4e5dd79a": "9e2b377c430e43ec",
+    "3a25ea6bab2b5c3b": "778b7e4c93f8b340",
+    "b01aeca0aaed16da": "3086d41b6260ecf9"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -149970,9 +149983,10 @@
     "b3b40a536d2031bf": "6ce486eb848479d1",
     "af0c1f9f6c71db4f": "05cfd06310dd532c",
     "796d19d1b8995b10": "7a2598b369b6ecc4",
-    "b2903fcaa7394a1e": "68a5a82958915be1"
+    "b2903fcaa7394a1e": "68a5a82958915be1",
+    "64bcfd2bc9a03abe": "867ffc7bcde3cf49"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -152191,9 +152205,39 @@
     "65eec3877b0e93eb": "8f20b5c27987bdee",
     "a272b069855b0d04": "3b6209ad9cdbc313",
     "fa77da4efd43f861": "ef722c1639655da1",
-    "eb85bbc42fcb22b1": "fcf709ba537c9cdd"
+    "eb85bbc42fcb22b1": "fcf709ba537c9cdd",
+    "7e99ea59d910bd86": "348200360eede7e6",
+    "203fb64acf6db0e0": "709e11163e2ba1ce",
+    "4ae6a9bd30f878a1": "138217ad5c76a9f5",
+    "3b7746069472b69d": "a315f7eb0bfcf139",
+    "967b111cd84e1cbd": "7fc3666499a45e9a",
+    "533c15c525ab8b27": "0609672d0855972a",
+    "2c3ad2a7874adff0": "c2176614d8c4d67b",
+    "8e838efa9c18e46f": "13a2f04443a7bd5f",
+    "9cc3bb80f427517d": "8e59b5d249dde737",
+    "cee15574ad20e093": "cd94cbc38423bcd7",
+    "f319db76e66422b9": "6b28f94969b0d267",
+    "12502c59036741f7": "462e25c203fa2075",
+    "ac23e567ead38138": "ebe737428f1080b7",
+    "77f95def9670dc0c": "bba01a1d1c20fd25",
+    "cbfc8b94adb2daa0": "8e9a21dcf35d27a4",
+    "1ed37feb867b9057": "eed9d7e90a3a989f",
+    "dc3730f95b587168": "7ed0868d59ac784d",
+    "16104fde8d2230e5": "0c09ab84b38d645c",
+    "cbe14d263e67cad1": "79f927cbccb21047",
+    "1cd2ab828c9a1a88": "8ab546df834ec18c",
+    "3308e491bfb22dd1": "14873171d85b9196",
+    "4e49f61afbde12cf": "cd98dd36c5eed54f",
+    "cbf3db0c9d4f6f60": "a11d23fb4a9ddbac",
+    "29b2b930a99bfdf5": "8165ef4493740819",
+    "202913b3f10fbb6a": "80c220a90edf3426",
+    "94324a9902d0026f": "af30e20191f777f7",
+    "cbdc0bd26d074110": "edac2fb6fbe44bb1",
+    "eb98f82834df4680": "1d4a2fb4ed3fedd1",
+    "7feb566fcdccecd0": "627fb985ea9397cc",
+    "2a04839a9a279af7": "626664c786bbcdc1"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -152205,7 +152249,7 @@
     "dcf4835b8abb6c1d": "779d727e46c270c5",
     "5f9974a6b9e0d2d5": "7e36365ea250d0f2",
     "611ec01a43e7be34": "1897d4707cd718d1",
-    "e7951a3f320598fb": "56e29ecb72f42779",
+    "e7951a3f320598fb": "a1c6b54b5395953b",
     "e0a00175c6707862": "3cc75af7e6cc31de",
     "aa736672d677ce0e": "be293058b0e3fce3",
     "1a3b24a62b186b70": "066d02be408dd73d",
@@ -152340,10 +152384,10 @@
     "1ab6126e84bc7b18": "05d4a40ebd58a984",
     "72abd42fa4a2642c": "1d1db4c28cbc0d4c",
     "0e1a2c2d80b623f6": "5e6917e034a6b95f",
-    "40ffbf1bcae9ea20": "5343fa715d60162f",
+    "40ffbf1bcae9ea20": "794f9c86bd2fc76b",
     "bebdf878d0623cbc": "7b8acd4d1ca5c453",
     "0688a8b49c561c0a": "8e56b92e04636a97",
-    "855a1b09d0b772a1": "dca9a9660007ae10",
+    "855a1b09d0b772a1": "b738348fd53820b1",
     "11962da33324d9c3": "122a855b9d6e06db",
     "e40636a7f1fd598f": "2a174f4108fca0e8",
     "df8b4d0e0d662868": "ab682551e5a7b5a7",
@@ -152456,7 +152500,7 @@
     "640445ffd2957e92": "a6d50ac9af8947e1",
     "82d66ce23a55f18d": "fce307ef4bd8f429",
     "dfbc07520ba68d82": "5f3703d6d9ed49e3",
-    "eb2b461e23a5a633": "690ef481e2ce8b44",
+    "eb2b461e23a5a633": "f44b25b0739d7b78",
     "28873bcc51f63f5a": "766729328f7ea36d",
     "7e2ddde281bc2d7b": "81e8b0a17d5f76a4",
     "1a01eb44851f9abd": "e9fd67942a59b556",
@@ -152617,7 +152661,7 @@
     "f0adfa66a3482052": "c0ceefed6097185a",
     "0d58f0764244a66b": "def689c26f9e4d0d",
     "90cdfba87bf1faaa": "a7378485ee1c7631",
-    "08ee8e0b78c590d8": "c440f86ab8050f86",
+    "08ee8e0b78c590d8": "9faf98ee9675c823",
     "d61d5ae9aa5c1cbe": "865d009b54589105",
     "d3b047760508bdea": "d4b95ccdfe4d45a4",
     "32c4ed4e40ca64dd": "0cafb23f2d1530df",
@@ -154812,7 +154856,7 @@
     "13c26c572a8c0090": "4e04962f166a4afa",
     "837c596bc7a9d08f": "210ade623046fbea",
     "77cb8c830ee26ada": "492d4447eb44d43c",
-    "a4e4f10ce19ab089": "0107045a647374e8",
+    "a4e4f10ce19ab089": "8f68e6294f3b1fa8",
     "3391021dc1c76b73": "570eccdeb08f8b35",
     "d168126b27139508": "f6bd7977433a7e65",
     "c0e86fc6bd6aef56": "29659b14d42241f5",
@@ -154837,7 +154881,7 @@
     "d39860d0ae6b48f7": "f812e96c0d446a8f",
     "0cb9aec3b7db154f": "ae5730085698d68e",
     "d06c62f5ee29f1ab": "45928bd6f7db313f",
-    "127aadf3cfb5874b": "694cd0e407533e1b",
+    "127aadf3cfb5874b": "49e37bd16fdd7ea6",
     "73899a234d2a4eb8": "b06c23a88e6252a8",
     "d7d252874f167ba6": "5066c721999d36e6",
     "e0084e5de7f07262": "406217ef7819b8e8",
@@ -154850,9 +154894,20 @@
     "1bb7932e7df65f23": "6e0d0edd7a573afe",
     "9607c07efd64308c": "db39d64fef7cf1a0",
     "48d74d508b7c17f3": "011ad8a42d11e2cd",
-    "d195ca9aea081192": "16b3814309b3af1c"
+    "d195ca9aea081192": "16b3814309b3af1c",
+    "678ae4d01adcbb82": "b3970e715246ed4f",
+    "9ba26f44ed890f2b": "4b36efff3775c688",
+    "31b20427b915ecb6": "47542f8c5a48ab99",
+    "54bf4735591c8931": "d85aa8fb4aded207",
+    "cc67300d69de229b": "54420bddda664d68",
+    "f0df1beb09f4137a": "86b1d85300d85ad3",
+    "d856b53d7866b66f": "414fa79c014a2a8a",
+    "9d4c7aa7ef46985b": "b70bfac025d8df8d",
+    "a35f50dbda44dfd0": "79e1010c89a9ade5",
+    "406566bd3408258a": "343a75ca5895a554",
+    "d04ca357887835f5": "942487a64e368483"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "feed": "https://www.trouw.nl/rss.xml",
    "laatste_fout": null,
    "fouten_op_rij": 0
@@ -155664,7 +155719,7 @@
     "8480a27c9b3c1bb4": "9f8a162d83ec20b0",
     "3d9098d794e48b9e": "c68757d00af11657"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0,
    "feed": "https://www.binnenlandsbestuur.nl/feeds/articles.rss"
@@ -156048,7 +156103,7 @@
     "f41fa01b39b798e2": "058f6211a4e2c9f8",
     "b2a934379055417f": "66476a1e983621e3"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -156181,7 +156236,7 @@
     "6e867d308b67080d": "a78e7450a480fc8f",
     "70ba5167689ae235": "a3783a71eec8012b"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -156362,7 +156417,7 @@
     "856e540168c69a0b": "946e5377eeefbd2f",
     "48adff34a83859da": "06384dd8d40d1e4f"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -156825,7 +156880,7 @@
     "4c91c9fba4d8a1fc": "5054aa3495e7fd8f",
     "bedb513646f29d77": "cd9204c8f4ab84dd"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -156921,7 +156976,7 @@
     "d191a4061c9f12d7": "c257c4d47b15cb89",
     "b2a7cf2c2793f351": "e0db03adc6e90612"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -156962,7 +157017,7 @@
     "631a553b9830e50b": "575439599a966d4e",
     "e43f0ad95c5cd808": "e0833bdd9620fa56"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -157031,7 +157086,7 @@
     "60da7e6bb2a57b2c": "9899fbe399ad9b73",
     "b0cca9900d1cdd01": "0d8cfa536b46f12d"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -157086,7 +157141,7 @@
     "93228917b2d9f120": "acf7ab9beb0b3ec0",
     "5048f6404c9efb96": "a7a1324245cf3326"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -157121,7 +157176,7 @@
     "15a1ff449d11a753": "23fd8baf522d9c86",
     "4c1e2e4b7a9644b6": "a1eceecaa970068b"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -157164,7 +157219,7 @@
     "c1c1ecc898bc01d1": "a32a7c77ba93737a",
     "8cfc6c34be36c89f": "8b5c499d93d7937f"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   },
@@ -158499,9 +158554,14 @@
     "f5a3da087fbe678b": "872f2503bb88d4d9",
     "8ced53a8a476a37f": "96c3d7b5fb2013b4",
     "62b0b1626008445a": "434df2b3f52284ce",
-    "663578d5a08f2f1d": "15e912847d59b422"
+    "663578d5a08f2f1d": "15e912847d59b422",
+    "6e51cdefbce0dbf8": "98a698b5bb24356d",
+    "259e7a7cd00d2d31": "070150bda2dc26be",
+    "2c242ca30f630db9": "cca6298cfd533798",
+    "47d1312745ec669b": "76bc367d00c92224",
+    "958559e2473388ba": "f1361baff16d6bed"
    },
-   "laatst_gelukt": "2026-12-26T10:59:55.119222+00:00",
+   "laatst_gelukt": "2026-12-27T11:11:43.010605+00:00",
    "laatste_fout": null,
    "fouten_op_rij": 0
   }

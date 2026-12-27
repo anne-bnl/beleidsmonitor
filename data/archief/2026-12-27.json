@@ -1,0 +1,133 @@
+{
+ "run": {
+  "run_op": "2026-12-27T11:11:43+00:00",
+  "bronnen_totaal": 90,
+  "bronnen_gelukt": 75,
+  "bronnen_mislukt": [
+   "Europees Parlement nieuws",
+   "Gemeente Amsterdam",
+   "Raad voor de leefomgeving en infrastructuur (Rli)",
+   "Zoogdiervereniging",
+   "RAVON",
+   "Dutch Green Building Council",
+   "LTO Nederland"
+  ],
+  "bronnen_zoekcontrole": [
+   "Open Overheid (Woo-publicaties)",
+   "Unie van Waterschappen",
+   "EUR-Lex",
+   "Provincie Fryslân",
+   "Gemeente Rotterdam",
+   "Natuur & Milieu",
+   "ICLEI Europe",
+   "Mobilisation for the Environment (MOB)"
+  ],
+  "documenten_gelezen": 0,
+  "documenten_mislukt": [],
+  "achterstand_documenten": 0,
+  "vervallen_uit_oude_rij": 0,
+  "doorgelaten": 6
+ },
+ "items": [
+  {
+   "id": "6e51cdefbce0dbf8",
+   "bron": "Wetenschappelijke publicaties (OpenAlex)",
+   "cat": "Onderzoek",
+   "soort": "Wetenschappelijke publicatie (article)",
+   "titel": "Avian diversity and conservation value of an urban education campus in Bhubaneswar, Odisha, India",
+   "datum": "2026-12-26",
+   "status": "nieuw",
+   "themas": [
+    "Natuurherstel en gebiedsbescherming"
+   ],
+   "themas_tekst": [],
+   "bouw": false,
+   "doc_fout": false,
+   "volledige_tekst": false,
+   "url": "https://doi.org/10.11609/jott.10731.18.12.30444-30451",
+   "rubriek": "onderzoek"
+  },
+  {
+   "id": "259e7a7cd00d2d31",
+   "bron": "Wetenschappelijke publicaties (OpenAlex)",
+   "cat": "Onderzoek",
+   "soort": "Wetenschappelijke publicatie (article)",
+   "titel": "Reference genome assembly for the endangered Dunes Sagebrush Lizard (Sceloporus arenicolus), an endemic habitat specialist",
+   "datum": "2026-12-26",
+   "status": "nieuw",
+   "themas": [],
+   "themas_tekst": [],
+   "bouw": false,
+   "doc_fout": false,
+   "volledige_tekst": false,
+   "url": "https://doi.org/10.1093/g3journal/jkag358",
+   "rubriek": "onderzoek"
+  },
+  {
+   "id": "2c242ca30f630db9",
+   "bron": "Wetenschappelijke publicaties (OpenAlex)",
+   "cat": "Onderzoek",
+   "soort": "Wetenschappelijke publicatie (preprint)",
+   "titel": "Comparing nature-based solutions with channel and pump improvements for pluvial flood reduction in an embanked catchment of Dhaka, Bangladesh",
+   "datum": "2026-12-26",
+   "status": "nieuw",
+   "themas": [],
+   "themas_tekst": [],
+   "bouw": false,
+   "doc_fout": false,
+   "volledige_tekst": false,
+   "url": "https://doi.org/10.31223/x5zv7c",
+   "rubriek": "onderzoek"
+  },
+  {
+   "id": "47d1312745ec669b",
+   "bron": "Wetenschappelijke publicaties (OpenAlex)",
+   "cat": "Onderzoek",
+   "soort": "Wetenschappelijke publicatie (article)",
+   "titel": "Nature-based interventions for psychological wellbeing in Amsterdam South-East: a study protocol for a randomised controlled trial",
+   "datum": "2026-12-26",
+   "status": "nieuw",
+   "themas": [],
+   "themas_tekst": [],
+   "bouw": false,
+   "doc_fout": false,
+   "volledige_tekst": false,
+   "url": "https://doi.org/10.1136/bmjopen-2026-126132",
+   "rubriek": "onderzoek"
+  },
+  {
+   "id": "958559e2473388ba",
+   "bron": "Wetenschappelijke publicaties (OpenAlex)",
+   "cat": "Onderzoek",
+   "soort": "Wetenschappelijke publicatie (article)",
+   "titel": "The Aa Delta: A Polder Land Shaped by Nature and Culture",
+   "datum": "2026-12-26",
+   "status": "nieuw",
+   "themas": [],
+   "themas_tekst": [],
+   "bouw": false,
+   "doc_fout": false,
+   "volledige_tekst": false,
+   "url": "https://doi.org/10.58981/b7msg673",
+   "rubriek": "onderzoek"
+  },
+  {
+   "id": "062dcba07de6a7e7",
+   "bron": "NOS Binnenland",
+   "cat": "Media",
+   "soort": "",
+   "titel": "Bijzonder jaar voor Groninger Kerken na overname zes monumenten",
+   "datum": "2026-12-26",
+   "status": "nieuw",
+   "themas": [
+    "Natuurherstel en gebiedsbescherming"
+   ],
+   "themas_tekst": [],
+   "bouw": false,
+   "doc_fout": false,
+   "volledige_tekst": false,
+   "url": "https://nos.nl/l/2645439",
+   "rubriek": "bericht"
+  }
+ ]
+}

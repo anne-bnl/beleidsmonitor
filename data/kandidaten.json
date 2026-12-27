@@ -1,11 +1,16 @@
 {
  "run": {
-  "run_op": "2026-12-26T10:59:55+00:00",
+  "run_op": "2026-12-27T11:11:43+00:00",
   "bronnen_totaal": 90,
-  "bronnen_gelukt": 80,
+  "bronnen_gelukt": 75,
   "bronnen_mislukt": [
    "Europees Parlement nieuws",
-   "Gemeente Amsterdam"
+   "Gemeente Amsterdam",
+   "Raad voor de leefomgeving en infrastructuur (Rli)",
+   "Zoogdiervereniging",
+   "RAVON",
+   "Dutch Green Building Council",
+   "LTO Nederland"
   ],
   "bronnen_zoekcontrole": [
    "Open Overheid (Woo-publicaties)",
@@ -17,149 +22,28 @@
    "ICLEI Europe",
    "Mobilisation for the Environment (MOB)"
   ],
-  "documenten_gelezen": 1,
+  "documenten_gelezen": 0,
   "documenten_mislukt": [],
   "achterstand_documenten": 0,
   "vervallen_uit_oude_rij": 0,
-  "doorgelaten": 15
+  "doorgelaten": 6
  },
  "items": [
   {
-   "id": "3119c702b90051e2",
-   "bron": "Tweede Kamer (documenten, moties, Kamerbrieven, vragen)",
-   "categorie": "Parlement",
-   "methode": "api_tk_documenten",
-   "soort": "Memorie van toelichting",
-   "titel": "Memorie van toelichting (herdruk)",
-   "samenvatting_bron": "Wijziging van de begrotingsstaat voor Buitenlandse Handel en Ontwikkelingshulp (XVII) voor het jaar 2026 (wijziging samenhangende met de Najaarsnota). Zaak: Wijziging van de begrotingsstaat voor Buitenlandse Handel en Ontwikkelingshulp (XVII) voor het jaar 2026 (wijziging samenhangende met de Najaarsnota) Wijziging van de begrotingsstaat voor Buitenlandse Handel en Ontwikkelingshulp (XVII) voor het jaar 2026 (wijziging samenhangende met de Najaarsnota)",
-   "url": "https://www.tweedekamer.nl/kamerstukken/detail?id=2026Z24390&did=2026D57105",
-   "datum": "2026-11-27",
-   "versie": "0ce7191f37863ec5",
-   "extra": {
-    "zaaknummer": "2026Z24390",
-    "zaaksoort": "Begroting",
-    "documentnummer": "2026D57105"
-   },
-   "status": "gewijzigd",
-   "thema_treffers": {},
-   "verzameld_op": "2026-12-26T10:59:55+00:00",
-   "document": {
-    "pagina's": 1,
-    "thema_treffers_tekst": {},
-    "fragmenten": [],
-    "tekst_begin": "PK\u0003\u0004\u0014\u0000\u0006\u0000\b\u0000K] \u0001\u0000\u0000_\b\u0000\u0000\u0013\u0000\u0001[Content_Types].xml \u0001(\u0000\u0002\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000KN0\u0010\u0012e\u0012,\u0010B},-T '}\u0005G L6BU\u0014l\"%3h|~k]DKAY3 \b+Y\u0012>NF\u001b\u0007!V\u0013q \u0018 \"\u0007Cj \u0018dkt\u0017q\u0017n\u0007;&A0`\u0011OFOyMXY =6}U8Vү\u000e<\u0014aOŝ+Hu4r\u000f-b{B\\c\u0011uhNJ+ ь{|zɤ\u0015&iz\u00002%Wn[\u0001!\\t\u0015͕\u0004ɬEc\u0011IZn 0's7C\u000e\\ ^ 1>o\u0014\u00004\u0000H[ rڦ;3\u0000\"Q0s7) <^ >Kc\u0003\u001a\u0015z\u001b/s\u0016R>Vak}3o]\u0003\u0003bwT xT #h#׆꜒ .ʀV_ Jg\u0007PK\u0003\u0004\u0014\u0000\u0006\u0000\b\u0000\u0000\u0000!\u0000t@\u0011\u0001\u0000\u0000q\u0003\u0000\u0000 \u0000\u0001_rels/.rels \u0001(\u0000\u0002\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
-   }
-  },
-  {
-   "id": "caa7edc1c42cb85e",
-   "bron": "Wetgevingskalender",
-   "categorie": "Rijk",
-   "methode": "api_wetgevingskalender",
-   "soort": "Wetgevingskalender: Wet",
-   "titel": "Wijziging Plantgezondheidswet in verband met de wijziging van crisisbevoegdheden",
-   "samenvatting_bron": "Ministerie: Ministerie van Landbouw, Visserij, Voedselzekerheid en Natuur. Actieve fase: Bekendmaking.",
-   "url": "https://wetgevingskalender.overheid.nl/regeling/WGK026249",
-   "datum": "2026-12-25",
-   "versie": "5f121c124dc1f38a",
-   "extra": {
-    "ministerie": "Ministerie van Landbouw, Visserij, Voedselzekerheid en Natuur",
-    "fase": "Bekendmaking"
-   },
-   "status": "nieuw",
-   "thema_treffers": {},
-   "treffer_in_volledige_tekst": true,
-   "verzameld_op": "2026-12-26T10:59:55+00:00"
-  },
-  {
-   "id": "72d83b47e252d422",
-   "bron": "Wetenschappelijke publicaties (OpenAlex)",
-   "categorie": "Onderzoek",
-   "methode": "api_openalex",
-   "soort": "Wetenschappelijke publicatie (preprint)",
-   "titel": "First observations of ammonia plumes in the Arctic springtime upper troposphere: airborne measurements, sources, and potential links to aerosol formation",
-   "samenvatting_bron": "We present the first observations of strongly enhanced ammonia (NH3) concentrations in the Arctic springtime upper troposphere, detected by the Gimballed Limb Observer for Radiance Imaging of the Atmosphere (GLORIA) during the ASCCI campaign in March 2025. During four research flights in the upper troposphere and lower stratosphere (UTLS) above the Norwegian Sea, distinct NH3 plumes with volume mixing ratios up to 1600 pptv were measured. WALES lidar observations indicate enhanced aerosol concentrations in the vicinity of some of these plumes, suggesting that NH3 contributes to aerosol formation in the Arctic UTLS. Backward trajectories link the plumes to source regions in North America and Europe, where IASI measurements indicated enhanced near-surface NH3 concentrations shortly before the flights; the early-March plumes likely originated from North America, while the larger late-March plumes were probably transported from Europe. Comparisons with simulations of the Integrated Forecasting System for Atmospheric Composition (IFS-COMPO) show that the model reproduces the locations of the measured NH3 plumes but typically underestimates their maximum concentrations and overestimates their spatial extent and altitude; additional simulated plumes were not observed, and the observed plumes are much more sharply confined than the more diffuse model structures. Our findings underscore the need for dedicated infrared limb measurements of NH3 and aerosol composition in the Arctic UTLS",
-   "url": "https://doi.org/10.5194/egusphere-2026-7917",
-   "datum": "2026-12-24",
-   "versie": "7a953dff21fc0d28",
-   "extra": {
-    "tijdschrift": "",
-    "instellingen": [
-     "Deutsches Zentrum für Luft- und Raumfahrt e. V. (DLR)",
-     "Forschungszentrum Jülich",
-     "Karlsruhe Institute of Technology",
-     "Royal Netherlands Meteorological Institute"
-    ],
-    "zoekvraag": "ammonia OR \"nitrogen deposition\" OR (\"critical load\" AND nitrogen)",
-    "thema_hint": "Stikstof",
-    "open_access": true
-   },
-   "status": "nieuw",
-   "thema_treffers": {},
-   "verzameld_op": "2026-12-26T10:59:55+00:00"
-  },
-  {
-   "id": "72faa83a10c2568e",
+   "id": "6e51cdefbce0dbf8",
    "bron": "Wetenschappelijke publicaties (OpenAlex)",
    "categorie": "Onderzoek",
    "methode": "api_openalex",
    "soort": "Wetenschappelijke publicatie (article)",
-   "titel": "Computational and experimental investigation of airflow patterns and ammonia transport in a dynamic chamber for gas emission measurements",
-   "samenvatting_bron": "This study investigates the airflow patterns and ammonia (NH 3 ) transport within a dynamic measurement chamber to enhance the accuracy of gas emission measurements and to better understand internal airflow dynamics. Computational fluid dynamics (CFD) simulations were conducted at air suction rates varying between 0.1 and 10 L min −1 (equivalent to air exchange rate of 0.9 to 90 times hour −1 ) and NH 3 concentration from 25 to 100 ppm. The critical diffusion-convection threshold velocity 1.4 × 10 −4 m s −1 derived from Fick's law was used to distinguish active mixing zones from stagnant zones. The results showed that suction rate, airflow pattern, and NH 3 concentration distribution are strongly related to each other. At low suction rates (≤0.5 L min −1 ), gas transport was dominated by molecular diffusion, leading to stagnant zones and delayed gas removal. In contrast, at suction rates ≥ 1 L min −1 , convective mixing was enhanced, minimising stagnant areas and resulting in uniform gas dispersion. The CFD results were supported by smoke visualisation experiments. The findings highlight that low suction rates delay equilibrium gas concentration at the outlet, while sufficient air exchange rates ensure more stable transport and reduce the time delay between volatilisation at the source in the chamber and detection at the outlet. The framework and tools used in this study (i.e. CFD, identify stagnant zones, check response time) are helpful to choose an appropriate combination",
-   "url": "https://doi.org/10.1016/j.biosystemseng.2026.104677",
-   "datum": "2026-12-23",
-   "versie": "4952853c8f391ae7",
+   "titel": "Avian diversity and conservation value of an urban education campus in Bhubaneswar, Odisha, India",
+   "samenvatting_bron": "The rate of urbanization and habitat fragmentation are major threats to global biodiversity, especially in megadiverse countries like India. Institutional campuses frequently serve as urban green spaces for displaced wildlife. This study investigated avian richness and feeding-guild composition at the Regional Institute of Education (RIE) campus in Bhubaneswar, Odisha, India, a 40-ha semi-natural green space. Two years of general area searches (2024–2026) resulted in the documentation of 63 species of birds from 13 orders, with the Passeriformes being the most abundant (54%). The campus was home to a variety of feeding guilds, mainly omnivores and insectivores. Fourteen migratory species were found, including the Indian Pitta Pitta brachyura, suggesting habitat resources that were used by birds in their seasonal migration. In addition, the site harbours the globally Vulnerable Pale-capped Pigeon Columba punicea which further emphasises the conservation importance of the site. The results of this study underscore the need to incorporate educational campuses into urban planning to sustain local avian richness as urbanization advances.",
+   "url": "https://doi.org/10.11609/jott.10731.18.12.30444-30451",
+   "datum": "2026-12-26",
+   "versie": "98a698b5bb24356d",
    "extra": {
-    "tijdschrift": "Biosystems Engineering",
+    "tijdschrift": "Journal of Threatened Taxa",
     "instellingen": [
-     "Rajamangala University of Technology Suvarnabhumi",
-     "Wageningen University & Research"
-    ],
-    "zoekvraag": "ammonia OR \"nitrogen deposition\" OR (\"critical load\" AND nitrogen)",
-    "thema_hint": "Stikstof",
-    "open_access": true
-   },
-   "status": "nieuw",
-   "thema_treffers": {},
-   "verzameld_op": "2026-12-26T10:59:55+00:00"
-  },
-  {
-   "id": "c46c4096102a5da7",
-   "bron": "Wetenschappelijke publicaties (OpenAlex)",
-   "categorie": "Onderzoek",
-   "methode": "api_openalex",
-   "soort": "Wetenschappelijke publicatie (article)",
-   "titel": "Integrated Water Management: A Review of Sustainable Strategies, Urban Water Challenges, Technological Innovations and Climate Resilience",
-   "samenvatting_bron": "Integrated Water Management (IWM) is an essential approach for achieving sustainable water resource utilization by considering the interrelationship between surface water, groundwater, wastewater and stormwater systems. Rapid urbanization, population growth, climate change, increasing water demand and environmental degradation have created significant challenges for conventional water management practices. Traditional approaches generally manage water supply, drainage and wastewater independently, resulting in inefficient resource utilization and increased environmental pressure. Integrated Water Management provides a comprehensive framework that combines engineering solutions, environmental protection, institutional coordination and community participation. This review paper examines the concept, evolution, importance and implementation of Integrated Water Management in urban and regional development. It reviews major strategies, including rainwater harvesting, wastewater recycling, groundwater recharge, blue-green infrastructure, sustainable urban drainage systems and smart water monitoring technologies. The review also discusses international and Indian experiences, particularly Singapore's Four National Taps strategy, Melbourne's Water Sensitive Urban Design approach, Rotterdam's flood-resilient infrastructure and urban water management initiatives in Chennai. Furthermore, the role of digital technologies, geographical information systems, data analytics and stakeholder p",
-   "url": "https://doi.org/10.5281/zenodo.25629594",
-   "datum": "2026-12-25",
-   "versie": "86ccd8e78754159b",
-   "extra": {
-    "tijdschrift": "Zenodo (CERN European Organization for Nuclear Research)",
-    "instellingen": [],
-    "zoekvraag": "(\"urban biodiversity\" OR \"urban green space\" OR \"green infrastructure\") AND (housing OR \"urban development\" OR \"urban planning\" OR building)",
-    "thema_hint": "Natuurherstel",
-    "open_access": true
-   },
-   "status": "nieuw",
-   "thema_treffers": {},
-   "verzameld_op": "2026-12-26T10:59:55+00:00"
-  },
-  {
-   "id": "a33a7a0d8a81b2b9",
-   "bron": "Wetenschappelijke publicaties (OpenAlex)",
-   "categorie": "Onderzoek",
-   "methode": "api_openalex",
-   "soort": "Wetenschappelijke publicatie (article)",
-   "titel": "Urban Morphology and Air Quality Variability: District-Level Evidence from Bangkok Metropolis",
-   "samenvatting_bron": "Compact urban development is widely promoted as a sustainable urban form, yet its implications for air quality and population health in high-density megacities remain contested. This study develops a district-scale framework linking urban form, exposure, population sensitivity and air quality, and applies it to the 50 districts of Bangkok, Thailand. Indicators derived from building data, Landsat imagery, traffic records, demographic and health statistics and air quality monitoring were normalized to 0–1 and analyzed with correlation, ordinary least squares and spatial regression models. Because the regression residuals were spatially autocorrelated (Moran’s I = 0.13–0.32), spatial lag and spatial error models formed the basis of inference. Building density remained positively associated with nitrogen dioxide and carbon monoxide and negatively with ozone, but not robustly with fine particulate matter (PM2.5), which followed a west–east regional gradient and was inversely associated with vegetation cover in the spatial models. Traffic density was negatively associated with ozone, and lower ozone in dense, congested districts reflected titration by nitric oxide, as total oxidant was nearly uniform. Population sensitivity was concentrated in the historic inner city and did not coincide with PM2.5 hotspots. The air quality effects of urban compactness are therefore pollutant-specific. The findings support sustainable urban development that combines ventilation-aware compact planni",
-   "url": "https://doi.org/10.3390/su0004764346",
-   "datum": "2026-12-23",
-   "versie": "2b0f67a613dd5917",
-   "extra": {
-    "tijdschrift": "Sustainability",
-    "instellingen": [
-     "Rajamangala University of Technology",
-     "Suan Sunandha Rajabhat University"
+     "Regional Institute of Education, Bhubaneswar"
     ],
     "zoekvraag": "(\"urban biodiversity\" OR \"urban green space\" OR \"green infrastructure\") AND (housing OR \"urban development\" OR \"urban planning\" OR building)",
     "thema_hint": "Natuurherstel",
@@ -167,27 +51,29 @@
    },
    "status": "nieuw",
    "thema_treffers": {
-    "Stikstof": [
-     "nitrogen"
+    "Natuurherstel en gebiedsbescherming": [
+     "biodiversity"
     ]
    },
-   "verzameld_op": "2026-12-26T10:59:55+00:00"
+   "verzameld_op": "2026-12-27T11:11:43+00:00"
   },
   {
-   "id": "956c5b23ab95b536",
+   "id": "259e7a7cd00d2d31",
    "bron": "Wetenschappelijke publicaties (OpenAlex)",
    "categorie": "Onderzoek",
    "methode": "api_openalex",
    "soort": "Wetenschappelijke publicatie (article)",
-   "titel": "A Study on the Management Method Based on Comparative Analysis of Landscape Structure for Water Deer Roadkill Sites and Wildlife Crossing Structures in National Parks",
-   "samenvatting_bron": "This study compared the landscape structure surrounding Korean water deer roadkill sites and wildlife crossing structures in national parks and proposed management recommendations. Using 45 wildlife crossing structures and 42 roadkill sites across 12 national parks, five landscape metrics—Percentage of Landscape (PLAND), Patch Density (PD), Largest Patch Index (LPI), Mean Euclidean Nearest-Neighbor Distance (ENN_MN), and Aggregation Index (AI)—were calculated for six land-cover types within a 1km radius using FRAGSTATS. Mann–Whitney U tests with multiple-comparison correction were then performed. Significant differences were identified in 9 of the 30 comparisons. Roadkill sites showed higher forest LPI and AI, whereas wildlife crossing sites showed higher PLAND and PD for grassland/open land and agricultural land, as well as higher PLAND, PD, and LPI for urban/artificial land. These findings indicate that the two site groups were located in different landscape contexts; however, they do not demonstrate the suitability of wildlife crossing locations or their effectiveness. For management, this study recommends assessing habitat discontinuity where large forest patches intersect roads and examining vegetation connectivity and wildlife guidance systems between surrounding habitats and the entrances of existing wildlife crossing structures. This study provides baseline information for wildlife crossing management that considers land-cover composition and patch configuration. Futu",
-   "url": "https://doi.org/10.9715/kila.2026.54.6.152",
-   "datum": "2026-12-31",
-   "versie": "7191be258fba9849",
+   "titel": "Reference genome assembly for the endangered Dunes Sagebrush Lizard (Sceloporus arenicolus), an endemic habitat specialist",
+   "samenvatting_bron": "The Dunes Sagebrush Lizard (Sceloporus arenicolus) is endemic to the Mescalero-Monahans Sandhills Dune Ecosystem New Mexico and Texas in the United States. This species occupies a restricted geographic range within Shinnery Oak-dominated sand dunes and faces threats from habitat fragmentation, petrochemical infrastructure, sand mining, and herbicide application. Despite decades conservation concern, genomic resources pertaining to the species are limited. We present the first reference genome for S. arenicolus assembled using PacBio HiFi data and Arima Hi-C conformation data collected from a single female. The final assembled genome was 1.9 Gb in size with scaffolds corresponding to chromosomes. The final assembly had high metrics of completeness and high levels of contiguity. This reference genome will serve as an important tool for conservation efforts. Furthermore, this assembly represents a distinct evolutionary lineage of Sceloporus and is a resource for future comparative genomic studies across the genus and for phrynosomatid lizards more broadly.",
+   "url": "https://doi.org/10.1093/g3journal/jkag358",
+   "datum": "2026-12-26",
+   "versie": "070150bda2dc26be",
    "extra": {
-    "tijdschrift": "Journal of the Korean Institute of Landscape Architecture",
+    "tijdschrift": "G3 Genes Genomes Genetics",
     "instellingen": [
-     "Jeonbuk National University"
+     "California Polytechnic State University",
+     "Texas A&M University",
+     "University of California, Riverside"
     ],
     "zoekvraag": "(\"wildlife crossing\" OR \"wildlife crossings\" OR \"road ecology\" OR \"roadkill\" OR \"habitat fragmentation\") AND (road OR roads OR railway OR infrastructure)",
     "thema_hint": "Soortenbescherming",
@@ -195,80 +81,46 @@
    },
    "status": "nieuw",
    "thema_treffers": {},
-   "verzameld_op": "2026-12-26T10:59:55+00:00"
+   "verzameld_op": "2026-12-27T11:11:43+00:00"
   },
   {
-   "id": "c053f2f7606e187d",
+   "id": "2c242ca30f630db9",
    "bron": "Wetenschappelijke publicaties (OpenAlex)",
    "categorie": "Onderzoek",
    "methode": "api_openalex",
-   "soort": "Wetenschappelijke publicatie (article)",
-   "titel": "長崎市中島川におけるオオウナギAnguilla marmorata の写真記録",
-   "samenvatting_bron": "A giant mottled eel, Anguilla marmorata Quoy & Gaimard, 1824, was recorded from the Nakashima River, Nagasaki City, Nagasaki Prefecture, Japan, based on photographic evidence and field observation by one of the authors. The individual was observed on 14 February 2023 between Furumachi Bridge and Amigasa Bridge, upstream of Meganebashi Bridge. The individual was estimated to be approximately 1 m in total length and was identified as A. marmorata based on its large body size and irregular dark mottling visible in the photograph. Because previous environmental DNA surveys had already suggested the occurrence of A. marmorata in the Nakashima River, the present photographic record provides additional evidence for the occurrence of this species in an urban river in central Nagasaki City.",
-   "url": "https://nagasaki-u.repo.nii.ac.jp/records/2004768",
-   "datum": "2026-12-24",
-   "versie": "43291ea2968f6eb4",
+   "soort": "Wetenschappelijke publicatie (preprint)",
+   "titel": "Comparing nature-based solutions with channel and pump improvements for pluvial flood reduction in an embanked catchment of Dhaka, Bangladesh",
+   "samenvatting_bron": "Study Region: Kalyanpur catchment (20.8 km²), Dhaka, Bangladesh. It is enclosed by a flood embankment and drains through the Kalyanpur Canal to one pumping station. Study Focus: We used a 30 m subgrid hydrodynamic model (SFINCS) and 2- to 25-year design storms to compare restoration of lost waterbodies and green cover with changes in main channel depth (1 or 3 m instead of 2 m) and pump capacity (15 or 30 m³ s⁻¹ instead of 20 m³ s⁻¹). Outcomes were peak flood volume on built-up land and residents exposed to depths above 0.15 m. The model detected 60% to 74% of the flooded cells in a Sentinel-1 flood map but simulated a much larger extent. New Hydrological Insights for the Region: Restoration reduced the peak built-up flood volume by 4.5% to 7.1% and exposed residents by 7,330 to 24,250 across the storms. Deepening the channel by 1 m reduced the 25-year peak by 14.9% with less than one fifth of the excavation of restoration, and a channel silted to 1 m increased it by 20.7%. A 50% larger pump reduced the peak by only 0.6%, because runoff reached the pump too slowly for the extra capacity to make much difference. Storage in the channel and in restored waterbodies mattered more than pump capacity, and this ranking held when roughness and infiltration were varied.",
+   "url": "https://doi.org/10.31223/x5zv7c",
+   "datum": "2026-12-26",
+   "versie": "cca6298cfd533798",
    "extra": {
-    "tijdschrift": "Institutional Repositories DataBase (IRDB)",
+    "tijdschrift": "EarthArXiv (California Digital Library)",
     "instellingen": [],
-    "zoekvraag": "(\"environmental DNA\" OR eDNA) AND (monitoring OR survey OR detection)",
-    "thema_hint": "eDNA en monitoring",
+    "zoekvraag": "\"nature-based solutions\" AND (urban OR city OR building OR \"built environment\" OR flood OR heat)",
+    "thema_hint": "Klimaatadaptatie",
     "open_access": true
    },
    "status": "nieuw",
-   "thema_treffers": {
-    "eDNA en monitoring": [
-     "environmental DNA"
-    ]
-   },
-   "verzameld_op": "2026-12-26T10:59:55+00:00"
+   "thema_treffers": {},
+   "verzameld_op": "2026-12-27T11:11:43+00:00"
   },
   {
-   "id": "ff92448615a04076",
+   "id": "47d1312745ec669b",
    "bron": "Wetenschappelijke publicaties (OpenAlex)",
    "categorie": "Onderzoek",
    "methode": "api_openalex",
    "soort": "Wetenschappelijke publicatie (article)",
-   "titel": "FIRST DOCUMENTED RECORD OF THE OILFISH RUVETTUS PRETIOSUS (GEMPYLIDAE) FROM THE SYRIAN COAST (EASTERN MEDITERRANEAN)",
-   "samenvatting_bron": "The oilfish Ruvettus pretiosus was caught for the first time in Syrian marine waters on August 23, 2026. This record fills a gap in the species’ distribution along the eastern coast of the Mediterranean Sea. The scarcity of the species in the Mediterranean Sea necessitates the use of more effective monitoring methods (e.g., eDNA) to track the arrival of new fish species.",
-   "url": "https://doi.org/10.19233/ashn.2026.38",
-   "datum": "2026-12-23",
-   "versie": "f4c9de11370a3078",
+   "titel": "Nature-based interventions for psychological wellbeing in Amsterdam South-East: a study protocol for a randomised controlled trial",
+   "samenvatting_bron": "Introduction Urbanisation is growing worldwide, creating specific public health challenges and disproportionately affecting disadvantaged groups. Nature-based solutions are increasingly called for to tackle these urban health challenges. Nature exposure has been linked to a range of mental, physical and social health benefits, contributing to the growing popularity of nature-based interventions (NBIs). Such interventions engage people in nature-based experiences with the specific intention of improving health and well-being outcomes. While the evidence on the effects of NBIs is growing, particularly for forest and horticultural therapies, our understanding is extremely limited on how socioeconomically disadvantaged groups engage with NBIs. Methods and analysis This study protocol outlines a single-blind, individually randomised group-treatment trial conducted in the Netherlands. NBIs were adapted to the local context. This study takes place in a community park and horticultural garden in Amsterdam South-East; a multiethnic economically disadvantaged neighbourhood. Individuals (age≥10 years) reporting poor mental well-being (WHO-Five Well-Being Index; cut-off<50%) were eligible. Participants (n=59) were randomised in a 1:1 ratio to one of two arms: (1) care as usual supplemented with NBIs or (2) enhanced care as usual. Participants are undergoing multiple measurements at six time points, up to 12 weeks after the final NBI session. NBIs are led by trained facilitators in groups",
+   "url": "https://doi.org/10.1136/bmjopen-2026-126132",
+   "datum": "2026-12-26",
+   "versie": "76bc367d00c92224",
    "extra": {
-    "tijdschrift": "Annales, Series Historia Naturalis",
+    "tijdschrift": "BMJ Open",
     "instellingen": [
-     "Al Furat University",
-     "Latakia University"
-    ],
-    "zoekvraag": "(\"environmental DNA\" OR eDNA) AND (monitoring OR survey OR detection)",
-    "thema_hint": "eDNA en monitoring",
-    "open_access": true
-   },
-   "status": "nieuw",
-   "thema_treffers": {
-    "eDNA en monitoring": [
-     "eDNA"
-    ]
-   },
-   "verzameld_op": "2026-12-26T10:59:55+00:00"
-  },
-  {
-   "id": "f5a3da087fbe678b",
-   "bron": "Wetenschappelijke publicaties (OpenAlex)",
-   "categorie": "Onderzoek",
-   "methode": "api_openalex",
-   "soort": "Wetenschappelijke publicatie (article)",
-   "titel": "“Sponge City” Viability: A Conceptual Framework and Review of Reviews",
-   "samenvatting_bron": "Launched in 2014, China’s Sponge City (SC) initiative represents one of the world’s most ambitious efforts to integrate nature-based solutions into urban stormwater management for a variety of benefits. Although widely adopted as a dominant planning model across Chinese cities, SC’s long-term effectiveness and viability remain debated. Moreover, the scope and potential impact of SC initiatives have multidisciplinary implications. To address these gaps, this study applies a previously published conceptual framework within a broader SC viability research agenda. The framework encompasses six dimensions: Environment, Economy, Governance, Civic Engagement, Urban Form, and Human Wellbeing. It extends traditional sustainability models by expanding social and spatial considerations, which are critical factors in the urban context and often underexamined in SC research. Here, the framework is employed in a systematic review of SC scholarship. Given the vast scope of the literature, assessing the viability of the national initiative in China remains challenging. Thus, we conducted a systematic review of reviews and an assessment of thematic relevance across the six dimensions of the framework. Findings reveal a heavy focus on the Environmental dimension, while other important dimensions receive substantially less attention. This imbalance suggests that current scholarship may offer a partial understanding of SC viability, underscoring the need for more integrated, interdisciplinary, a",
-   "url": "https://doi.org/10.3390/land0004643430",
-   "datum": "2026-12-25",
-   "versie": "872f2503bb88d4d9",
-   "extra": {
-    "tijdschrift": "Land",
-    "instellingen": [
-     "Pennsylvania State University",
-     "University of Arizona",
-     "University of Massachusetts Amherst"
+     "National Laboratory for Civil Engineering",
+     "Vrije Universiteit Amsterdam"
     ],
     "zoekvraag": "\"nature-based solutions\" AND (urban OR city OR building OR \"built environment\" OR flood OR heat)",
     "thema_hint": "Klimaatadaptatie",
@@ -276,24 +128,23 @@
    },
    "status": "nieuw",
    "thema_treffers": {},
-   "verzameld_op": "2026-12-26T10:59:55+00:00"
+   "verzameld_op": "2026-12-27T11:11:43+00:00"
   },
   {
-   "id": "8ced53a8a476a37f",
+   "id": "958559e2473388ba",
    "bron": "Wetenschappelijke publicaties (OpenAlex)",
    "categorie": "Onderzoek",
    "methode": "api_openalex",
    "soort": "Wetenschappelijke publicatie (article)",
-   "titel": "Nature-Based Solutions in Residual Pit Lake Flooding: Geotechnical Perspective",
-   "samenvatting_bron": "The gravitational flooding of large residual open-pit mines to create pit lakes represents an irreversible post-mining land-use commitment with poorly understood long-term geotechnical consequences. At the SA lignite mine in the Most Basin, Czech Republic, one of Central Europe's largest residual pits designated for Nature-Based Solutions (NBS), passive flooding is projected to extend over approximately 250 years. The geological complexity of the site, the fixed final pit geometry resulting from ecological and legislative constraints, and the absence of a predefined lake function make conventional prescriptive reclamation particularly challenging. This study presents a probabilistic slope stability assessment covering the projected SA flooding trajectory. A total of 1,800 two-dimensional finite element method (FEM) simulations were performed across ten geotechnical cross-sections, six transient lake levels (80–180 m a.s.l.), and three steady-state target configurations (148, 162, and 180 m a.s.l.). Geomechanical parameter uncertainty was propagated using Latin Hypercube Sampling (LHS). The results indicate a critical transient flooding phase at 120–140 m a.s.l., where the aggregate failure probability reaches 6.5%, mainly in in-situ claystone slopes affected by pre-existing shear surfaces. Progressive hydrostatic buttressing at higher lake levels reduces the simulated failure probability, with the lowest value, 0.5%, obtained for the steady-state level of 162 m a.s.l. No anal",
-   "url": "https://doi.org/10.66829/iset.2026.004",
-   "datum": "2026-12-25",
-   "versie": "96c3d7b5fb2013b4",
+   "titel": "The Aa Delta: A Polder Land Shaped by Nature and Culture",
+   "samenvatting_bron": "The Aa Delta is located at the western end of the French Flanders maritime plain, extending the Dutch-inspired polder landscape. With lands reclaimed from the North Sea over centuries, the territory remains fragile and subject to flood risk. Public authorities have implemented a joint protection plan and are seeking resilience strategies. Mapping the spatio-temporal evolution of the Aa Delta shows the influence of natural factors and human interventions in the generation and destruction of polders and highlights disparities within the plain. Drainage of land depends on governance and relies on the continuous maintenance of the wateringues system. Faced with climate change, the development of water retention zones initiates a transition toward nature-based solutions. Understanding the history of this unique cultural landscape in France and its sustainable development prospects fosters new collective narratives.",
+   "url": "https://doi.org/10.58981/b7msg673",
+   "datum": "2026-12-26",
+   "versie": "f1361baff16d6bed",
    "extra": {
-    "tijdschrift": "iSET Journal",
+    "tijdschrift": "Blue Papers",
     "instellingen": [
-     "National Technical University of Athens",
-     "VSB - Technical University of Ostrava"
+     "Tianjin University"
     ],
     "zoekvraag": "\"nature-based solutions\" AND (urban OR city OR building OR \"built environment\" OR flood OR heat)",
     "thema_hint": "Klimaatadaptatie",
@@ -301,99 +152,27 @@
    },
    "status": "nieuw",
    "thema_treffers": {},
-   "verzameld_op": "2026-12-26T10:59:55+00:00"
+   "verzameld_op": "2026-12-27T11:11:43+00:00"
   },
   {
-   "id": "62b0b1626008445a",
-   "bron": "Wetenschappelijke publicaties (OpenAlex)",
-   "categorie": "Onderzoek",
-   "methode": "api_openalex",
-   "soort": "Wetenschappelijke publicatie (article)",
-   "titel": "Global urban blue-green space mismatch and inequality: Contrasting land and population perspectives across 1037 cities",
-   "samenvatting_bron": "",
-   "url": "https://doi.org/10.1016/j.landurbplan.2026.105871",
-   "datum": "2026-12-24",
-   "versie": "434df2b3f52284ce",
-   "extra": {
-    "tijdschrift": "Landscape and Urban Planning",
-    "instellingen": [
-     "Sun Yat-sen University"
-    ],
-    "zoekvraag": "\"nature-based solutions\" AND (urban OR city OR building OR \"built environment\" OR flood OR heat)",
-    "thema_hint": "Klimaatadaptatie",
-    "open_access": false
-   },
-   "status": "nieuw",
-   "thema_treffers": {},
-   "verzameld_op": "2026-12-26T10:59:55+00:00"
-  },
-  {
-   "id": "663578d5a08f2f1d",
-   "bron": "Wetenschappelijke publicaties (OpenAlex)",
-   "categorie": "Onderzoek",
-   "methode": "api_openalex",
-   "soort": "Wetenschappelijke publicatie (article)",
-   "titel": "Urban Flood Resilience in Coastal Megacities: Lessons from the 2026 Lagos Floods for Disaster Risk Reduction and Climate Adaptation in Nigeria",
-   "samenvatting_bron": "Coastal cities in the Global South face growing flood risk from climate change, fast urban growth and infrastructure that has not kept pace. This paper examines the June–July 2026 floods in Lagos as a case of urban flood resilience in an African coastal megacity. It uses a qualitative single-case design. The evidence comes from official forecasts, advisories and assessments issued by the Nigerian Meteorological Agency (NiMet), the Nigeria Hydrological Services Agency (NIHSA), the National Emergency Management Agency (NEMA) and the Lagos State Emergency Management Agency (LASEMA), read alongside contemporaneous newspaper coverage and peer-reviewed literature. Heavy rain from late June submerged major roads, displaced residents, disrupted operations at the international airport and flooded communities across many parts of the metropolis. The response is assessed against the four priorities of the Sendai Framework for Disaster Risk Reduction. Forecasts and warnings were issued months and then weeks ahead, and what followed matched them in broad terms. The failure came at the next step. Drains were not cleared, land-use rules were not enforced and households were poorly prepared. The documentary record points to five main drivers: climate-intensified rainfall, sea-level rise and tide-locked outfalls, wetland loss, drains blocked by solid waste, and unplanned urban expansion. The paper sorts these into four causal domains (climate-related influences, environmental degradation, inf",
-   "url": "https://doi.org/10.68050/jams.2026.1254",
-   "datum": "2026-12-23",
-   "versie": "15e912847d59b422",
-   "extra": {
-    "tijdschrift": "Journal of Advanced Multidisciplinary Studies (JAMS)",
-    "instellingen": [
-     "African Institute of Science and Technology"
-    ],
-    "zoekvraag": "\"nature-based solutions\" AND (urban OR city OR building OR \"built environment\" OR flood OR heat)",
-    "thema_hint": "Klimaatadaptatie",
-    "open_access": true
-   },
-   "status": "nieuw",
-   "thema_treffers": {
-    "Klimaatadaptatie": [
-     "climate adaptation"
-    ]
-   },
-   "verzameld_op": "2026-12-26T10:59:55+00:00"
-  },
-  {
-   "id": "37b13d11e42fb9c4",
+   "id": "062dcba07de6a7e7",
    "bron": "NOS Binnenland",
    "categorie": "Media",
    "methode": "feed",
    "soort": "",
-   "titel": "Wekdienst 26/12: Protesten in Israël • Tweede kerstdag",
-   "samenvatting_bron": "Goedemorgen op deze tweede kerstdag! In Israël worden opnieuw protesten verwacht en Rijkswaterstaat waarschuwt voor drukte richting meubelboulevards, tuincentra en fashion outlets. Eerst het weer: Vandaag is het overwegend bewolkt en valt er soms motregen. Het wordt maximaal 12 graden bij een matige tot aan zee krachtige zuidwestenwind. De verwachting voor de komende dagen zie je in deze video, het NOS Weer van gisteravond: Ga je vandaag op pad? Hier vind je het overzicht van de files en wegwerkzaamheden en hier zie je de situatie op het spoor. Wat kan je vandaag verwachten? Wat heb je gemist? In de Nijmeegse tbs-instelling Pompekliniek zijn gisteren aan het einde van de avond vier mensen gegijzeld. Twee mensen zijn aangehouden, bevestigt de politie. De vier mensen die werden gegijzeld zijn in veiligheid gebracht. Er zijn geen gewonden. Rond 01.30 uur was de gijzeling in de tbs-instelling voorbij. Iets voor 23.00 uur gisteravond werden veel zwaarbewapende agenten naar de tbs-kliniek in Nijmegen gestuurd. Later bleek het om een gijzeling te gaan. Een NOS-medewerker zag eerder op de avond veel politieauto's richting Nijmegen rijden. Volgens De Gelderlander waren onderhandelaars van de politie tegen middernacht naar binnen gegaan om te proberen een einde aan de gijzeling te maken. Kort daarna werd iemand met een brancard afgevoerd. Mogelijk was dat een van de twee verdachten, maar dat is niet bevestigd. Een van de twee opgepakte verdachten heeft tijdens de gijzeling De Telegraaf",
-   "url": "https://nos.nl/l/2645373",
+   "titel": "Bijzonder jaar voor Groninger Kerken na overname zes monumenten",
+   "samenvatting_bron": "Maar liefst zes eeuwenoude kerken in Groningen kwamen dit jaar in andere handen. De rijksmonumenten zijn aan de zorg toevertrouwd van de stichting Groninger Kerken, die er jaarlijks gemiddeld twee overneemt. Daarmee zijn nu 109 kerken in Groningen bewaard voor toekomstige generaties. Dat is bijna de helft van dit cultureel-religieus erfgoed in de provincie. De overnames zijn een uitkomst, niet alleen voor de kerkgemeenschappen, maar ook voor de inwoners. Voor hen is de kerk een baken van betekenis in het landschap en het dorp. Te hoge lasten De Petruskerk in Leens is een van de zes kerken die dit jaar overgingen naar de stichting. Het gebouw, op een wierde, steekt hoog boven het dorp uit. Binnen staat een kerstboom en branden de kaarsen. Want hoewel de religieuze betekenis van de kerk klein is, wordt er deze dagen nog wel een dienst gehouden. Voorzitter Koos Wiersma van het College van de Kerkrentmeesters, die het gebouw tot dit jaar in eigendom had, vertelt dat de financiële last steeds zwaarder werd. \"Het ledental nam af en ook werd het steeds moeilijker om vrijwilligers te vinden. We beseften dat we op den duur niet meer in staat zouden zijn om dit op de been te houden.\" Dat was het moment voor het kerkbestuur om zich te wenden tot Groninger Kerken. Want dat is volgens directeur-bestuurder Art Kloese van de stichting zoals het gaat: \"Wij gaan niet actief op zoek naar kerken, de kerkbesturen bieden ons een kerk aan als de lasten te groot worden.\" Twaalfde en dertiende eeuw ",
+   "url": "https://nos.nl/l/2645439",
    "datum": "2026-12-26",
-   "versie": "294816de99f750c5",
+   "versie": "be78f8acaba34c4f",
    "extra": {},
    "status": "nieuw",
    "thema_treffers": {
-    "Bouwcontext": [
-     "rijkswaterstaat"
+    "Natuurherstel en gebiedsbescherming": [
+     "landschap"
     ]
    },
-   "verzameld_op": "2026-12-26T10:59:55+00:00"
-  },
-  {
-   "id": "21933668131a01de",
-   "bron": "NU.nl Algemeen",
-   "categorie": "Media",
-   "methode": "feed",
-   "soort": "",
-   "titel": "Noodweer VS houdt aan tot Kerst met overstromingen en stroomuitval",
-   "samenvatting_bron": "Het aanhoudende noodweer in de Verenigde Staten zorgt ook met Kerst voor grote verstoringen. Zeker 200.000 huishoudens zitten zonder stroom, ruim 340 vluchten zijn vrijdag geannuleerd en op meerdere plekken zijn overstromingen.",
-   "url": "https://www.nu.nl/buitenland/6421011/noodweer-vs-houdt-aan-tot-kerst-met-overstromingen-en-stroomuitval.html",
-   "datum": "2026-12-25",
-   "versie": "5dd3e68c44290693",
-   "extra": {},
-   "status": "nieuw",
-   "thema_treffers": {
-    "Klimaatadaptatie": [
-     "overstroming"
-    ]
-   },
-   "verzameld_op": "2026-12-26T10:59:55+00:00"
+   "verzameld_op": "2026-12-27T11:11:43+00:00"
   }
  ]
 }
