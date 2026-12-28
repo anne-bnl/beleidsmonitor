@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-27T11:11:43+00:00",
+ "bijgewerkt": "2026-12-28T13:10:34+00:00",
  "items": [
   {
    "id": "f585eff5e5de07fb",
@@ -1109,6 +1109,20 @@
    "kerncommissie": true
   },
   {
+   "id": "02eb7d9ad655748a",
+   "bron": "Tweede Kamer",
+   "soort": "Strategische procedurevergadering",
+   "wat": "Strategische procedurevergadering Europese Zaken",
+   "datum": "2027-02-03",
+   "tijd": "15:30",
+   "status": "Gepland",
+   "commissie": "vaste commissie voor Europese Zaken",
+   "commissie_afk": "EU",
+   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A09783",
+   "themas": [],
+   "kerncommissie": false
+  },
+  {
    "id": "f6a8c7de1730114d",
    "bron": "Internetconsultatie",
    "soort": "Consultatie",
@@ -1641,6 +1655,20 @@
    "commissie": "vaste commissie voor Europese Zaken",
    "commissie_afk": "EU",
    "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A07328",
+   "themas": [],
+   "kerncommissie": false
+  },
+  {
+   "id": "66458b93bcaac2c1",
+   "bron": "Tweede Kamer",
+   "soort": "Inbreng schriftelijk overleg",
+   "wat": "Identiteitsgegevens",
+   "datum": "2027-03-11",
+   "tijd": "14:00",
+   "status": "Gepland",
+   "commissie": "vaste commissie voor Binnenlandse Zaken",
+   "commissie_afk": "BiZa",
+   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2025A05406",
    "themas": [],
    "kerncommissie": false
   },
